@@ -14,6 +14,7 @@ Typed English output practice for translation and writing, built from the suppli
 - **Separate local profiles.** On first launch, enter a learner’s name. Later, choose an existing name or type a new one. Each profile has its own progress, history, draft and daily plan.
 - **A 14-day core, not a guessing game.** Today schedules due reviews first, then 8 new core items by default (6, 8, 10 or 12 can be chosen in the profile menu). The full library remains available for elective practice.
 - **Track what actually happened.** Every submission stores your input, reference, self-rating, optional issue tag and time spent. History and coverage are per profile.
+- **Writing bank — collect examples, then write your own.** On a revealed card choose *Save to Writing bank*; add your own sentence and an optional essay note. Device-shared: every profile in the same browser sees the same bank, and deleting a profile keeps it. You can also add an idea from scratch.
 - **Backup and move.** Export one profile or all profiles as JSON. Import can create a new profile or merge into the current one, de-duplicating records by ID and replaying the schedule in time order.
 - **Works offline after the first load.** A self-contained `index.html`, web manifest and service worker make the GitHub Pages site installable as a PWA. No CDN, remote font, analytics or API is requested at runtime.
 
@@ -43,15 +44,26 @@ On a phone the same flow uses the on-screen keyboard and large touch targets. Af
 
 The schedule is rebuilt from the attempt log, so undo and merged imports cannot leave a stale due date behind.
 
+## Writing bank
+
+![Writing bank: a saved expression with a learner-written sentence](docs/screenshots/writing-bank.png)
+
+When a phrase or example looks useful for an essay, press **☆ Save to Writing bank** on the revealed card (the star control is also in each Library row). Then open **Writing → Writing bank**, write your own sentence in *Your own sentence*, and optionally add a note about where you might use it in an essay. The bank marks each idea as **Draft** until a sentence is written, then **Sentence saved**.
+
+- **Shared on this device:** entries live in a separate IndexedDB store, `writingBank`, with no profile ID. Alice, Bob and any other profile in the same browser/origin read and edit the same ideas. Deleting a profile does not delete the bank.
+- **Not tied to a card:** *＋ New idea* lets you collect an expression from elsewhere, with an optional meaning and model example.
+- **Find and filter:** search expressions, sentences, model examples or notes; filter *All / With my sentence / Drafts*. Delete an idea from the bank with confirmation.
+- **Persistence and backup:** typing in a bank card autosaves locally. Single-profile and all-profile backups now include `writingBank` entries; importing merges them into the device-shared bank by ID, keeping the newer version. Like all other local data, the bank is shared only within the same browser profile and origin, not automatically between devices.
+
 ## Profiles, storage and privacy
 
 ![Mobile home](docs/screenshots/mobile-home.png)
 
 - **Choose a profile**: press the profile chip at the top right to switch, create, rename or delete a profile. On a fresh tab or browser launch the chooser is shown. Reloading the same tab keeps the current profile.
 - **Names are labels, not accounts.** There is no password or encryption. Anyone who can open the site in that browser can switch profiles and read their local data. Use separate browser profiles or OS accounts if you need stronger separation.
-- **Where data lives**: IndexedDB database `phrasexam` in the current browser profile and origin, with stores `profiles`, `attempts` and `sessions`. The catalog is embedded in the page. `https://garywangzh.github.io/PhrasExam/`, `http://localhost:...` and a local `file://` page are different origins with separate storage; use the HTTPS link for real progress.
+- **Where data lives**: IndexedDB database `phrasexam` (schema version 2) in the current browser profile and origin, with per-profile stores `profiles`, `attempts`, `sessions`, plus the device-shared `writingBank`. The catalog is embedded in the page. `https://garywangzh.github.io/PhrasExam/`, `http://localhost:...` and a local `file://` page are different origins with separate storage; use the HTTPS link for real progress.
 - **Nothing is uploaded** by the app. Typed answers and history stay on that device. Desktop and phone do not sync automatically.
-- **Moving between devices**: Profile menu → *Export this profile* on the old device → *Import backup* on the new device → *Create a new profile* or *Merge into current profile*. A merge unions records by ID; an unfinished session is not transferred. *Export all profiles* produces a multi-profile backup that imports as new profiles with an “(imported)” suffix when names collide.
+- **Moving between devices**: Profile menu → *Export this profile* on the old device → *Import backup* on the new device → *Create a new profile* or *Merge into current profile*. A merge unions records by ID and merges `writingBank` entries by ID (newer version wins); an unfinished session is not transferred. *Export all profiles* produces a multi-profile backup that imports as new profiles with an “(imported)” suffix when names collide.
 - **Clearing site data or private browsing** removes local progress. Persistent storage is requested on first profile creation, but it is still wise to keep an exported backup before clearing browser data.
 
 ## What is inside
@@ -123,6 +135,8 @@ python tests/e2e_edge.py
 ```
 
 The Edge test covers first-run naming, blank-Enter rejection, typed reveal, literal matching, cause tags, keyboard rating, Ctrl+Z undo, eight-item completion, scheduled/due state, reload persistence, history and coverage, all guide tabs, topic practice, library search, settings, download backup, two-profile isolation, merge de-duplication, import-as-new, delete, browser restart persistence, offline reload, the phone-sized layout and touch rating.
+
+`tests/writing_bank.py` separately verifies saving from a card, autosaving a learner-written sentence and note, reload persistence, sharing the bank between Alice and Bob while keeping their study progress separate, adding a custom idea, backup/import of the shared bank, keeping the bank after profile deletion, and the five-tab phone layout. `tests/feedback_regression.py` verifies the precise-choice type banner and that `critical` is accepted for the genuine `crucial/critical` overlap with the distinction shown in the feedback.
 
 ## Notes on grading and ownership
 

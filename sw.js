@@ -1,5 +1,5 @@
 /* PhrasExam offline shell. The catalog and app are all inside index.html. */
-const CACHE = "phrasexam-shell-v1.0.0";
+const CACHE = "phrasexam-shell-v1.1.0";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/favicon.svg", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

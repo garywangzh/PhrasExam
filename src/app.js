@@ -8,6 +8,7 @@
   const GUIDES = DATA.guides || {};
   const LOOKUP = DATA.lookup || [];
   const DB_NAME = "phrasexam";
+  const DB_VERSION = 2;
   const ACTIVE_SESSION_KEY = "phrasexam.activeSession";
 
   const RATINGS = {
@@ -54,6 +55,9 @@
     attempts: [],
     cardStates: new Map(),
     session: null,
+    bankEntries: [],
+    bankQuery: "",
+    bankFilter: "all",
     view: "home",
     guideTab: "clusters",
     historyTab: "log",
@@ -160,7 +164,7 @@
 
   function openDatabase() {
     return new Promise((resolve, reject) => {
-      const request = indexedDB.open(DB_NAME, 1);
+      const request = indexedDB.open(DB_NAME, DB_VERSION);
       request.onupgradeneeded = () => {
         const db = request.result;
         if (!db.objectStoreNames.contains("profiles")) {
@@ -172,6 +176,10 @@
         }
         if (!db.objectStoreNames.contains("sessions")) {
           db.createObjectStore("sessions", { keyPath: "profileId" });
+        }
+        if (!db.objectStoreNames.contains("writingBank")) {
+          // Device-level on purpose: every local profile reads the same bank.
+          db.createObjectStore("writingBank", { keyPath: "id" });
         }
       };
       request.onsuccess = () => resolve(request.result);
@@ -405,7 +413,7 @@
   async function deleteActiveProfile() {
     if (!state.profile) return;
     const name = state.profile.name;
-    if (!window.confirm(`Delete all progress and settings for “${name}”?\nOther profiles and the shared library are unaffected. This cannot be undone.`)) return;
+    if (!window.confirm(`Delete all progress and settings for “${name}”?\nOther profiles and the Writing bank are unaffected. This cannot be undone.`)) return;
     const id = state.profile.id;
     for (const a of state.attempts) await dbDelete("attempts", a.key || `${id}|${a.id}`);
     await dbDelete("sessions", id);
@@ -573,7 +581,7 @@
         .map(([id, label]) => `<button type="button" class="${theme === id ? "active" : ""}" data-action="set-theme" data-value="${id}">${label}</button>`)
         .join("")}</div></div>
       <div class="settings-block"><h3>Backup &amp; migration</h3><div class="menu-actions"><button type="button" class="btn secondary" data-action="trigger-import">Import backup</button><button type="button" class="btn secondary" data-action="export-all">Export all profiles</button></div><p class="field-help">Progress lives only in this browser. Export before switching devices or browsers, then import there. Backup files are never uploaded automatically.</p></div>
-      <div class="settings-block danger-block"><h3>Danger zone</h3><button type="button" class="btn danger-text" data-action="delete-profile">Delete this profile</button><p class="field-help">Deletes only the progress, history and drafts of “${escapeHtml(state.profile.name)}”. Other profiles and the shared library are unaffected.</p></div>`,
+      <div class="settings-block danger-block"><h3>Danger zone</h3><button type="button" class="btn danger-text" data-action="delete-profile">Delete this profile</button><p class="field-help">Deletes only the progress, history and drafts of “${escapeHtml(state.profile.name)}”. Other profiles and the shared Writing bank are unaffected.</p></div>`,
       { label: "Profile settings" }
     );
   }
@@ -622,6 +630,7 @@
     if (view === "home") renderHome();
     else if (view === "decks") renderDecks();
     else if (view === "library") renderLibrary();
+    else if (view === "bank") renderBank();
     else if (view === "history") renderHistory();
     window.scrollTo(0, 0);
     document.getElementById("main").focus({ preventScroll: true });
@@ -844,7 +853,7 @@
           .map(({ tag, seen, mastered, total }) => `<article class="tag-stat"><div><b>${tag === "word-choice" ? "Word choice" : tag === "preposition" ? "Prepositions" : tag === "tense" ? "Tense control" : "Collocation"}</b><span>${mastered} / ${total}</span></div><div class="progress"><i style="width:${progressPercent(seen, total)}%"></i></div><small>${seen} seen · ${mastered} mastered</small></article>`)
           .join("")}</div>
       </section>
-      <section class="section-block quick-links"><button type="button" class="quick-link" data-action="go-review"><span class="quick-icon">Aa</span><span><b>Review</b><small>Synonyms, tense, prepositions, set phrases</small></span><span aria-hidden="true">→</span></button><button type="button" class="quick-link" data-action="go-library"><span class="quick-icon">⌕</span><span><b>Search the library</b><small>${CARDS.length} practice items, with examples</small></span><span aria-hidden="true">→</span></button><button type="button" class="quick-link" data-action="go-history"><span class="quick-icon">↺</span><span><b>History &amp; coverage</b><small>Revisit every answer, rating and issue</small></span><span aria-hidden="true">→</span></button></section>
+      <section class="section-block quick-links"><button type="button" class="quick-link" data-action="go-review"><span class="quick-icon">Aa</span><span><b>Review</b><small>Synonyms, tense, prepositions, set phrases</small></span><span aria-hidden="true">→</span></button><button type="button" class="quick-link" data-action="go-library"><span class="quick-icon">⌕</span><span><b>Search the library</b><small>${CARDS.length} practice items, with examples</small></span><span aria-hidden="true">→</span></button><button type="button" class="quick-link writing-link" data-action="go-bank"><span class="quick-icon">★</span><span><b>Writing bank</b><small>${state.bankEntries.length} saved ${state.bankEntries.length === 1 ? "idea" : "ideas"} · collect examples, write your own sentences</small></span><span aria-hidden="true">→</span></button><button type="button" class="quick-link" data-action="go-history"><span class="quick-icon">↺</span><span><b>History &amp; coverage</b><small>Revisit every answer, rating and issue</small></span><span aria-hidden="true">→</span></button></section>
       <p class="backup-hint">Progress is stored only in this browser. Before switching devices, open your name in the top corner and choose “Export this profile”.</p>
     </div>`;
   }
@@ -989,6 +998,7 @@
       : null;
     const isExact = Boolean(matchedAnswer);
     const matchLabel = !isExact ? "Compare" : normalizeAnswer(matchedAnswer) === normalizeAnswer(reference) ? "Literal match" : "Accepted variant";
+    const banked = bankEntryForCard(card.id);
     const diffHtml = cur.skipped ? `<div class="skipped-box">No answer given. Read the reference once; this item will return later in the session.</div>` : renderDiff(reference, cur.input || "");
     return `${renderTypeBanner(card, true)}<div class="prompt-area revealed-prompt"><p class="prompt-kicker">${escapeHtml(TYPE_HELP[card.type]?.kicker || "PROMPT")} · CHECK</p><h1 class="prompt-zh small">${escapeHtml(card.prompt)}</h1>${card.contextZh ? `<p class="context-zh">${escapeHtml(card.contextZh)}</p>` : ""}${card.hint ? `<p class="hint-line"><span>Hint</span>${escapeHtml(card.hint)}</p>` : ""}${card.stem ? `<p class="stem-line">${escapeHtml(card.stem)}</p>` : ""}</div>
       <section class="compare-block" aria-label="Your answer and the reference">
@@ -998,6 +1008,7 @@
       ${cur.skipped ? "" : `<section class="diff-block"><div class="compare-label"><span>LITERAL DIFF</span><span class="diff-legend"><i class="same"></i>same <i class="missing"></i>in reference <i class="extra"></i>extra / changed</span></div><div class="diff-text">${diffHtml}</div><p class="field-help">Compares wording only, not meaning. A valid paraphrase may differ here. Check sense, precision, preposition, tense and collocation yourself.</p></section>`}
       ${card.example ? `<div class="model-box"><span>EXAMPLE</span><p>${escapeHtml(card.example)}</p></div>` : ""}
       ${card.note ? `<div class="note-box"><span>USAGE / CONTRAST</span><p>${escapeHtml(card.note)}</p></div>` : ""}
+      <div class="bank-save-row"><button type="button" class="bank-save-btn ${banked ? "saved" : ""}" data-action="${banked ? "open-bank-entry" : "bank-add"}" data-card-id="${escapeHtml(card.id)}" ${banked ? `data-entry-id="${escapeHtml(banked.id)}"` : ""}><span class="bank-star" aria-hidden="true">${banked ? "★" : "☆"}</span><span><b>${banked ? "Saved in Writing bank" : "Save to Writing bank"}</b><small>${banked ? "Open the shared bank and write your own sentence." : "Collect this expression, then write a sentence of your own."}</small></span></button></div>
       <section class="rating-block">
         <div class="cause-row"><span class="cause-label">Tag an issue (optional, for 1–2)</span><div class="cause-chips">${CAUSES.map((c) => `<button type="button" class="cause-chip ${cur.causes?.includes(c.id) ? "selected" : ""}" aria-pressed="${cur.causes?.includes(c.id) ? "true" : "false"}" data-action="toggle-cause" data-cause="${c.id}" title="Shortcut ${c.key}">${c.label}<kbd>${c.key}</kbd></button>`).join("")}</div></div>
         <p class="rating-question">After comparing, how did you do?</p>
@@ -1292,7 +1303,7 @@
     const visible = results.slice(0, state.libraryLimit);
     document.getElementById("librarySummary").textContent = state.libraryQuery.trim() || state.libraryType !== "all" ? `Found ${results.length} practice ${results.length === 1 ? "item" : "items"}${lookup.length ? ` · ${lookup.length} polysemy entries` : ""}` : `${CARDS.length} practice items. Search also checks polysemy.`;
     listEl.innerHTML = `${visible
-      .map((c) => `<details class="lib-item"><summary><span class="type-badge small">${escapeHtml(TYPE_SHORT[c.type] || c.type)}</span><span class="lib-prompt">${escapeHtml(c.prompt)}</span><span class="lib-answer">${escapeHtml(c.answers?.[0] || c.answer || "")}</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="lib-body"><div class="lib-main"><div class="reference-answer">${escapeHtml(c.answers?.[0] || c.answer || "")}</div>${(c.answers?.length > 1 || c.variants?.length) ? `<div class="variant-line"><b>Also accepted</b>${[...new Set([...(c.answers || []), ...(c.variants || [])])].map((a) => `<span>${escapeHtml(a)}</span>`).join("")}</div>` : ""}${c.contextZh ? `<p class="zh-context">${escapeHtml(c.contextZh)}</p>` : ""}${c.hint ? `<p class="field-help">Hint: ${escapeHtml(c.hint)}</p>` : ""}${c.example ? `<p class="example-line">${escapeHtml(c.example)}</p>` : ""}${c.note ? `<p class="note-line">${escapeHtml(c.note)}</p>` : ""}</div><div class="lib-tools"><div class="lib-tags">${(c.tags || []).slice(0, 6).map((t) => `<span>${escapeHtml(t)}</span>`).join("")}</div><button type="button" class="btn primary small" data-action="practice-one" data-id="${escapeHtml(c.id)}">Practise this item</button></div></div></details>`)
+      .map((c) => { const banked = bankEntryForCard(c.id); return `<details class="lib-item"><summary><span class="type-badge small">${escapeHtml(TYPE_SHORT[c.type] || c.type)}</span><span class="lib-prompt">${escapeHtml(c.prompt)}</span><span class="lib-answer">${escapeHtml(c.answers?.[0] || c.answer || "")}</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="lib-body"><div class="lib-main"><div class="reference-answer">${escapeHtml(c.answers?.[0] || c.answer || "")}</div>${(c.answers?.length > 1 || c.variants?.length) ? `<div class="variant-line"><b>Also accepted</b>${[...new Set([...(c.answers || []), ...(c.variants || [])])].map((a) => `<span>${escapeHtml(a)}</span>`).join("")}</div>` : ""}${c.contextZh ? `<p class="zh-context">${escapeHtml(c.contextZh)}</p>` : ""}${c.hint ? `<p class="field-help">Hint: ${escapeHtml(c.hint)}</p>` : ""}${c.example ? `<p class="example-line">${escapeHtml(c.example)}</p>` : ""}${c.note ? `<p class="note-line">${escapeHtml(c.note)}</p>` : ""}</div><div class="lib-tools"><div class="lib-tags">${(c.tags || []).slice(0, 6).map((t) => `<span>${escapeHtml(t)}</span>`).join("")}</div><div class="lib-actions"><button type="button" class="bank-mini ${banked ? "saved" : ""}" data-action="${banked ? "open-bank-entry" : "bank-add"}" data-card-id="${escapeHtml(c.id)}" ${banked ? `data-entry-id="${escapeHtml(banked.id)}"` : ""}>${banked ? "★ Saved" : "☆ Save to bank"}</button><button type="button" class="btn primary small" data-action="practice-one" data-id="${escapeHtml(c.id)}">Practise this item</button></div></div></div></details>`; })
       .join("")}
       ${lookup.length ? `<h2 class="section-title">Polysemy lookup</h2>${lookup.map((x) => `<details class="lib-item lookup-item"><summary><span class="type-badge small">Senses</span><span class="lib-prompt">${escapeHtml(x.title)}</span><span class="lib-answer">${escapeHtml(x.subtitle || "")}</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="lib-body"><p class="note-line">${escapeHtml(x.body || "")}</p></div></details>`).join("")}` : ""}
       ${!visible.length && !lookup.length ? `<div class="empty-state"><strong>No results.</strong><span>Try a shorter Chinese or English keyword, or switch back to All.</span></div>` : ""}
@@ -1301,6 +1312,253 @@
 
   function practiceIds(ids, title) {
     return beginSession(ids, title || "Topic review", "deck");
+  }
+
+  // ---------------------------------------------------------------------------
+  // Writing bank: device-shared collection of good examples and own sentences
+  // ---------------------------------------------------------------------------
+
+  function bankEntryForCard(cardId) {
+    return state.bankEntries.find((entry) => entry.cardId === cardId);
+  }
+
+  async function addCardToBank(cardId) {
+    const card = CARD_BY_ID.get(cardId);
+    if (!card) return;
+    const existing = bankEntryForCard(cardId);
+    if (existing) {
+      openBankEntry(existing.id);
+      return;
+    }
+    const now = Date.now();
+    const entry = {
+      id: uid(),
+      cardId: card.id,
+      expression: card.answers?.[0] || card.answer || card.prompt,
+      meaning: card.prompt || "",
+      example: card.example || "",
+      contextZh: card.contextZh || "",
+      sourceRef: card.sourceRef || "PhrasExam",
+      tags: [...(card.tags || [])],
+      sentence: "",
+      note: "",
+      createdAt: now,
+      updatedAt: now,
+    };
+    await dbPut("writingBank", entry);
+    state.bankEntries.push(entry);
+    toast("Saved to Writing bank. Add your own sentence.", "success");
+    if (state.view === "session") renderSession();
+    else if (state.view === "library") renderLibraryList();
+  }
+
+  function openBankEntry(entryId) {
+    navigate("bank");
+    requestAnimationFrame(() => {
+      const el = document.querySelector(`[data-bank-id="${CSS.escape(entryId)}"]`);
+      if (!el) return;
+      el.scrollIntoView({ block: "center", behavior: "smooth" });
+      el.classList.add("attention");
+      el.querySelector("textarea")?.focus({ preventScroll: true });
+      setTimeout(() => el.classList.remove("attention"), 1300);
+    });
+  }
+
+  function openNewIdea() {
+    openOverlay(
+      `<div class="modal-head"><div><p class="eyebrow">WRITING BANK</p><h2>New writing idea</h2></div><button type="button" class="icon-btn" data-action="close-overlay" aria-label="Close">×</button></div>
+      <p class="subtle">Keep an expression you want to use in an essay, then write a sentence of your own. It will be saved for every profile on this device.</p>
+      <label class="field-label" for="ideaExpression">Expression or phrase to collect</label>
+      <input id="ideaExpression" class="input" maxlength="240" autocomplete="off" placeholder="e.g. a growing number of" data-autofocus>
+      <label class="field-label" for="ideaMeaning">Meaning / prompt <span class="optional-tag">optional</span></label>
+      <input id="ideaMeaning" class="input" maxlength="300" autocomplete="off" placeholder="Chinese meaning or context">
+      <label class="field-label" for="ideaExample">Model example <span class="optional-tag">optional</span></label>
+      <textarea id="ideaExample" class="input bank-modal-textarea" rows="2" maxlength="1200" placeholder="The example that caught your attention"></textarea>
+      <label class="field-label" for="ideaSentence">Your own sentence <span class="optional-tag">can finish later</span></label>
+      <textarea id="ideaSentence" class="input bank-modal-textarea" rows="3" maxlength="1200" placeholder="Write your own sentence using the expression…"></textarea>
+      <div id="ideaError" class="answer-error" role="alert" hidden></div>
+      <div class="menu-actions"><button type="button" class="btn primary" data-action="create-bank-idea">Save to Writing bank</button><button type="button" class="btn secondary" data-action="close-overlay">Cancel</button></div>`,
+      { label: "New writing idea", wide: true }
+    );
+  }
+
+  async function createBankIdea() {
+    const expression = document.getElementById("ideaExpression")?.value.trim() || "";
+    if (!expression) {
+      const error = document.getElementById("ideaError");
+      error.textContent = "Add an expression or phrase first.";
+      error.hidden = false;
+      document.getElementById("ideaExpression")?.focus();
+      return;
+    }
+    const now = Date.now();
+    const entry = {
+      id: uid(),
+      cardId: "",
+      expression: expression.slice(0, 240),
+      meaning: (document.getElementById("ideaMeaning")?.value || "").trim().slice(0, 300),
+      example: (document.getElementById("ideaExample")?.value || "").trim().slice(0, 1200),
+      contextZh: "",
+      sourceRef: "Custom writing idea",
+      tags: ["custom"],
+      sentence: (document.getElementById("ideaSentence")?.value || "").trim().slice(0, 1200),
+      note: "",
+      createdAt: now,
+      updatedAt: now,
+    };
+    await dbPut("writingBank", entry);
+    state.bankEntries.push(entry);
+    closeOverlay();
+    toast("Writing idea saved.", "success");
+    navigate("bank");
+    requestAnimationFrame(() => {
+      const el = document.querySelector(`[data-bank-id="${CSS.escape(entry.id)}"]`);
+      if (el) {
+        el.scrollIntoView({ block: "center", behavior: "smooth" });
+        el.classList.add("attention");
+        setTimeout(() => el.classList.remove("attention"), 1300);
+      }
+    });
+  }
+
+  const bankSaveTimers = new Map();
+
+  function updateBankField(target) {
+    const entry = state.bankEntries.find((item) => item.id === target.dataset.bankId);
+    if (!entry) return;
+    const field = target.dataset.bankField;
+    if (!["sentence", "note"].includes(field)) return;
+    entry[field] = target.value;
+    entry.updatedAt = Date.now();
+    updateBankStatus(entry);
+    clearTimeout(bankSaveTimers.get(entry.id));
+    bankSaveTimers.set(
+      entry.id,
+      setTimeout(() => {
+        bankSaveTimers.delete(entry.id);
+        dbPut("writingBank", entry).catch((error) => toast("Could not save the writing idea: " + error.message, "error"));
+      }, 220)
+    );
+  }
+
+  function flushBankField(target) {
+    const entry = state.bankEntries.find((item) => item.id === target.dataset.bankId);
+    if (!entry) return;
+    clearTimeout(bankSaveTimers.get(entry.id));
+    bankSaveTimers.delete(entry.id);
+    entry.updatedAt = Date.now();
+    dbPut("writingBank", entry).catch(() => {});
+  }
+
+  function updateBankStatus(entry) {
+    const status = document.getElementById(`bank-status-${entry.id}`);
+    if (!status) return;
+    const ready = Boolean(entry.sentence.trim());
+    status.textContent = ready ? "Sentence saved" : "Draft · write your sentence";
+    status.className = `bank-state ${ready ? "ready" : "draft"}`;
+  }
+
+  async function deleteBankEntry(entryId) {
+    const entry = state.bankEntries.find((item) => item.id === entryId);
+    if (!entry) return;
+    const label = String(entry.expression || "this writing idea").slice(0, 80);
+    if (!window.confirm(`Delete “${label}” from Writing bank for every profile on this device?`)) return;
+    clearTimeout(bankSaveTimers.get(entryId));
+    bankSaveTimers.delete(entryId);
+    await dbDelete("writingBank", entryId);
+    state.bankEntries = state.bankEntries.filter((item) => item.id !== entryId);
+    toast("Writing idea deleted.");
+    renderBank();
+  }
+
+  function bankMatches(entry, query, filter) {
+    if (filter === "ready" && !entry.sentence.trim()) return false;
+    if (filter === "drafts" && entry.sentence.trim()) return false;
+    if (!query) return true;
+    const haystack = [entry.expression, entry.meaning, entry.example, entry.contextZh, entry.sentence, entry.note, entry.sourceRef, ...(entry.tags || [])].join("\n").toLocaleLowerCase("zh-CN");
+    return haystack.includes(query);
+  }
+
+  function renderBank() {
+    const total = state.bankEntries.length;
+    const ready = state.bankEntries.filter((entry) => entry.sentence.trim()).length;
+    document.getElementById("main").innerHTML = `<div class="page bank-page">
+      <div class="page-heading"><div><p class="eyebrow">SHARED ON THIS DEVICE · ALL PROFILES</p><h1>Writing bank</h1></div><button type="button" class="btn primary" data-action="new-bank-idea">＋ New idea</button></div>
+      <div class="guide-intro"><strong>Good examples become your sentences.</strong> Save an expression you want to use in an essay, then write your own sentence. Every profile on this device shares this bank; deleting a profile does not delete it.</div>
+      <div class="bank-summary"><span><b>${total}</b> saved ${total === 1 ? "idea" : "ideas"}</span><span><b>${ready}</b> with my sentence</span><span><b>${total - ready}</b> still drafting</span></div>
+      <div class="bank-toolbar"><div class="library-search"><span aria-hidden="true">⌕</span><label class="sr-only" for="bankSearch">Search saved expressions, sentences or notes</label><input id="bankSearch" class="input" type="search" value="${escapeHtml(state.bankQuery)}" placeholder="Search expressions, sentences or notes…" autocomplete="off"><button type="button" class="icon-btn" data-action="clear-bank-search" aria-label="Clear search" ${state.bankQuery ? "" : "hidden"}>×</button></div><div class="segmented" role="group" aria-label="Filter writing ideas"><button type="button" class="${state.bankFilter === "all" ? "active" : ""}" data-action="bank-filter" data-filter="all">All</button><button type="button" class="${state.bankFilter === "ready" ? "active" : ""}" data-action="bank-filter" data-filter="ready">With my sentence</button><button type="button" class="${state.bankFilter === "drafts" ? "active" : ""}" data-action="bank-filter" data-filter="drafts">Drafts</button></div></div>
+      <div id="bankList" class="bank-list"></div>
+    </div>`;
+    const search = document.getElementById("bankSearch");
+    search.addEventListener("input", () => {
+      state.bankQuery = search.value;
+      const clear = document.querySelector('[data-action="clear-bank-search"]');
+      if (clear) clear.hidden = !search.value;
+      renderBankList();
+    });
+    renderBankList();
+  }
+
+  function renderBankList() {
+    const list = document.getElementById("bankList");
+    if (!list) return;
+    const query = state.bankQuery.trim().toLocaleLowerCase("zh-CN");
+    const entries = state.bankEntries
+      .filter((entry) => bankMatches(entry, query, state.bankFilter))
+      .slice()
+      .sort((a, b) => (b.updatedAt || b.createdAt || 0) - (a.updatedAt || a.createdAt || 0));
+    if (!entries.length) {
+      const emptyTitle = state.bankEntries.length ? "No writing ideas match this view." : "No saved writing ideas yet.";
+      const emptyText = state.bankEntries.length ? "Try another filter or clear the search." : "When an example catches your eye in a review card, choose “Save to Writing bank”. You can also add one from scratch.";
+      list.innerHTML = `<div class="empty-state"><strong>${emptyTitle}</strong><span>${emptyText}</span>${state.bankEntries.length ? "" : `<button type="button" class="btn secondary" data-action="new-bank-idea">＋ Add a writing idea</button>`}</div>`;
+      return;
+    }
+    list.innerHTML = entries
+      .map((entry) => {
+        const ready = Boolean(entry.sentence.trim());
+        return `<article class="bank-card" data-bank-id="${escapeHtml(entry.id)}" id="bank-${escapeHtml(entry.id)}">
+          <header class="bank-card-head"><div class="bank-idea"><p class="eyebrow">${entry.cardId ? "SAVED FROM YOUR LIBRARY" : "CUSTOM WRITING IDEA"}</p><h2>${escapeHtml(entry.expression || "Untitled expression")}</h2>${entry.meaning ? `<p class="bank-meaning">${escapeHtml(entry.meaning)}</p>` : ""}</div><span id="bank-status-${escapeHtml(entry.id)}" class="bank-state ${ready ? "ready" : "draft"}">${ready ? "Sentence saved" : "Draft · write your sentence"}</span></header>
+          ${entry.example || entry.contextZh ? `<div class="bank-model"><span>MODEL</span><p>${escapeHtml(entry.example || entry.contextZh)}</p></div>` : ""}
+          <div class="bank-editor">
+            <label for="bank-sentence-${escapeHtml(entry.id)}">Your own sentence <small>Use the expression naturally; make the idea yours.</small></label>
+            <textarea id="bank-sentence-${escapeHtml(entry.id)}" class="answer-input bank-sentence" rows="3" maxlength="1200" spellcheck="false" placeholder="Write your own sentence using this expression…" data-bank-field="sentence" data-bank-id="${escapeHtml(entry.id)}">${escapeHtml(entry.sentence || "")}</textarea>
+            <label for="bank-note-${escapeHtml(entry.id)}">Note for your essay <small>Optional — where or how you might use it.</small></label>
+            <textarea id="bank-note-${escapeHtml(entry.id)}" class="input bank-note" rows="2" maxlength="800" placeholder="Optional note…" data-bank-field="note" data-bank-id="${escapeHtml(entry.id)}">${escapeHtml(entry.note || "")}</textarea>
+            <div class="bank-card-foot"><span class="bank-provenance">${escapeHtml(entry.sourceRef || "PhrasExam")} · ${new Date(entry.updatedAt || entry.createdAt || Date.now()).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span><button type="button" class="btn text-link danger-link" data-action="delete-bank-entry" data-bank-id="${escapeHtml(entry.id)}">Delete from bank</button></div>
+          </div>
+        </article>`;
+      })
+      .join("");
+  }
+
+  async function mergeWritingBank(importedEntries) {
+    if (!Array.isArray(importedEntries) || !importedEntries.length) return 0;
+    const byId = new Map(state.bankEntries.map((entry) => [entry.id, entry]));
+    let changed = 0;
+    for (const raw of importedEntries) {
+      if (!raw || typeof raw.id !== "string" || typeof raw.expression !== "string" || !raw.expression.trim()) continue;
+      const incoming = {
+        id: raw.id,
+        cardId: typeof raw.cardId === "string" ? raw.cardId : "",
+        expression: raw.expression.slice(0, 240),
+        meaning: typeof raw.meaning === "string" ? raw.meaning.slice(0, 300) : "",
+        example: typeof raw.example === "string" ? raw.example.slice(0, 1200) : "",
+        contextZh: typeof raw.contextZh === "string" ? raw.contextZh.slice(0, 1200) : "",
+        sourceRef: typeof raw.sourceRef === "string" ? raw.sourceRef.slice(0, 300) : "Imported writing idea",
+        tags: Array.isArray(raw.tags) ? raw.tags.filter((tag) => typeof tag === "string").slice(0, 20) : [],
+        sentence: typeof raw.sentence === "string" ? raw.sentence.slice(0, 1200) : "",
+        note: typeof raw.note === "string" ? raw.note.slice(0, 800) : "",
+        createdAt: Number.isFinite(raw.createdAt) ? raw.createdAt : Date.now(),
+        updatedAt: Number.isFinite(raw.updatedAt) ? raw.updatedAt : Date.now(),
+      };
+      const existing = byId.get(incoming.id);
+      if (existing && (existing.updatedAt || 0) >= (incoming.updatedAt || 0)) continue;
+      await dbPut("writingBank", incoming);
+      byId.set(incoming.id, incoming);
+      changed += 1;
+    }
+    state.bankEntries = [...byId.values()];
+    return changed;
   }
 
   // ---------------------------------------------------------------------------
@@ -1389,6 +1647,7 @@
       exportedAt: new Date().toISOString(),
       profile: { name: profile.name, createdAt: profile.createdAt, settings: profile.settings || {} },
       attempts: attempts.map((a) => ({ ...a, profileId: undefined, key: undefined })),
+      writingBank: state.bankEntries.map((entry) => ({ ...entry })),
     };
   }
 
@@ -1417,7 +1676,7 @@
     for (const p of state.profiles) {
       profiles.push({ id: p.id, name: p.name, createdAt: p.createdAt, lastUsedAt: p.lastUsedAt, settings: p.settings || {}, attempts: (await attemptsForProfile(p.id)).map((a) => ({ ...a, profileId: undefined, key: undefined })) });
     }
-    downloadJson(`PhrasExam-all-profiles-${dateKey(Date.now())}.json`, { schema: "phrasexam-all-backup", version: 1, exportedAt: new Date().toISOString(), profiles });
+    downloadJson(`PhrasExam-all-profiles-${dateKey(Date.now())}.json`, { schema: "phrasexam-all-backup", version: 1, exportedAt: new Date().toISOString(), profiles, writingBank: state.bankEntries.map((entry) => ({ ...entry })) });
     toast("All profiles exported.", "success");
   }
 
@@ -1458,11 +1717,11 @@
     }
     if (!obj || ![1].includes(obj.version)) throw new Error("This backup version is not supported.");
     if (obj.schema === "phrasexam-backup" && Array.isArray(obj.attempts)) {
-      return { kind: "single", obj, attempts: normalizeImportedAttempts(obj.attempts) };
+      return { kind: "single", obj, attempts: normalizeImportedAttempts(obj.attempts), bankEntries: Array.isArray(obj.writingBank) ? obj.writingBank : [] };
     }
     if (obj.schema === "phrasexam-all-backup" && Array.isArray(obj.profiles)) {
       const profiles = obj.profiles.map((p) => ({ ...p, attempts: normalizeImportedAttempts(p.attempts) }));
-      return { kind: "all", obj, profiles };
+      return { kind: "all", obj, profiles, bankEntries: Array.isArray(obj.writingBank) ? obj.writingBank : [] };
     }
     throw new Error("This backup file could not be recognised.");
   }
@@ -1478,10 +1737,10 @@
       if (parsedText.kind === "single") {
         const p = parsedText.obj.profile || {};
         const name = cleanName(p.name) || "Imported profile";
-        openOverlay(`<div class="modal-head"><div><p class="eyebrow">IMPORT BACKUP</p><h2>${escapeHtml(name)}</h2></div></div><p class="subtle">This file contains ${parsedText.attempts.length} valid attempt records. Choose how to save them:</p><div class="menu-actions vertical"><button type="button" class="btn primary" data-action="import-new">Create a new profile</button><button type="button" class="btn secondary" data-action="import-merge" ${state.profile ? "" : "disabled"}>Merge into current profile${state.profile ? ` (${escapeHtml(state.profile.name)})` : ""}</button><button type="button" class="btn text-link" data-action="cancel-import">Cancel</button></div><p class="field-help">Merging de-duplicates by record ID and replays item states in time order. An unfinished session in the current profile is left untouched.</p>`, { label: "Import backup" });
+        openOverlay(`<div class="modal-head"><div><p class="eyebrow">IMPORT BACKUP</p><h2>${escapeHtml(name)}</h2></div></div><p class="subtle">This file contains ${parsedText.attempts.length} valid attempt records${parsedText.bankEntries.length ? ` and ${parsedText.bankEntries.length} Writing bank ${parsedText.bankEntries.length === 1 ? "idea" : "ideas"}` : ""}. Choose how to save them:</p><div class="menu-actions vertical"><button type="button" class="btn primary" data-action="import-new">Create a new profile</button><button type="button" class="btn secondary" data-action="import-merge" ${state.profile ? "" : "disabled"}>Merge into current profile${state.profile ? ` (${escapeHtml(state.profile.name)})` : ""}</button><button type="button" class="btn text-link" data-action="cancel-import">Cancel</button></div><p class="field-help">Merging de-duplicates attempts by record ID and replays item states in time order. Writing bank ideas are merged into the device-shared bank by ID, keeping the newer version. An unfinished session is left untouched.</p>`, { label: "Import backup" });
       } else {
         const attempts = parsedText.profiles.reduce((sum, p) => sum + p.attempts.length, 0);
-        openOverlay(`<div class="modal-head"><div><p class="eyebrow">IMPORT ALL PROFILES</p><h2>${parsedText.profiles.length} profiles</h2></div></div><p class="subtle">${attempts} valid attempts in total. Each profile will be imported as a new one; duplicate names receive an “(imported)” suffix.</p><div class="menu-actions"><button type="button" class="btn primary" data-action="import-all">Import all as new profiles</button><button type="button" class="btn text-link" data-action="cancel-import">Cancel</button></div>`, { label: "Import all profiles" });
+        openOverlay(`<div class="modal-head"><div><p class="eyebrow">IMPORT ALL PROFILES</p><h2>${parsedText.profiles.length} profiles</h2></div></div><p class="subtle">${attempts} valid attempts${parsedText.bankEntries.length ? ` and ${parsedText.bankEntries.length} shared Writing bank ${parsedText.bankEntries.length === 1 ? "idea" : "ideas"}` : ""} in total. Each profile will be imported as a new one; duplicate names receive an “(imported)” suffix. Bank ideas are merged into this device’s shared bank.</p><div class="menu-actions"><button type="button" class="btn primary" data-action="import-all">Import all as new profiles</button><button type="button" class="btn text-link" data-action="cancel-import">Cancel</button></div>`, { label: "Import all profiles" });
       }
     } catch (error) {
       showImportError(error.message || "Could not read the backup.");
@@ -1502,6 +1761,7 @@
     for (const a of parsed.attempts) {
       await dbPut("attempts", { ...a, id: a.id, key: `${profile.id}|${a.id}`, profileId: profile.id });
     }
+    await mergeWritingBank(parsed.bankEntries);
     pendingImport = null;
     closeOverlay();
     await enterProfile(profile.id, { fromChooser: true });
@@ -1520,6 +1780,7 @@
     }
     state.attempts = await attemptsForProfile(state.profile.id);
     await rebuildStates();
+    await mergeWritingBank(parsed.bankEntries);
     pendingImport = null;
     closeOverlay();
     renderChrome();
@@ -1542,6 +1803,7 @@
       }
       count += 1;
     }
+    await mergeWritingBank(parsed.bankEntries);
     pendingImport = null;
     closeOverlay();
     toast(`Imported ${count} ${count === 1 ? "profile" : "profiles"} and ${records} ${records === 1 ? "record" : "records"}.`, "success");
@@ -1635,6 +1897,9 @@
         case "go-library":
           navigate("library");
           break;
+        case "go-bank":
+          navigate("bank");
+          break;
         case "go-history":
           state.historyTab = "log";
           navigate("history");
@@ -1719,6 +1984,31 @@
           renderHistory();
           window.scrollTo(0, 0);
           break;
+        case "bank-add":
+          await addCardToBank(target.dataset.cardId);
+          break;
+        case "open-bank-entry":
+          openBankEntry(target.dataset.entryId || bankEntryForCard(target.dataset.cardId)?.id);
+          break;
+        case "new-bank-idea":
+          openNewIdea();
+          break;
+        case "create-bank-idea":
+          await createBankIdea();
+          break;
+        case "delete-bank-entry":
+          await deleteBankEntry(target.dataset.bankId);
+          break;
+        case "bank-filter":
+          state.bankFilter = target.dataset.filter || "all";
+          renderBank();
+          break;
+        case "clear-bank-search": {
+          state.bankQuery = "";
+          renderBank();
+          document.getElementById("bankSearch")?.focus();
+          break;
+        }
         case "print-guide":
           window.print();
           break;
@@ -1743,6 +2033,16 @@
   document.getElementById("fileInput").addEventListener("change", async (event) => {
     const file = event.target.files?.[0];
     if (file) await handleImportFile(file);
+  });
+
+  document.addEventListener("input", (event) => {
+    const target = event.target.closest?.("[data-bank-field]");
+    if (target) updateBankField(target);
+  });
+
+  document.addEventListener("focusout", (event) => {
+    const target = event.target.closest?.("[data-bank-field]");
+    if (target) flushBankField(target);
   });
 
   document.addEventListener("keydown", async (event) => {
@@ -1859,6 +2159,7 @@
     try {
       state.db = await openDatabase();
       state.profiles = await dbGetAll("profiles");
+      state.bankEntries = await dbGetAll("writingBank");
     } catch (error) {
       document.getElementById("main").innerHTML = `<div class="page"><div class="empty-state"><strong>Could not open local storage.</strong><span>Make sure private browsing is not blocking storage. Error: ${escapeHtml(error.message || error)}</span></div></div>`;
       return;
@@ -1887,7 +2188,7 @@
   window.PhrasExam = {
     ready: null,
     data: DATA,
-    getState: () => ({ profiles: state.profiles.map((p) => ({ id: p.id, name: p.name, settings: p.settings })), profileId: state.profile?.id || null, view: state.view, session: state.session, attempts: state.attempts, cardStates: Object.fromEntries(state.cardStates), plan: state.lastPlan }),
+    getState: () => ({ profiles: state.profiles.map((p) => ({ id: p.id, name: p.name, settings: p.settings })), profileId: state.profile?.id || null, view: state.view, session: state.session, attempts: state.attempts, cardStates: Object.fromEntries(state.cardStates), plan: state.lastPlan, bankEntries: state.bankEntries.map((entry) => ({ ...entry })) }),
     getCard: (id) => CARD_BY_ID.get(id),
     getPlan,
   };
