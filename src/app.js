@@ -39,6 +39,13 @@
     translation: "Translation",
     choice: "Choice",
   };
+  const TYPE_HELP = {
+    prep: { kicker: "MEANING TO EXPRESS", instruction: "Write the English prepositional expression for this meaning." },
+    chunk: { kicker: "MEANING TO EXPRESS", instruction: "Write the English collocation for this meaning." },
+    fourchar: { kicker: "CHINESE SET PHRASE", instruction: "Complete the English expression from the Chinese context and cue." },
+    translation: { kicker: "CHINESE SENTENCE", instruction: "Translate the Chinese sentence into English." },
+    choice: { kicker: "MEANING TO EXPRESS", instruction: "Write the most precise word or phrase for this meaning." },
+  };
 
   const state = {
     db: null,
@@ -933,7 +940,7 @@
       </header>
       <div class="session-scroll">
         <article class="study-card type-${escapeHtml(card.type)}">
-          <div class="card-topline"><span class="type-badge">${escapeHtml(TYPE_LABEL[card.type] || card.type)}</span><span class="source-note">${escapeHtml(SOURCES[card.source]?.label || card.source || "")}</span></div>
+          <div class="card-topline"><span class="source-note">${escapeHtml(SOURCES[card.source]?.label || card.source || "")}</span></div>
           ${!cur.revealed ? renderAsk(card, cur) : renderReview(card, cur)}
         </article>
         <p class="session-footnote">${s.mode === "diagnostic" ? "No daily limit. Skip what you do not know and answer honestly." : "Write first, then check. Your rating only schedules the next review."}</p>
@@ -943,11 +950,21 @@
     if (!cur.revealed) requestAnimationFrame(() => document.getElementById("answerInput")?.focus({ preventScroll: true }));
   }
 
+  function renderTypeBanner(card, compact = false) {
+    const help = TYPE_HELP[card.type] || { instruction: "Write your English answer." };
+    return `<div class="question-type type-${escapeHtml(card.type)} ${compact ? "compact" : ""}">
+      <span class="qt-label">Question type</span>
+      <strong class="qt-name">${escapeHtml(TYPE_LABEL[card.type] || card.type)}</strong>
+      ${card.setTitle ? `<span class="qt-set">Set · ${escapeHtml(card.setTitle)}</span>` : ""}
+      ${compact ? "" : `<p class="qt-instruction">${escapeHtml(help.instruction)}</p>`}
+    </div>`;
+  }
+
   function renderAsk(card, cur) {
     const isTranslation = card.type === "translation";
     const placeholder = isTranslation ? "Write your full translation…" : card.type === "choice" ? "Write the most precise English word…" : "Write the English expression…";
-    return `<div class="prompt-area">
-        <p class="prompt-kicker">${isTranslation ? "Translate this sentence into English" : card.type === "choice" ? "Choose the most precise word for this meaning" : "Express this in English"}</p>
+    return `${renderTypeBanner(card)}<div class="prompt-area">
+        <p class="prompt-kicker">${escapeHtml(TYPE_HELP[card.type]?.kicker || "PROMPT")}</p>
         <h1 class="prompt-zh">${escapeHtml(card.prompt)}</h1>
         ${card.contextZh ? `<p class="context-zh">${escapeHtml(card.contextZh)}</p>` : ""}
         ${card.hint ? `<p class="hint-line"><span>Hint</span>${escapeHtml(card.hint)}</p>` : ""}
@@ -967,12 +984,16 @@
   function renderReview(card, cur) {
     const reference = card.answers?.[0] || card.answer || "";
     const extraAnswers = [...new Set([...(card.answers || []), ...(card.variants || [])].filter((x) => x && x !== reference))];
-    const isExact = !cur.skipped && (card.answers || [card.answer]).some((a) => normalizeAnswer(a) === normalizeAnswer(cur.input));
+    const matchedAnswer = !cur.skipped
+      ? (card.answers || [card.answer]).find((a) => normalizeAnswer(a) === normalizeAnswer(cur.input))
+      : null;
+    const isExact = Boolean(matchedAnswer);
+    const matchLabel = !isExact ? "Compare" : normalizeAnswer(matchedAnswer) === normalizeAnswer(reference) ? "Literal match" : "Accepted variant";
     const diffHtml = cur.skipped ? `<div class="skipped-box">No answer given. Read the reference once; this item will return later in the session.</div>` : renderDiff(reference, cur.input || "");
-    return `<div class="prompt-area revealed-prompt"><p class="prompt-kicker">${escapeHtml(TYPE_LABEL[card.type] || "Prompt")} · CHECK</p><h1 class="prompt-zh small">${escapeHtml(card.prompt)}</h1>${card.contextZh ? `<p class="context-zh">${escapeHtml(card.contextZh)}</p>` : ""}${card.hint ? `<p class="hint-line"><span>Hint</span>${escapeHtml(card.hint)}</p>` : ""}${card.stem ? `<p class="stem-line">${escapeHtml(card.stem)}</p>` : ""}</div>
+    return `${renderTypeBanner(card, true)}<div class="prompt-area revealed-prompt"><p class="prompt-kicker">${escapeHtml(TYPE_HELP[card.type]?.kicker || "PROMPT")} · CHECK</p><h1 class="prompt-zh small">${escapeHtml(card.prompt)}</h1>${card.contextZh ? `<p class="context-zh">${escapeHtml(card.contextZh)}</p>` : ""}${card.hint ? `<p class="hint-line"><span>Hint</span>${escapeHtml(card.hint)}</p>` : ""}${card.stem ? `<p class="stem-line">${escapeHtml(card.stem)}</p>` : ""}</div>
       <section class="compare-block" aria-label="Your answer and the reference">
         <div class="answer-column mine"><div class="compare-label">YOUR ANSWER <span>${cur.skipped ? "BLANK" : "EDIT BEFORE RATING"}</span></div><div class="typed-answer ${cur.skipped ? "empty" : ""}">${cur.skipped ? "(blank)" : escapeHtml(cur.input || "")}</div></div>
-        <div class="answer-column reference"><div class="compare-label"><span>REFERENCE</span><span class="match-pill ${isExact ? "ok" : ""}">${isExact ? "Literal match" : "Compare"}</span></div><div class="reference-answer">${escapeHtml(reference)}</div>${extraAnswers.length ? `<div class="variant-line"><b>Also accepted</b>${extraAnswers.map((x) => `<span>${escapeHtml(x)}</span>`).join("")}</div>` : ""}</div>
+        <div class="answer-column reference"><div class="compare-label"><span>REFERENCE</span><span class="match-pill ${isExact ? "ok" : ""}">${escapeHtml(matchLabel)}</span></div><div class="reference-answer">${escapeHtml(reference)}</div>${extraAnswers.length ? `<div class="variant-line"><b>Also accepted</b>${extraAnswers.map((x) => `<span>${escapeHtml(x)}</span>`).join("")}</div>` : ""}</div>
       </section>
       ${cur.skipped ? "" : `<section class="diff-block"><div class="compare-label"><span>LITERAL DIFF</span><span class="diff-legend"><i class="same"></i>same <i class="missing"></i>in reference <i class="extra"></i>extra / changed</span></div><div class="diff-text">${diffHtml}</div><p class="field-help">Compares wording only, not meaning. A valid paraphrase may differ here. Check sense, precision, preposition, tense and collocation yourself.</p></section>`}
       ${card.example ? `<div class="model-box"><span>EXAMPLE</span><p>${escapeHtml(card.example)}</p></div>` : ""}

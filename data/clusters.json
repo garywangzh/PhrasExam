@@ -6,12 +6,54 @@
     "intro": "都能译成“导致／引起”，但语气、搭配和是否唯一原因不同。完形和写作不要只反复用 cause。",
     "contrast": "A causes B 最直接；A leads to / results in B 强调结果；A contributes to B 只表示起促成作用；A gives rise to B 常引出问题、争议或情绪。",
     "candidates": [
-      {"word": "cause", "gloss": "直接造成；最通用、最中性", "nuance": "只说A造成B，不强调过程的复杂或是否唯一原因。", "pattern": "cause sth；cause sb/sth to do sth", "example": "Heavy rain caused serious traffic delays.", "caution": "不说 cause to sth problem；名词是 cause，不要与 course 混。"},
-      {"word": "lead to", "gloss": "（一系列事件）引向某个结果", "nuance": "to 是介词，后接名词或 doing；可好可坏。", "pattern": "lead to sth / doing sth", "example": "Lack of sleep can lead to poor concentration.", "caution": "不说 lead sb to do 表“导致某人做”时意思会变成“引导某人做”。"},
-      {"word": "result in", "gloss": "造成；产生（较正式）", "nuance": "主语多是事件、行为或过程，in 后跟结果。", "pattern": "A result in B", "example": "The delay resulted in the cancellation of the flight.", "caution": "反过来是 B result from A；不要把 result from 当作“导致”。"},
-      {"word": "give rise to", "gloss": "引起、激起（问题、争议或情绪）", "nuance": "较正式，强调某事物成为某结果的起因，to 为介词。", "pattern": "give rise to sth", "example": "The proposal gave rise to widespread concern.", "caution": "不能说 give rise to sb do；宾语常是 concern、debate、doubt 等抽象名词。"},
-      {"word": "contribute to", "gloss": "促成；是……的原因之一", "nuance": "只表示起作用，不一定是唯一原因；也可指积极贡献。", "pattern": "contribute to sth / doing sth", "example": "Poor planning contributed to the failure of the project.", "caution": "to 是介词。作文中适当使用比 cause 更客观。"},
-      {"word": "bring about", "gloss": "带来、引起（常指较大变化）", "nuance": "及物短语，宾语常是 change、reform、improvement 等。", "pattern": "bring about sth", "example": "The Internet has brought about profound changes in our lives.", "caution": "宾语也可以放在中间：bring sth about；不是 bring about sb to do。"}
+      {
+        "word": "cause",
+        "gloss": "直接造成；最通用、最中性",
+        "nuance": "只说A造成B，不强调过程的复杂或是否唯一原因。",
+        "pattern": "cause sth；cause sb/sth to do sth",
+        "example": "Heavy rain caused serious traffic delays.",
+        "caution": "不说 cause to sth problem；名词是 cause，不要与 course 混。"
+      },
+      {
+        "word": "lead to",
+        "gloss": "（一系列事件）引向某个结果",
+        "nuance": "to 是介词，后接名词或 doing；可好可坏。",
+        "pattern": "lead to sth / doing sth",
+        "example": "Lack of sleep can lead to poor concentration.",
+        "caution": "不说 lead sb to do 表“导致某人做”时意思会变成“引导某人做”。"
+      },
+      {
+        "word": "result in",
+        "gloss": "造成；产生（较正式）",
+        "nuance": "主语多是事件、行为或过程，in 后跟结果。",
+        "pattern": "A result in B",
+        "example": "The delay resulted in the cancellation of the flight.",
+        "caution": "反过来是 B result from A；不要把 result from 当作“导致”。"
+      },
+      {
+        "word": "give rise to",
+        "gloss": "引起、激起（问题、争议或情绪）",
+        "nuance": "较正式，强调某事物成为某结果的起因，to 为介词。",
+        "pattern": "give rise to sth",
+        "example": "The proposal gave rise to widespread concern.",
+        "caution": "不能说 give rise to sb do；宾语常是 concern、debate、doubt 等抽象名词。"
+      },
+      {
+        "word": "contribute to",
+        "gloss": "促成；是……的原因之一",
+        "nuance": "只表示起作用，不一定是唯一原因；也可指积极贡献。",
+        "pattern": "contribute to sth / doing sth",
+        "example": "Poor planning contributed to the failure of the project.",
+        "caution": "to 是介词。作文中适当使用比 cause 更客观。"
+      },
+      {
+        "word": "bring about",
+        "gloss": "带来、引起（常指较大变化）",
+        "nuance": "及物短语，宾语常是 change、reform、improvement 等。",
+        "pattern": "bring about sth",
+        "example": "The Internet has brought about profound changes in our lives.",
+        "caution": "宾语也可以放在中间：bring sth about；不是 bring about sb to do。"
+      }
     ]
   },
   {
@@ -21,11 +63,46 @@
     "intro": "“导致”和“归因于”方向相反，是翻译和写作里的高频方向错误。先决定主语是原因还是结果。",
     "contrast": "A results in B = B results from A；stem from 追溯根源；account for 还可表示“占……比例”。",
     "candidates": [
-      {"word": "result from", "gloss": "由……造成；起因于", "nuance": "句子的主语是结果，from 后跟原因。", "pattern": "A result from B", "example": "The accident resulted from careless driving.", "caution": "不用于被动；不要和 result in 混方向。"},
-      {"word": "stem from", "gloss": "起源于、根源在于", "nuance": "较正式，常用来追溯问题、态度或现象的根本原因。", "pattern": "A stem from B", "example": "Their disagreement stems from a lack of trust.", "caution": "from 是介词；stem 作名词还可表示“词干”。"},
-      {"word": "arise from", "gloss": "由……引起；从……中产生", "nuance": "常指问题、困难、机会从某种情况中出现；不及物。", "pattern": "A arise from B", "example": "New opportunities arose from the technological revolution.", "caution": "arise 的过去式 arose；不要说 arise sth，也不与 rise（上升）混。"},
-      {"word": "be attributed to", "gloss": "被归因于；归功于", "nuance": "将成果或变化归因于某人／某事，语气较正式。", "pattern": "A be attributed to B", "example": "The team's success can be attributed to careful planning.", "caution": "主动形式 attribute A to B；不要漏掉 be 或写 attribute to doing 作谓语。"},
-      {"word": "account for", "gloss": "解释的原因；说明；（还）占……比例", "nuance": "既可说“是……的原因”，也可接百分比表示占比，必须看宾语。", "pattern": "account for sth / doing sth；account for 30% of...", "example": "His illness accounts for his absence.", "caution": "学生常只会“占比例”，考试中“解释/是……的原因”同样常考。"}
+      {
+        "word": "result from",
+        "gloss": "由……造成；起因于",
+        "nuance": "句子的主语是结果，from 后跟原因。",
+        "pattern": "A result from B",
+        "example": "The accident resulted from careless driving.",
+        "caution": "不用于被动；不要和 result in 混方向。"
+      },
+      {
+        "word": "stem from",
+        "gloss": "起源于、根源在于",
+        "nuance": "较正式，常用来追溯问题、态度或现象的根本原因。",
+        "pattern": "A stem from B",
+        "example": "Their disagreement stems from a lack of trust.",
+        "caution": "from 是介词；stem 作名词还可表示“词干”。"
+      },
+      {
+        "word": "arise from",
+        "gloss": "由……引起；从……中产生",
+        "nuance": "常指问题、困难、机会从某种情况中出现；不及物。",
+        "pattern": "A arise from B",
+        "example": "New opportunities arose from the technological revolution.",
+        "caution": "arise 的过去式 arose；不要说 arise sth，也不与 rise（上升）混。"
+      },
+      {
+        "word": "be attributed to",
+        "gloss": "被归因于；归功于",
+        "nuance": "将成果或变化归因于某人／某事，语气较正式。",
+        "pattern": "A be attributed to B",
+        "example": "The team's success can be attributed to careful planning.",
+        "caution": "主动形式 attribute A to B；不要漏掉 be 或写 attribute to doing 作谓语。"
+      },
+      {
+        "word": "account for",
+        "gloss": "解释的原因；说明；（还）占……比例",
+        "nuance": "既可说“是……的原因”，也可接百分比表示占比，必须看宾语。",
+        "pattern": "account for sth / doing sth；account for 30% of...",
+        "example": "His illness accounts for his absence.",
+        "caution": "学生常只会“占比例”，考试中“解释/是……的原因”同样常考。"
+      }
     ]
   },
   {
@@ -35,12 +112,54 @@
     "intro": "同样译成“提高”，宾语不同，词也不同。先看提高的是数字、质量、信心、关系还是能力。",
     "contrast": "数字可 increase；标准、意识、价格用 raise；质量、吸引力用 enhance；信心、销量、经济用 boost；关系、体力、能力用 strengthen。",
     "candidates": [
-      {"word": "increase", "gloss": "增加；提高（数量、程度）", "nuance": "可及物也可不及物，是最中性的“上升／使上升”。", "pattern": "increase by 12% / increase to 100 / increase the risk", "example": "Sales increased by 12% last year.", "caution": "increase by 后是增幅，to 后是最终数值。"},
-      {"word": "raise", "gloss": "举起；提高；筹集；引起", "nuance": "及物，常接具体标准、价格、声音或 awareness、funds 等。", "pattern": "raise awareness / standards / money / a question", "example": "The campaign aims to raise public awareness of food waste.", "caution": "raise 是及物动词；rise 是不及物“上升”，没有被动。"},
-      {"word": "enhance", "gloss": "提升（质量、价值、吸引力、效果）", "nuance": "较正式，强调让本来不错的东西更好，不接“人”作宾语。", "pattern": "enhance the quality / reputation / appeal / understanding", "example": "Regular reading can enhance our understanding of different cultures.", "caution": "不说 enhance sb to do；不表示数量自然上升。"},
-      {"word": "boost", "gloss": "大幅提升、提振、促进", "nuance": "语气比 increase 强，常接信心、经济、销量、士气。", "pattern": "boost confidence / the economy / sales", "example": "Winning the award boosted the students' confidence.", "caution": "偏新闻和商务语体；不要所有“提高”都换 boost。"},
-      {"word": "strengthen", "gloss": "加强（已有的力量、关系、能力）", "nuance": "强调使结构、联系或能力更牢固。", "pattern": "strengthen cooperation / ties / muscles / willpower", "example": "Joint projects can strengthen the ties between the two schools.", "caution": "不等于 increase 数字；不说 strengthen the number。"},
-      {"word": "promote", "gloss": "促进、推动；推广；晋升", "nuance": "宾语常为发展、合作、健康、理解等积极抽象名词。", "pattern": "promote development / cooperation / mutual understanding", "example": "The exchange programme promotes mutual understanding.", "caution": "promote sb 是“提拔某人”，不要用来表示“提高成绩”。"}
+      {
+        "word": "increase",
+        "gloss": "增加；提高（数量、程度）",
+        "nuance": "可及物也可不及物，是最中性的“上升／使上升”。",
+        "pattern": "increase by 12% / increase to 100 / increase the risk",
+        "example": "Sales increased by 12% last year.",
+        "caution": "increase by 后是增幅，to 后是最终数值。"
+      },
+      {
+        "word": "raise",
+        "gloss": "举起；提高；筹集；引起",
+        "nuance": "及物，常接具体标准、价格、声音或 awareness、funds 等。",
+        "pattern": "raise awareness / standards / money / a question",
+        "example": "The campaign aims to raise public awareness of food waste.",
+        "caution": "raise 是及物动词；rise 是不及物“上升”，没有被动。"
+      },
+      {
+        "word": "enhance",
+        "gloss": "提升（质量、价值、吸引力、效果）",
+        "nuance": "较正式，强调让本来不错的东西更好，不接“人”作宾语。",
+        "pattern": "enhance the quality / reputation / appeal / understanding",
+        "example": "Regular reading can enhance our understanding of different cultures.",
+        "caution": "不说 enhance sb to do；不表示数量自然上升。"
+      },
+      {
+        "word": "boost",
+        "gloss": "大幅提升、提振、促进",
+        "nuance": "语气比 increase 强，常接信心、经济、销量、士气。",
+        "pattern": "boost confidence / the economy / sales",
+        "example": "Winning the award boosted the students' confidence.",
+        "caution": "偏新闻和商务语体；不要所有“提高”都换 boost。"
+      },
+      {
+        "word": "strengthen",
+        "gloss": "加强（已有的力量、关系、能力）",
+        "nuance": "强调使结构、联系或能力更牢固。",
+        "pattern": "strengthen cooperation / ties / muscles / willpower",
+        "example": "Joint projects can strengthen the ties between the two schools.",
+        "caution": "不等于 increase 数字；不说 strengthen the number。"
+      },
+      {
+        "word": "promote",
+        "gloss": "促进、推动；推广；晋升",
+        "nuance": "宾语常为发展、合作、健康、理解等积极抽象名词。",
+        "pattern": "promote development / cooperation / mutual understanding",
+        "example": "The exchange programme promotes mutual understanding.",
+        "caution": "promote sb 是“提拔某人”，不要用来表示“提高成绩”。"
+      }
     ]
   },
   {
@@ -50,11 +169,46 @@
     "intro": "prevent 是完全阻止；hinder 是妨碍进程；inhibit 是抑制发展或情绪；discourage 是使某人失去意愿。",
     "contrast": "prevent / discourage 常接 sb from doing；hinder、inhibit 更常接抽象名词；obstruct 还可表示物理阻塞。",
     "candidates": [
-      {"word": "prevent", "gloss": "阻止；防止（使不发生）", "nuance": "最通用；可以 prevent sth，也可 prevent sb from doing。", "pattern": "prevent sth；prevent sb/sth from doing", "example": "Early action can prevent the spread of the disease.", "caution": "主动语态中 from 可省，但被动中 be prevented from doing 的 from 要保留。"},
-      {"word": "hinder", "gloss": "妨碍；阻碍（进程、发展）", "nuance": "使事情变慢或更困难，并非一定完全阻止。", "pattern": "hinder sth / sb from doing", "example": "Language barriers may hinder communication.", "caution": "语气较正式；不接 plain to do。常见被动 be hindered by。"},
-      {"word": "obstruct", "gloss": "堵住（通道）；蓄意阻挠", "nuance": "可指物理阻塞，也可指阻挠公务或进程。", "pattern": "obstruct the road / traffic / justice", "example": "A fallen tree obstructed the main road.", "caution": "语气比 hinder 更强；注意重音和拼写。"},
-      {"word": "inhibit", "gloss": "抑制（生长、发展、情绪或行为）", "nuance": "较正式，常见于科技、生物、心理语境。", "pattern": "inhibit growth / development / investment", "example": "Fear of failure can inhibit creativity.", "caution": "不表示故意“拦截”某人；不要与 inhabit（居住）混。"},
-      {"word": "discourage", "gloss": "劝阻；使不愿做", "nuance": "强调打消意愿，不是物理上阻止。", "pattern": "discourage sb from doing sth", "example": "High prices may discourage people from buying electric cars.", "caution": "反义 encourage sb to do；介词 from 后接 doing。"}
+      {
+        "word": "prevent",
+        "gloss": "阻止；防止（使不发生）",
+        "nuance": "最通用；可以 prevent sth，也可 prevent sb from doing。",
+        "pattern": "prevent sth；prevent sb/sth from doing",
+        "example": "Early action can prevent the spread of the disease.",
+        "caution": "主动语态中 from 可省，但被动中 be prevented from doing 的 from 要保留。"
+      },
+      {
+        "word": "hinder",
+        "gloss": "妨碍；阻碍（进程、发展）",
+        "nuance": "使事情变慢或更困难，并非一定完全阻止。",
+        "pattern": "hinder sth / sb from doing",
+        "example": "Language barriers may hinder communication.",
+        "caution": "语气较正式；不接 plain to do。常见被动 be hindered by。"
+      },
+      {
+        "word": "obstruct",
+        "gloss": "堵住（通道）；蓄意阻挠",
+        "nuance": "可指物理阻塞，也可指阻挠公务或进程。",
+        "pattern": "obstruct the road / traffic / justice",
+        "example": "A fallen tree obstructed the main road.",
+        "caution": "语气比 hinder 更强；注意重音和拼写。"
+      },
+      {
+        "word": "inhibit",
+        "gloss": "抑制（生长、发展、情绪或行为）",
+        "nuance": "较正式，常见于科技、生物、心理语境。",
+        "pattern": "inhibit growth / development / investment",
+        "example": "Fear of failure can inhibit creativity.",
+        "caution": "不表示故意“拦截”某人；不要与 inhabit（居住）混。"
+      },
+      {
+        "word": "discourage",
+        "gloss": "劝阻；使不愿做",
+        "nuance": "强调打消意愿，不是物理上阻止。",
+        "pattern": "discourage sb from doing sth",
+        "example": "High prices may discourage people from buying electric cars.",
+        "caution": "反义 encourage sb to do；介词 from 后接 doing。"
+      }
     ]
   },
   {
@@ -64,26 +218,103 @@
     "intro": "中文都是“减少／降低”，但要区分及物与不及物、数量下降与价值减弱，以及形容幅度时的搭配。",
     "contrast": "reduce 多为及物“使减少”；decrease / decline 可作不及物；diminish 多指重要性、价值、机会减弱；lower 常指具体水平。",
     "candidates": [
-      {"word": "reduce", "gloss": "减少；降低（及物，最常用）", "nuance": "强调人为采取措施使数量、程度、风险下降。", "pattern": "reduce costs / risk / pollution by 20%", "example": "The school reduced food waste by introducing smaller portions.", "caution": "不能说 reduce down；reduction 是名词。"},
-      {"word": "decrease", "gloss": "减少；下降（可及物或不及物）", "nuance": "较客观、中性，常用于数字、比例、程度。", "pattern": "decrease in number；decrease from 50 to 30", "example": "The number of absent students decreased from 20 to 8.", "caution": "不及物时没有被动；by 表幅度，to 表终点。"},
-      {"word": "decline", "gloss": "逐渐下降；衰退；婉拒", "nuance": "不及物，强调持续向下的趋势；也可作名词。", "pattern": "decline steadily / sharply；a decline in sales", "example": "Car sales declined steadily throughout the year.", "caution": "decline an invitation 是“婉拒”，不是“下降邀请”。"},
-      {"word": "diminish", "gloss": "减弱；缩小；贬低", "nuance": "较正式，常接 importance、value、chances、enthusiasm 等抽象名词。", "pattern": "diminish the importance / value / chances", "example": "The new evidence did not diminish the value of his work.", "caution": "不是所有数量下降都能用它；不要与 minimum 混。"},
-      {"word": "lower", "gloss": "把……降低到较低水平；放下", "nuance": "及物，常接价格、音量、水位、年龄或标准等具体水平。", "pattern": "lower the price / voice / blood pressure", "example": "The government promised to lower the cost of public transport.", "caution": "lower 也可表示“较低的”；与 low 比较级同形，注意词性。"}
+      {
+        "word": "reduce",
+        "gloss": "减少；降低（及物，最常用）",
+        "nuance": "强调人为采取措施使数量、程度、风险下降。",
+        "pattern": "reduce costs / risk / pollution by 20%",
+        "example": "The school reduced food waste by introducing smaller portions.",
+        "caution": "不能说 reduce down；reduction 是名词。"
+      },
+      {
+        "word": "decrease",
+        "gloss": "减少；下降（可及物或不及物）",
+        "nuance": "较客观、中性，常用于数字、比例、程度。",
+        "pattern": "decrease in number；decrease from 50 to 30",
+        "example": "The number of absent students decreased from 20 to 8.",
+        "caution": "不及物时没有被动；by 表幅度，to 表终点。"
+      },
+      {
+        "word": "decline",
+        "gloss": "逐渐下降；衰退；婉拒",
+        "nuance": "不及物，强调持续向下的趋势；也可作名词。",
+        "pattern": "decline steadily / sharply；a decline in sales",
+        "example": "Car sales declined steadily throughout the year.",
+        "caution": "decline an invitation 是“婉拒”，不是“下降邀请”。"
+      },
+      {
+        "word": "diminish",
+        "gloss": "减弱；缩小；贬低",
+        "nuance": "较正式，常接 importance、value、chances、enthusiasm 等抽象名词。",
+        "pattern": "diminish the importance / value / chances",
+        "example": "The new evidence did not diminish the value of his work.",
+        "caution": "不是所有数量下降都能用它；不要与 minimum 混。"
+      },
+      {
+        "word": "lower",
+        "gloss": "把……降低到较低水平；放下",
+        "nuance": "及物，常接价格、音量、水位、年龄或标准等具体水平。",
+        "pattern": "lower the price / voice / blood pressure",
+        "example": "The government promised to lower the cost of public transport.",
+        "caution": "lower 也可表示“较低的”；与 low 比较级同形，注意词性。"
+      }
     ]
   },
   {
     "id": "important",
     "title": "重要与关键",
     "subtitle": "important / significant / crucial / vital / essential / critical",
-    "intro": "important 最通用；significant 还可表示“显著、相当数量”；crucial 和 critical 偏“决定成败”；essential 和 vital 偏“必不可少”。",
-    "contrast": "It is important to do 是通用句；be crucial/vital/essential to sth 表示“对……至关重要”；significant 不等于“关键到决定成败”。",
+    "intro": "important 最通用；significant 还可表示“显著、相当数量”；crucial 和 critical 都可表示“对结果至关重要”，但 critical 常带“转折点／风险”意味，另有“危急的、批评的”义。vital 和 essential 更偏“必不可少”。",
+    "contrast": "It is important to do 是通用句；be crucial/critical/vital/essential to sth 都可说“对……至关重要”。真正只属于 critical 的是：a critical moment（关键转折点）、in critical condition（病情危急）、be critical of（批评）、critical thinking（批判性思维）。",
     "candidates": [
-      {"word": "important", "gloss": "重要的；最通用、最中性", "nuance": "不强调不可替代，也不必然决定结果，任何文体都能用。", "pattern": "be important to sb；It is important to do / that...", "example": "Good communication is important to every team.", "caution": "Important 并非错，但全文重复时可用更精准的词替换。"},
-      {"word": "significant", "gloss": "重要的；显著的；数量相当可观的", "nuance": "强调值得注意或影响明显，也可形容差别、增长、数目大。", "pattern": "a significant difference / increase / role", "example": "The new policy has had a significant effect on rural schools.", "caution": "不表示“必不可少”；名词 significance 是“意义、重要性”。"},
-      {"word": "crucial", "gloss": "至关重要的；决定成败的", "nuance": "比 important 强，强调对结果起决定作用。", "pattern": "be crucial to / for sth；play a crucial role in", "example": "Early diagnosis is crucial to successful treatment.", "caution": "to / for 都是介词，后接名词或 doing。"},
-      {"word": "vital", "gloss": "至关重要的；维持生命所必需的", "nuance": "语气强，可用于生命、健康、发展；也常用于 It is vital that... (should)。", "pattern": "be vital to / for sth；play a vital role in", "example": "Clean water is vital to public health.", "caution": "It is vital that 后用 should do 或 do，不用 will。"},
-      {"word": "essential", "gloss": "必不可少的；本质的", "nuance": "强调缺少了就不行或属于本质要素。", "pattern": "be essential to / for sth；It is essential to do / that...", "example": "Basic financial knowledge is essential for young adults.", "caution": "与 necessary 接近，但 essential 更强；essentials 是“必需品”。"},
-      {"word": "critical", "gloss": "关键的；危急的；批评的", "nuance": "强调处于转折点，成败在此；也可表示“批判性的”。", "pattern": "be critical to / for sth；a critical moment", "example": "The next few weeks will be critical to the project's success.", "caution": "be critical of sb 是“对某人持批评态度”，不要混。"}
+      {
+        "word": "important",
+        "gloss": "重要的；最通用、最中性",
+        "nuance": "不强调不可替代，也不必然决定结果，任何文体都能用。",
+        "pattern": "be important to sb；It is important to do / that...",
+        "example": "Good communication is important to every team.",
+        "caution": "Important 并非错，但全文重复时可用更精准的词替换。"
+      },
+      {
+        "word": "significant",
+        "gloss": "重要的；显著的；数量相当可观的",
+        "nuance": "强调值得注意或影响明显，也可形容差别、增长、数目大。",
+        "pattern": "a significant difference / increase / role",
+        "example": "The new policy has had a significant effect on rural schools.",
+        "caution": "不表示“必不可少”；名词 significance 是“意义、重要性”。"
+      },
+      {
+        "word": "crucial",
+        "gloss": "至关重要的；决定成败的",
+        "nuance": "比 important 强，强调某因素对结果不可或缺、起决定作用；中性，不必然带“危机”意味。表示“对成功至关重要”时常与 critical 通用。",
+        "pattern": "be crucial to / for sth；play a crucial role in；It is crucial that...",
+        "example": "Early diagnosis is crucial to successful treatment.",
+        "caution": "to / for 都是介词，后接名词或 doing；It is crucial that... 后用 (should) do。若题干只给“至关重要的；决定成败的”，critical 也可接受。真正只属于 critical 的是：in critical condition（病情危急）、be critical of（批评）、critical thinking（批判性思维）；这些搭配不能换成 crucial。"
+      },
+      {
+        "word": "vital",
+        "gloss": "至关重要的；维持生命所必需的",
+        "nuance": "语气强，可用于生命、健康、发展；也常用于 It is vital that... (should)。",
+        "pattern": "be vital to / for sth；play a vital role in",
+        "example": "Clean water is vital to public health.",
+        "caution": "It is vital that 后用 should do 或 do，不用 will。"
+      },
+      {
+        "word": "essential",
+        "gloss": "必不可少的；本质的",
+        "nuance": "强调缺少了就不行或属于本质要素。",
+        "pattern": "be essential to / for sth；It is essential to do / that...",
+        "example": "Basic financial knowledge is essential for young adults.",
+        "caution": "与 necessary 接近，但 essential 更强；essentials 是“必需品”。"
+      },
+      {
+        "word": "critical",
+        "gloss": "关键的；危急的；批评的",
+        "nuance": "① 关键的，常指成败未定的转折点，带紧迫或风险意味；② 危急的；③ 批评的、批判的。在“对成功重要”这一义上常与 crucial 通用。",
+        "pattern": "be critical to / for sth；a critical moment / stage；in critical condition；be critical of；critical thinking",
+        "example": "The next few weeks will be critical to the project's success.",
+        "caution": "固定搭配能锁定词义：in critical condition（病情危急）、be critical of（批评）、critical thinking（批判性思维）都不能换成 crucial。"
+      }
     ]
   },
   {
@@ -93,11 +324,46 @@
     "intro": "necessary 是“有必要”；compulsory 和 mandatory 是制度上“必须”；indispensable 是“不可或缺”；required 是“要求具备／规定要有的”。",
     "contrast": "It is necessary to do 不表示法律强制；compulsory education 是义务教育；essential / indispensable 常接 to / for。",
     "candidates": [
-      {"word": "necessary", "gloss": "必要的；必需的", "nuance": "最中性，表示达到目的所需，但不一定不可替代。", "pattern": "It is necessary to do / that...；be necessary for", "example": "It is necessary to check the facts before drawing a conclusion.", "caution": "It is necessary that 主语后常用 (should) do。"},
-      {"word": "indispensable", "gloss": "不可或缺的；不能没有的", "nuance": "语气强，强调某人／某物不可替代。", "pattern": "be indispensable to / for sth", "example": "A reliable power supply is indispensable to modern industry.", "caution": "拼写长，注意 indispensable 中间是 pens；不表示制度强制。"},
-      {"word": "compulsory", "gloss": "义务的；强制规定的", "nuance": "多用于教育、课程、保险等制度要求。", "pattern": "compulsory education；be compulsory for sb", "example": "Physical education is compulsory for all first-year students.", "caution": "不能说 compulsory to do；主语常是课程、事项或制度。"},
-      {"word": "mandatory", "gloss": "法律／规章强制要求的", "nuance": "比 compulsory 更正式，偏法规、规定。", "pattern": "mandatory training / reporting / safety checks", "example": "The company introduced mandatory safety training for new staff.", "caution": "通常指“规定必须”，不是个人觉得必要。"},
-      {"word": "required", "gloss": "要求具备的；必修／规定的", "nuance": "强调规定、标准或任务要求，常作定语。", "pattern": "required courses；be required to do", "example": "All applicants are required to submit a personal statement.", "caution": "be required to do 是“被要求做”；require sb to do 不是 require sb doing。"}
+      {
+        "word": "necessary",
+        "gloss": "必要的；必需的",
+        "nuance": "最中性，表示达到目的所需，但不一定不可替代。",
+        "pattern": "It is necessary to do / that...；be necessary for",
+        "example": "It is necessary to check the facts before drawing a conclusion.",
+        "caution": "It is necessary that 主语后常用 (should) do。"
+      },
+      {
+        "word": "indispensable",
+        "gloss": "不可或缺的；不能没有的",
+        "nuance": "语气强，强调某人／某物不可替代。",
+        "pattern": "be indispensable to / for sth",
+        "example": "A reliable power supply is indispensable to modern industry.",
+        "caution": "拼写长，注意 indispensable 中间是 pens；不表示制度强制。"
+      },
+      {
+        "word": "compulsory",
+        "gloss": "义务的；强制规定的",
+        "nuance": "多用于教育、课程、保险等制度要求。",
+        "pattern": "compulsory education；be compulsory for sb",
+        "example": "Physical education is compulsory for all first-year students.",
+        "caution": "不能说 compulsory to do；主语常是课程、事项或制度。"
+      },
+      {
+        "word": "mandatory",
+        "gloss": "法律／规章强制要求的",
+        "nuance": "比 compulsory 更正式，偏法规、规定。",
+        "pattern": "mandatory training / reporting / safety checks",
+        "example": "The company introduced mandatory safety training for new staff.",
+        "caution": "通常指“规定必须”，不是个人觉得必要。"
+      },
+      {
+        "word": "required",
+        "gloss": "要求具备的；必修／规定的",
+        "nuance": "强调规定、标准或任务要求，常作定语。",
+        "pattern": "required courses；be required to do",
+        "example": "All applicants are required to submit a personal statement.",
+        "caution": "be required to do 是“被要求做”；require sb to do 不是 require sb doing。"
+      }
     ]
   },
   {
@@ -107,11 +373,46 @@
     "intro": "affect 是动词，effect 是名词（也可作很正式的动词“实现”）；influence 可指潜移默化；impact 语气更强；shape 强调长期塑造。",
     "contrast": "have an effect / influence / impact on sth；affect sth 直接跟宾语；effect 作名词常与 on 连用。",
     "candidates": [
-      {"word": "affect", "gloss": "影响（动词，最直接）", "nuance": "可好可坏，直接跟被影响的对象。", "pattern": "affect sb/sth；be affected by", "example": "The heavy smog affected thousands of residents.", "caution": "不说 affect on sth；名词是 effect。"},
-      {"word": "effect", "gloss": "影响；效果（名词）", "nuance": "常与 have / exert / bring about 搭配；作动词时意为“实现”，很正式。", "pattern": "have an effect on sth；take effect（生效）", "example": "The new rule had an immediate effect on air quality.", "caution": "不要写 have effect to sth；固定是 effect on。"},
-      {"word": "influence", "gloss": "潜移默化的影响；影响力（名／动）", "nuance": "常指对人、观念、选择、风格的影响，也可作动词。", "pattern": "influence sb/sth；have an influence on", "example": "Teachers can influence students far beyond the classroom.", "caution": "作名词可数：have a positive influence on sb。"},
-      {"word": "impact", "gloss": "强烈影响／冲击（名／动）", "nuance": "语气强，常指重大或直接的影响；作动词时通常用 impact on。", "pattern": "have an impact on；be impacted by", "example": "Climate change has a serious impact on coastal cities.", "caution": "写作中避免所有“影响”都升级为 impact；动词 impact 较新闻化。"},
-      {"word": "shape", "gloss": "塑造；深刻影响（性格、观念、未来）", "nuance": "强调长期、持续地形成一个人或事物。", "pattern": "shape one's outlook / character / future", "example": "Childhood experiences help shape a person's outlook on life.", "caution": "不用于日常一次性的“影响成绩”这类弱搭配。"}
+      {
+        "word": "affect",
+        "gloss": "影响（动词，最直接）",
+        "nuance": "可好可坏，直接跟被影响的对象。",
+        "pattern": "affect sb/sth；be affected by",
+        "example": "The heavy smog affected thousands of residents.",
+        "caution": "不说 affect on sth；名词是 effect。"
+      },
+      {
+        "word": "effect",
+        "gloss": "影响；效果（名词）",
+        "nuance": "常与 have / exert / bring about 搭配；作动词时意为“实现”，很正式。",
+        "pattern": "have an effect on sth；take effect（生效）",
+        "example": "The new rule had an immediate effect on air quality.",
+        "caution": "不要写 have effect to sth；固定是 effect on。"
+      },
+      {
+        "word": "influence",
+        "gloss": "潜移默化的影响；影响力（名／动）",
+        "nuance": "常指对人、观念、选择、风格的影响，也可作动词。",
+        "pattern": "influence sb/sth；have an influence on",
+        "example": "Teachers can influence students far beyond the classroom.",
+        "caution": "作名词可数：have a positive influence on sb。"
+      },
+      {
+        "word": "impact",
+        "gloss": "强烈影响／冲击（名／动）",
+        "nuance": "语气强，常指重大或直接的影响；作动词时通常用 impact on。",
+        "pattern": "have an impact on；be impacted by",
+        "example": "Climate change has a serious impact on coastal cities.",
+        "caution": "写作中避免所有“影响”都升级为 impact；动词 impact 较新闻化。"
+      },
+      {
+        "word": "shape",
+        "gloss": "塑造；深刻影响（性格、观念、未来）",
+        "nuance": "强调长期、持续地形成一个人或事物。",
+        "pattern": "shape one's outlook / character / future",
+        "example": "Childhood experiences help shape a person's outlook on life.",
+        "caution": "不用于日常一次性的“影响成绩”这类弱搭配。"
+      }
     ]
   },
   {
@@ -121,12 +422,54 @@
     "intro": "写作中表达观点不只有 I think。hold 更正式；maintain 含“面对质疑仍坚持”；argue 是提出论据主张；claim 是声称，未必有充分证据。",
     "contrast": "argue that 不是“争吵”；claim 往往暗示证据可能不足；assert 语气强、较正式；hold the view that 是常见正式搭配。",
     "candidates": [
-      {"word": "believe", "gloss": "认为；相信（较一般）", "nuance": "可用于个人看法或信念，语气可强可弱。", "pattern": "believe that...；believe sb to be...", "example": "Many people believe that reading broadens the mind.", "caution": "口语中最常见；议论文可替换为语气更明确的表达。"},
-      {"word": "hold", "gloss": "持有（某种观点）；正式", "nuance": "正式主张，主语常是 people、researchers 等。", "pattern": "hold that...；hold the view that...", "example": "Many educators hold that curiosity matters more than memorization.", "caution": "表达“认为”时多接 that 从句或 view；不要与 hold on 混。"},
-      {"word": "maintain", "gloss": "坚持认为；主张（常含反驳意味）", "nuance": "较正式，暗示尽管有人反对或情况复杂，仍坚持某说法。", "pattern": "maintain that...；maintain one's innocence", "example": "The author maintains that technology should serve human needs.", "caution": "别只记“维持、保养”；文中后面接 that 时多为“坚持认为”。"},
-      {"word": "argue", "gloss": "主张；论证；提出理由（不只是争吵）", "nuance": "在议论文中表示用理由支持一个观点。", "pattern": "argue that...；argue for / against sth", "example": "Some parents argue that homework should be reduced.", "caution": "argue with sb about sth 才是“与某人争论”；argue for 是支持。"},
-      {"word": "claim", "gloss": "声称；宣称（未必有充分证据）", "nuance": "往往带“未经证实／有争议”的意味。", "pattern": "claim that...；claim to do sth", "example": "The advertisement claims that the drink improves memory.", "caution": "不要把它当完全中性的 believe；claim to have done 是“声称已做”。"},
-      {"word": "assert", "gloss": "明确断言；坚定主张", "nuance": "正式有力，表示有把握地声明。", "pattern": "assert that...；assert one's rights", "example": "The report asserts that immediate action is needed.", "caution": "语气比 claim 更确定，常出现在正式评论或学术写作。"}
+      {
+        "word": "believe",
+        "gloss": "认为；相信（较一般）",
+        "nuance": "可用于个人看法或信念，语气可强可弱。",
+        "pattern": "believe that...；believe sb to be...",
+        "example": "Many people believe that reading broadens the mind.",
+        "caution": "口语中最常见；议论文可替换为语气更明确的表达。"
+      },
+      {
+        "word": "hold",
+        "gloss": "持有（某种观点）；正式",
+        "nuance": "正式主张，主语常是 people、researchers 等。",
+        "pattern": "hold that...；hold the view that...",
+        "example": "Many educators hold that curiosity matters more than memorization.",
+        "caution": "表达“认为”时多接 that 从句或 view；不要与 hold on 混。"
+      },
+      {
+        "word": "maintain",
+        "gloss": "坚持认为；主张（常含反驳意味）",
+        "nuance": "较正式，暗示尽管有人反对或情况复杂，仍坚持某说法。",
+        "pattern": "maintain that...；maintain one's innocence",
+        "example": "The author maintains that technology should serve human needs.",
+        "caution": "别只记“维持、保养”；文中后面接 that 时多为“坚持认为”。"
+      },
+      {
+        "word": "argue",
+        "gloss": "主张；论证；提出理由（不只是争吵）",
+        "nuance": "在议论文中表示用理由支持一个观点。",
+        "pattern": "argue that...；argue for / against sth",
+        "example": "Some parents argue that homework should be reduced.",
+        "caution": "argue with sb about sth 才是“与某人争论”；argue for 是支持。"
+      },
+      {
+        "word": "claim",
+        "gloss": "声称；宣称（未必有充分证据）",
+        "nuance": "往往带“未经证实／有争议”的意味。",
+        "pattern": "claim that...；claim to do sth",
+        "example": "The advertisement claims that the drink improves memory.",
+        "caution": "不要把它当完全中性的 believe；claim to have done 是“声称已做”。"
+      },
+      {
+        "word": "assert",
+        "gloss": "明确断言；坚定主张",
+        "nuance": "正式有力，表示有把握地声明。",
+        "pattern": "assert that...；assert one's rights",
+        "example": "The report asserts that immediate action is needed.",
+        "caution": "语气比 claim 更确定，常出现在正式评论或学术写作。"
+      }
     ]
   },
   {
@@ -136,12 +479,54 @@
     "intro": "“研究表明”不等于“证明”。indicate 是显示迹象；suggest 是暗示，证据未必充分；prove 才表示证实为真。",
     "contrast": "The results suggest that... 表示“结果暗示”；demonstrate 强调用证据清楚显示；confirm 是证实原先的说法或猜测。",
     "candidates": [
-      {"word": "prove", "gloss": "证明；证实（为真）", "nuance": "需要有证明力；prove to be 还可表示“结果证明是”。", "pattern": "prove that...；prove to be + adj./n.", "example": "The experiment proved that the new method was effective.", "caution": "prove 作“证明是”时可不用被动；不要说 be proved to be wrong 之外都机械被动。"},
-      {"word": "demonstrate", "gloss": "展示；用证据清楚表明", "nuance": "比 show 正式，强调用实例、实验或论证说明。", "pattern": "demonstrate that... / how...；demonstrate the value of...", "example": "The study demonstrates how small changes can save energy.", "caution": "还可表示“演示、示范”；注意拼写不是 demonstate。"},
-      {"word": "indicate", "gloss": "表明；显示（迹象、趋势）", "nuance": "常指数据或现象指向某结论，语气较客观，不一定证明。", "pattern": "indicate that...；indicate a trend / change", "example": "The figures indicate a growing interest in online courses.", "caution": "比 suggest 更中性客观；论文和图表描述常用。"},
-      {"word": "suggest", "gloss": "暗示；表明（证据尚不充分）", "nuance": "研究发现读起来常译“表明”，但英文暗示并非定论；还可表示“建议”。", "pattern": "suggest that...；suggest doing sth", "example": "The results suggest that more research is needed.", "caution": "作“建议”时 suggest sb to do 是错的；用 suggest that sb (should) do 或 suggest doing。"},
-      {"word": "confirm", "gloss": "证实；确认（原有想法、消息等）", "nuance": "强调使原先的猜测、说法或安排确定下来。", "pattern": "confirm that...；confirm one's belief / booking", "example": "The latest figures confirm the need for urgent action.", "caution": "不是首次“表明”；常暗示已有待确认的信息。"},
-      {"word": "reveal", "gloss": "揭示；露出（原本看不见、鲜为人知的事实）", "nuance": "强调把隐藏的信息展露出来。", "pattern": "reveal that...；reveal the truth / a pattern", "example": "The survey revealed a sharp difference between the two groups.", "caution": "不是“证明”；可用于研究、调查的发现。"}
+      {
+        "word": "prove",
+        "gloss": "证明；证实（为真）",
+        "nuance": "需要有证明力；prove to be 还可表示“结果证明是”。",
+        "pattern": "prove that...；prove to be + adj./n.",
+        "example": "The experiment proved that the new method was effective.",
+        "caution": "prove 作“证明是”时可不用被动；不要说 be proved to be wrong 之外都机械被动。"
+      },
+      {
+        "word": "demonstrate",
+        "gloss": "展示；用证据清楚表明",
+        "nuance": "比 show 正式，强调用实例、实验或论证说明。",
+        "pattern": "demonstrate that... / how...；demonstrate the value of...",
+        "example": "The study demonstrates how small changes can save energy.",
+        "caution": "还可表示“演示、示范”；注意拼写不是 demonstate。"
+      },
+      {
+        "word": "indicate",
+        "gloss": "表明；显示（迹象、趋势）",
+        "nuance": "常指数据或现象指向某结论，语气较客观，不一定证明。",
+        "pattern": "indicate that...；indicate a trend / change",
+        "example": "The figures indicate a growing interest in online courses.",
+        "caution": "比 suggest 更中性客观；论文和图表描述常用。"
+      },
+      {
+        "word": "suggest",
+        "gloss": "暗示；表明（证据尚不充分）",
+        "nuance": "研究发现读起来常译“表明”，但英文暗示并非定论；还可表示“建议”。",
+        "pattern": "suggest that...；suggest doing sth",
+        "example": "The results suggest that more research is needed.",
+        "caution": "作“建议”时 suggest sb to do 是错的；用 suggest that sb (should) do 或 suggest doing。"
+      },
+      {
+        "word": "confirm",
+        "gloss": "证实；确认（原有想法、消息等）",
+        "nuance": "强调使原先的猜测、说法或安排确定下来。",
+        "pattern": "confirm that...；confirm one's belief / booking",
+        "example": "The latest figures confirm the need for urgent action.",
+        "caution": "不是首次“表明”；常暗示已有待确认的信息。"
+      },
+      {
+        "word": "reveal",
+        "gloss": "揭示；露出（原本看不见、鲜为人知的事实）",
+        "nuance": "强调把隐藏的信息展露出来。",
+        "pattern": "reveal that...；reveal the truth / a pattern",
+        "example": "The survey revealed a sharp difference between the two groups.",
+        "caution": "不是“证明”；可用于研究、调查的发现。"
+      }
     ]
   },
   {
@@ -151,12 +536,54 @@
     "intro": "“优点”可以是优势、具体好处、值得肯定之处；“缺点”可以是实际弊端、未达标准的不足或本身的局限，别一律用 disadvantage。",
     "contrast": "benefit 具体而实在；advantage 指有利条件或相对优势；drawback 强调实际不利；shortcoming 指未达标准的不足；limitation 指范围或能力上的局限。",
     "candidates": [
-      {"word": "advantage", "gloss": "优势；有利条件", "nuance": "常指相对于别人或别的方案的长处。", "pattern": "have an advantage over；take advantage of", "example": "Small classes have a clear advantage over large ones.", "caution": "take advantage of 是“利用”，可中性也可贬义（利用某人）。"},
-      {"word": "benefit", "gloss": "好处；具体益处", "nuance": "实际带来的好处，可作名词或动词“使受益”。", "pattern": "the benefits of sth；benefit from sth", "example": "One obvious benefit of cycling is improved health.", "caution": "benefit sb 是“使某人受益”；benefit from 是“从……受益”，不要混。"},
-      {"word": "merit", "gloss": "值得肯定的优点；价值", "nuance": "较正式，常用于评价观点、方案、文章的长处。", "pattern": "have its merits；judge sth on its merits", "example": "The proposal has its merits, but it is too expensive.", "caution": "merit 可数；常以复数 merits 出现。"},
-      {"word": "drawback", "gloss": "缺点；不利因素；弊端", "nuance": "强调实际的不便或损失，常与 advantage 相对。", "pattern": "the main drawback of / to sth", "example": "The main drawback of the plan is its high cost.", "caution": "可数；比 disadvantage 更具体、更像“副作用”。"},
-      {"word": "shortcoming", "gloss": "不足之处；缺点（未达标准）", "nuance": "多指人、系统、作品、方法没有达到应有水平。", "pattern": "overcome / recognize one's shortcomings", "example": "The system has several serious shortcomings.", "caution": "常用复数；不说 a shortcoming of him to do。"},
-      {"word": "limitation", "gloss": "局限；限制；能力范围", "nuance": "指受条件约束的范围、能力上限，或研究方法的局限。", "pattern": "know / recognize one's limitations；the limitations of the study", "example": "The report openly discusses the limitations of its survey.", "caution": "不要与“缺点”完全等同；limitations 还有“限制条件”之意。"}
+      {
+        "word": "advantage",
+        "gloss": "优势；有利条件",
+        "nuance": "常指相对于别人或别的方案的长处。",
+        "pattern": "have an advantage over；take advantage of",
+        "example": "Small classes have a clear advantage over large ones.",
+        "caution": "take advantage of 是“利用”，可中性也可贬义（利用某人）。"
+      },
+      {
+        "word": "benefit",
+        "gloss": "好处；具体益处",
+        "nuance": "实际带来的好处，可作名词或动词“使受益”。",
+        "pattern": "the benefits of sth；benefit from sth",
+        "example": "One obvious benefit of cycling is improved health.",
+        "caution": "benefit sb 是“使某人受益”；benefit from 是“从……受益”，不要混。"
+      },
+      {
+        "word": "merit",
+        "gloss": "值得肯定的优点；价值",
+        "nuance": "较正式，常用于评价观点、方案、文章的长处。",
+        "pattern": "have its merits；judge sth on its merits",
+        "example": "The proposal has its merits, but it is too expensive.",
+        "caution": "merit 可数；常以复数 merits 出现。"
+      },
+      {
+        "word": "drawback",
+        "gloss": "缺点；不利因素；弊端",
+        "nuance": "强调实际的不便或损失，常与 advantage 相对。",
+        "pattern": "the main drawback of / to sth",
+        "example": "The main drawback of the plan is its high cost.",
+        "caution": "可数；比 disadvantage 更具体、更像“副作用”。"
+      },
+      {
+        "word": "shortcoming",
+        "gloss": "不足之处；缺点（未达标准）",
+        "nuance": "多指人、系统、作品、方法没有达到应有水平。",
+        "pattern": "overcome / recognize one's shortcomings",
+        "example": "The system has several serious shortcomings.",
+        "caution": "常用复数；不说 a shortcoming of him to do。"
+      },
+      {
+        "word": "limitation",
+        "gloss": "局限；限制；能力范围",
+        "nuance": "指受条件约束的范围、能力上限，或研究方法的局限。",
+        "pattern": "know / recognize one's limitations；the limitations of the study",
+        "example": "The report openly discusses the limitations of its survey.",
+        "caution": "不要与“缺点”完全等同；limitations 还有“限制条件”之意。"
+      }
     ]
   },
   {
@@ -166,12 +593,54 @@
     "intro": "solve 偏有明确答案的问题；resolve 偏分歧冲突；address/tackle 偏采取行动处理议题；cope with 强调能承受并应付；deal with 最通用。",
     "contrast": "solve a problem；resolve a conflict；address/tackle an issue；cope with pressure；deal with a complaint。及物与否也不同。",
     "candidates": [
-      {"word": "solve", "gloss": "解决（有明确答案的问题、难题）", "nuance": "常接 problem、puzzle、difficulty、crisis；强调找到解决办法。", "pattern": "solve a problem / the mystery", "example": "The two sides worked together to solve the water shortage.", "caution": "不说 solve with a problem；名词 solution 后接 to。"},
-      {"word": "resolve", "gloss": "解决（冲突、分歧）；下决心", "nuance": "较正式，常接 dispute、conflict、difference；resolve to do 是“决心做”。", "pattern": "resolve the dispute / conflict；resolve to do sth", "example": "The two communities finally resolved their differences.", "caution": "注意同形词 resolve to do 与名词 resolution。"},
-      {"word": "address", "gloss": "着手处理、应对（议题、问题）", "nuance": "较正式，强调把问题提上日程并采取行动。", "pattern": "address an issue / problem / concern", "example": "The government has promised to address the housing shortage.", "caution": "address 还有“地址、演讲、称呼”；用在此义时及物，不接 to。"},
-      {"word": "tackle", "gloss": "积极应对、处理（难题、任务）", "nuance": "强调有勇气或决心着手解决困难问题。", "pattern": "tackle a problem / crisis / task", "example": "Schools must tackle the problem of cyberbullying.", "caution": "不用于 solve a puzzle 那种纯粹智力题；不接 to do。"},
-      {"word": "cope with", "gloss": "应付；能够承受并处理（压力、困难）", "nuance": "不及物，必须带 with；强调面对问题并继续正常运转。", "pattern": "cope with stress / pressure / difficulties", "example": "Students need to learn how to cope with pressure.", "caution": "不说 cope sth；也不说 cope with sb to do。名词 coping strategies。"},
-      {"word": "deal with", "gloss": "处理；应付；与……打交道（最通用）", "nuance": "范围广，可指处理事务、问题、客户。", "pattern": "deal with sth / sb", "example": "The school set up a hotline to deal with parents' concerns.", "caution": "过去式 dealt；deal with 还可表示“论述、涉及”。"}
+      {
+        "word": "solve",
+        "gloss": "解决（有明确答案的问题、难题）",
+        "nuance": "常接 problem、puzzle、difficulty、crisis；强调找到解决办法。",
+        "pattern": "solve a problem / the mystery",
+        "example": "The two sides worked together to solve the water shortage.",
+        "caution": "不说 solve with a problem；名词 solution 后接 to。"
+      },
+      {
+        "word": "resolve",
+        "gloss": "解决（冲突、分歧）；下决心",
+        "nuance": "较正式，常接 dispute、conflict、difference；resolve to do 是“决心做”。",
+        "pattern": "resolve the dispute / conflict；resolve to do sth",
+        "example": "The two communities finally resolved their differences.",
+        "caution": "注意同形词 resolve to do 与名词 resolution。"
+      },
+      {
+        "word": "address",
+        "gloss": "着手处理、应对（议题、问题）",
+        "nuance": "较正式，强调把问题提上日程并采取行动。",
+        "pattern": "address an issue / problem / concern",
+        "example": "The government has promised to address the housing shortage.",
+        "caution": "address 还有“地址、演讲、称呼”；用在此义时及物，不接 to。"
+      },
+      {
+        "word": "tackle",
+        "gloss": "积极应对、处理（难题、任务）",
+        "nuance": "强调有勇气或决心着手解决困难问题。",
+        "pattern": "tackle a problem / crisis / task",
+        "example": "Schools must tackle the problem of cyberbullying.",
+        "caution": "不用于 solve a puzzle 那种纯粹智力题；不接 to do。"
+      },
+      {
+        "word": "cope with",
+        "gloss": "应付；能够承受并处理（压力、困难）",
+        "nuance": "不及物，必须带 with；强调面对问题并继续正常运转。",
+        "pattern": "cope with stress / pressure / difficulties",
+        "example": "Students need to learn how to cope with pressure.",
+        "caution": "不说 cope sth；也不说 cope with sb to do。名词 coping strategies。"
+      },
+      {
+        "word": "deal with",
+        "gloss": "处理；应付；与……打交道（最通用）",
+        "nuance": "范围广，可指处理事务、问题、客户。",
+        "pattern": "deal with sth / sb",
+        "example": "The school set up a hotline to deal with parents' concerns.",
+        "caution": "过去式 dealt；deal with 还可表示“论述、涉及”。"
+      }
     ]
   },
   {
@@ -181,13 +650,62 @@
     "intro": "attend 是出席；take part in 是实际参加活动；join 是加入组织或成为成员；engage in 强调投入时间精力；be involved in 可指参与，也可指卷入。",
     "contrast": "attend / join 是及物；take part in、participate in、join in、engage in 后面都有介词；be involved in 中 in 是介词。",
     "candidates": [
-      {"word": "attend", "gloss": "出席；参加（课程、会议、活动）", "nuance": "强调到场，不一定实际参与；宾语多为 lecture、meeting、ceremony、school。", "pattern": "attend a lecture / the meeting / school", "example": "More than 300 students attended the lecture.", "caution": "不说 attend in the meeting；attend to sb/sth 是“照料、处理”。"},
-      {"word": "take part in", "gloss": "参加、参与（活动）", "nuance": "强调实际投入活动或比赛，口语和写作都常用。", "pattern": "take part in an activity / competition", "example": "Many volunteers took part in the community cleanup.", "caution": "in 是介词；不说 take part sth；通常用主动语态。"},
-      {"word": "participate in", "gloss": "参加、参与（较正式）", "nuance": "比 take part in 正式，强调参与过程或决策。", "pattern": "participate in a discussion / decision-making", "example": "Students are encouraged to participate in class discussions.", "caution": "students participate in，不是 participate sth；名词 participation。"},
-      {"word": "join", "gloss": "加入（组织、团体、俱乐部）；加入某人", "nuance": "成为成员；join sb 是“加入某人的行列”。", "pattern": "join a club / the army；join sb in doing sth", "example": "She joined the school choir at the age of twelve.", "caution": "join the activity 不如 take part in the activity 地道；join in 多接活动。"},
-      {"word": "join in", "gloss": "加入（正在进行的活动、谈话）", "nuance": "强调参与到别人已经在做的事情中。", "pattern": "join in a game / discussion", "example": "Everyone joined in the dancing.", "caution": "一般不说 join in the club（那是加入组织，用 join）。"},
-      {"word": "engage in", "gloss": "从事；投入（时间精力）参加", "nuance": "较正式，强调持续投入某种活动。", "pattern": "engage in research / a dialogue；be engaged in doing", "example": "Employees are encouraged to engage in lifelong learning.", "caution": "be engaged in 还可表示“忙于”；engaged to sb 是“与某人订婚”。"},
-      {"word": "be involved in", "gloss": "参与；卷入；涉及", "nuance": "中性可指参与项目，也可指卷入事件。", "pattern": "be involved in sth / doing sth", "example": "Hundreds of residents were involved in the neighbourhood project.", "caution": "involve sb in sth 是“使某人参与”；in 不要写成 with。"}
+      {
+        "word": "attend",
+        "gloss": "出席；参加（课程、会议、活动）",
+        "nuance": "强调到场，不一定实际参与；宾语多为 lecture、meeting、ceremony、school。",
+        "pattern": "attend a lecture / the meeting / school",
+        "example": "More than 300 students attended the lecture.",
+        "caution": "不说 attend in the meeting；attend to sb/sth 是“照料、处理”。"
+      },
+      {
+        "word": "take part in",
+        "gloss": "参加、参与（活动）",
+        "nuance": "强调实际投入活动或比赛，口语和写作都常用。",
+        "pattern": "take part in an activity / competition",
+        "example": "Many volunteers took part in the community cleanup.",
+        "caution": "in 是介词；不说 take part sth；通常用主动语态。"
+      },
+      {
+        "word": "participate in",
+        "gloss": "参加、参与（较正式）",
+        "nuance": "比 take part in 正式，强调参与过程或决策。",
+        "pattern": "participate in a discussion / decision-making",
+        "example": "Students are encouraged to participate in class discussions.",
+        "caution": "students participate in，不是 participate sth；名词 participation。"
+      },
+      {
+        "word": "join",
+        "gloss": "加入（组织、团体、俱乐部）；加入某人",
+        "nuance": "成为成员；join sb 是“加入某人的行列”。",
+        "pattern": "join a club / the army；join sb in doing sth",
+        "example": "She joined the school choir at the age of twelve.",
+        "caution": "join the activity 不如 take part in the activity 地道；join in 多接活动。"
+      },
+      {
+        "word": "join in",
+        "gloss": "加入（正在进行的活动、谈话）",
+        "nuance": "强调参与到别人已经在做的事情中。",
+        "pattern": "join in a game / discussion",
+        "example": "Everyone joined in the dancing.",
+        "caution": "一般不说 join in the club（那是加入组织，用 join）。"
+      },
+      {
+        "word": "engage in",
+        "gloss": "从事；投入（时间精力）参加",
+        "nuance": "较正式，强调持续投入某种活动。",
+        "pattern": "engage in research / a dialogue；be engaged in doing",
+        "example": "Employees are encouraged to engage in lifelong learning.",
+        "caution": "be engaged in 还可表示“忙于”；engaged to sb 是“与某人订婚”。"
+      },
+      {
+        "word": "be involved in",
+        "gloss": "参与；卷入；涉及",
+        "nuance": "中性可指参与项目，也可指卷入事件。",
+        "pattern": "be involved in sth / doing sth",
+        "example": "Hundreds of residents were involved in the neighbourhood project.",
+        "caution": "involve sb in sth 是“使某人参与”；in 不要写成 with。"
+      }
     ]
   },
   {
@@ -197,11 +715,46 @@
     "intro": "provide 和 supply 强调提供所需物资；offer 强调主动提出给予；afford 可指提供机会，也可指负担得起；grant 是正式准予或授予。",
     "contrast": "provide sb with sth = provide sth for sb；offer sb sth = offer sth to sb；grant sb sth = grant sth to sb。",
     "candidates": [
-      {"word": "provide", "gloss": "提供（所需的东西、服务、条件）", "nuance": "最通用，常接 with 或 for 两种结构。", "pattern": "provide sb with sth；provide sth for sb", "example": "The library provides students with free access to online journals.", "caution": "不说 provide sb sth（少一个介词）；provide for sb 是“供养某人”。"},
-      {"word": "offer", "gloss": "主动提出给予；提供（机会）", "nuance": "强调愿意给，不一定对方接受；可接双宾语或 to do。", "pattern": "offer sb sth；offer sth to sb；offer to do sth", "example": "The hotel offers guests free breakfast.", "caution": "不能说 offer sb to do sth（除非是“把某人提供出来做”）；offer 可作名词。"},
-      {"word": "supply", "gloss": "供应；源源不断提供（物资）", "nuance": "多指成批、持续提供所需物品或能源。", "pattern": "supply sb with sth；supply sth to sb", "example": "The farm supplies local restaurants with fresh vegetables.", "caution": "过去式 supplied，注意双写 p；名词 supply 可数。"},
-      {"word": "afford", "gloss": "提供、给予（机会等，较正式）；负担得起", "nuance": "可接双宾语 afford sb sth；更常见 can/could afford to do。", "pattern": "afford sb an opportunity / a chance；can afford to do", "example": "The scholarship afforded her the opportunity to study abroad.", "caution": "afford 表“提供”时较正式，双宾语不常见；不要写 afford sb to do。"},
-      {"word": "grant", "gloss": "正式授予；准予（权利、许可、补助）", "nuance": "自上而下地批准或给予，多用于官方语境。", "pattern": "grant sb sth；grant sth to sb；take sth for granted", "example": "The university granted the researchers access to the archives.", "caution": "granted 作状语可表示“的确、假定”；注意 take...for granted 搭配。"}
+      {
+        "word": "provide",
+        "gloss": "提供（所需的东西、服务、条件）",
+        "nuance": "最通用，常接 with 或 for 两种结构。",
+        "pattern": "provide sb with sth；provide sth for sb",
+        "example": "The library provides students with free access to online journals.",
+        "caution": "不说 provide sb sth（少一个介词）；provide for sb 是“供养某人”。"
+      },
+      {
+        "word": "offer",
+        "gloss": "主动提出给予；提供（机会）",
+        "nuance": "强调愿意给，不一定对方接受；可接双宾语或 to do。",
+        "pattern": "offer sb sth；offer sth to sb；offer to do sth",
+        "example": "The hotel offers guests free breakfast.",
+        "caution": "不能说 offer sb to do sth（除非是“把某人提供出来做”）；offer 可作名词。"
+      },
+      {
+        "word": "supply",
+        "gloss": "供应；源源不断提供（物资）",
+        "nuance": "多指成批、持续提供所需物品或能源。",
+        "pattern": "supply sb with sth；supply sth to sb",
+        "example": "The farm supplies local restaurants with fresh vegetables.",
+        "caution": "过去式 supplied，注意双写 p；名词 supply 可数。"
+      },
+      {
+        "word": "afford",
+        "gloss": "提供、给予（机会等，较正式）；负担得起",
+        "nuance": "可接双宾语 afford sb sth；更常见 can/could afford to do。",
+        "pattern": "afford sb an opportunity / a chance；can afford to do",
+        "example": "The scholarship afforded her the opportunity to study abroad.",
+        "caution": "afford 表“提供”时较正式，双宾语不常见；不要写 afford sb to do。"
+      },
+      {
+        "word": "grant",
+        "gloss": "正式授予；准予（权利、许可、补助）",
+        "nuance": "自上而下地批准或给予，多用于官方语境。",
+        "pattern": "grant sb sth；grant sth to sb；take sth for granted",
+        "example": "The university granted the researchers access to the archives.",
+        "caution": "granted 作状语可表示“的确、假定”；注意 take...for granted 搭配。"
+      }
     ]
   },
   {
@@ -211,12 +764,54 @@
     "intro": "spend 的主语常是人；take 常用 It takes sb time to do；cost 的主语是物；pay 强调付款；devote 强调把时间精力奉献给。",
     "contrast": "spend time doing；It takes time to do；sth costs sb money；pay for sth；devote time to doing（to 是介词）。",
     "candidates": [
-      {"word": "spend", "gloss": "花费（时间、金钱），人作主语", "nuance": "可接时间或金钱；时间花在做事用 doing，花在名词上用 on。", "pattern": "spend time/money on sth；(in) doing sth", "example": "She spends an hour every evening practicing English.", "caution": "不用 It spends me...；主语通常是人或机构。"},
-      {"word": "take", "gloss": "（某事）花费时间，常用 It takes...", "nuance": "形式主语固定句型，to do 是真正主语。", "pattern": "It takes sb time to do sth；sth takes time", "example": "It takes patience to learn a language well.", "caution": "不能写 It takes sb time doing sth；take 的过去式 took。"},
-      {"word": "cost", "gloss": "使花费（金钱、代价），物作主语", "nuance": "主语是东西、行为或决定；可指付出健康、机会等代价。", "pattern": "sth cost(s) sb money/effort；cost sb an opportunity", "example": "The mistake cost the company millions of dollars.", "caution": "cost 过去式仍为 cost；不说 sb cost money on sth。"},
-      {"word": "pay", "gloss": "付款；付出代价", "nuance": "人作主语；也用于 pay attention to、pay a visit to 等搭配。", "pattern": "pay for sth；pay sb；pay the price for sth", "example": "Students can pay for their meals with a campus card.", "caution": "pay for sth 是付款买；pay sth 也可但不同。pay attention to 的 to 是介词。"},
-      {"word": "devote", "gloss": "把（时间、精力）用于；致力于", "nuance": "较正式，强调有意把宝贵时间精力献给某事物。", "pattern": "devote time/energy to sth / doing；be devoted to", "example": "She has devoted much of her free time to volunteering.", "caution": "to 是介词，后接 doing；不能写 devote time to do。"},
-      {"word": "dedicate", "gloss": "奉献；致力于（较正式，也可题献）", "nuance": "常与 devote 互换，强调全心投入某项事业。", "pattern": "dedicate oneself / one's life to sth / doing", "example": "He dedicated his life to improving rural education.", "caution": "dedicate to 中 to 是介词；书名、作品题献给某人也可用此词。"}
+      {
+        "word": "spend",
+        "gloss": "花费（时间、金钱），人作主语",
+        "nuance": "可接时间或金钱；时间花在做事用 doing，花在名词上用 on。",
+        "pattern": "spend time/money on sth；(in) doing sth",
+        "example": "She spends an hour every evening practicing English.",
+        "caution": "不用 It spends me...；主语通常是人或机构。"
+      },
+      {
+        "word": "take",
+        "gloss": "（某事）花费时间，常用 It takes...",
+        "nuance": "形式主语固定句型，to do 是真正主语。",
+        "pattern": "It takes sb time to do sth；sth takes time",
+        "example": "It takes patience to learn a language well.",
+        "caution": "不能写 It takes sb time doing sth；take 的过去式 took。"
+      },
+      {
+        "word": "cost",
+        "gloss": "使花费（金钱、代价），物作主语",
+        "nuance": "主语是东西、行为或决定；可指付出健康、机会等代价。",
+        "pattern": "sth cost(s) sb money/effort；cost sb an opportunity",
+        "example": "The mistake cost the company millions of dollars.",
+        "caution": "cost 过去式仍为 cost；不说 sb cost money on sth。"
+      },
+      {
+        "word": "pay",
+        "gloss": "付款；付出代价",
+        "nuance": "人作主语；也用于 pay attention to、pay a visit to 等搭配。",
+        "pattern": "pay for sth；pay sb；pay the price for sth",
+        "example": "Students can pay for their meals with a campus card.",
+        "caution": "pay for sth 是付款买；pay sth 也可但不同。pay attention to 的 to 是介词。"
+      },
+      {
+        "word": "devote",
+        "gloss": "把（时间、精力）用于；致力于",
+        "nuance": "较正式，强调有意把宝贵时间精力献给某事物。",
+        "pattern": "devote time/energy to sth / doing；be devoted to",
+        "example": "She has devoted much of her free time to volunteering.",
+        "caution": "to 是介词，后接 doing；不能写 devote time to do。"
+      },
+      {
+        "word": "dedicate",
+        "gloss": "奉献；致力于（较正式，也可题献）",
+        "nuance": "常与 devote 互换，强调全心投入某项事业。",
+        "pattern": "dedicate oneself / one's life to sth / doing",
+        "example": "He dedicated his life to improving rural education.",
+        "caution": "dedicate to 中 to 是介词；书名、作品题献给某人也可用此词。"
+      }
     ]
   },
   {
@@ -226,11 +821,46 @@
     "intro": "protect 防伤害；preserve 保持原状或避免消失；conserve 强调节约、合理利用自然资源；safeguard 是有力保障；maintain 是维持和维护。",
     "contrast": "protect sb/sth from/against harm；preserve cultural heritage；conserve water/energy；safeguard public interests；maintain order。",
     "candidates": [
-      {"word": "protect", "gloss": "保护（免受伤害、侵犯）", "nuance": "最通用，常接 from 或 against 表威胁。", "pattern": "protect sb/sth from/against sth", "example": "The law is designed to protect children from online harm.", "caution": "protect 是及物；表示“保护A免于B”不能漏 from/against 后直接接 B。"},
-      {"word": "preserve", "gloss": "保存；保护……原貌，使其不消失", "nuance": "强调维持原状或延续文化、记忆、自然。", "pattern": "preserve cultural heritage / traditions / nature", "example": "The project aims to preserve traditional crafts.", "caution": "preserve 是及物；preserve 也可名词“保护区”；不是只用于食物保鲜。"},
-      {"word": "conserve", "gloss": "节约使用；保护自然资源", "nuance": "强调避免浪费、可持续利用。", "pattern": "conserve water / energy / resources", "example": "Simple habits can help conserve water at home.", "caution": "不用于“保护某人免受伤害”；注意 conserve 与 preserve 的语义差异。"},
-      {"word": "safeguard", "gloss": "保障；捍卫（权利、安全、利益）", "nuance": "较正式，强调采取有效措施防止损害。", "pattern": "safeguard public health / rights / personal data", "example": "New rules are needed to safeguard personal data.", "caution": "较正式书面语，不常用在日常小事的“保护”。"},
-      {"word": "maintain", "gloss": "维持；维护；保养", "nuance": "使某状态持续，或对设施进行保养。", "pattern": "maintain order / a balance / the equipment", "example": "Regular checks are needed to maintain the equipment.", "caution": "maintain 不是“保护免受伤害”；maintain that 是“坚持认为”。"}
+      {
+        "word": "protect",
+        "gloss": "保护（免受伤害、侵犯）",
+        "nuance": "最通用，常接 from 或 against 表威胁。",
+        "pattern": "protect sb/sth from/against sth",
+        "example": "The law is designed to protect children from online harm.",
+        "caution": "protect 是及物；表示“保护A免于B”不能漏 from/against 后直接接 B。"
+      },
+      {
+        "word": "preserve",
+        "gloss": "保存；保护……原貌，使其不消失",
+        "nuance": "强调维持原状或延续文化、记忆、自然。",
+        "pattern": "preserve cultural heritage / traditions / nature",
+        "example": "The project aims to preserve traditional crafts.",
+        "caution": "preserve 是及物；preserve 也可名词“保护区”；不是只用于食物保鲜。"
+      },
+      {
+        "word": "conserve",
+        "gloss": "节约使用；保护自然资源",
+        "nuance": "强调避免浪费、可持续利用。",
+        "pattern": "conserve water / energy / resources",
+        "example": "Simple habits can help conserve water at home.",
+        "caution": "不用于“保护某人免受伤害”；注意 conserve 与 preserve 的语义差异。"
+      },
+      {
+        "word": "safeguard",
+        "gloss": "保障；捍卫（权利、安全、利益）",
+        "nuance": "较正式，强调采取有效措施防止损害。",
+        "pattern": "safeguard public health / rights / personal data",
+        "example": "New rules are needed to safeguard personal data.",
+        "caution": "较正式书面语，不常用在日常小事的“保护”。"
+      },
+      {
+        "word": "maintain",
+        "gloss": "维持；维护；保养",
+        "nuance": "使某状态持续，或对设施进行保养。",
+        "pattern": "maintain order / a balance / the equipment",
+        "example": "Regular checks are needed to maintain the equipment.",
+        "caution": "maintain 不是“保护免受伤害”；maintain that 是“坚持认为”。"
+      }
     ]
   },
   {
@@ -240,12 +870,54 @@
     "intro": "promote 推进发展；facilitate 只是让过程更方便，不等于确保结果；foster 培育氛围或关系；boost 促增；advance 推动进步；stimulate 刺激增长或兴趣。",
     "contrast": "facilitate communication 是“使沟通更顺畅”，不是“大力宣传沟通”；foster 常接氛围、创意、信任；boost 常接经济、信心、销量。",
     "candidates": [
-      {"word": "promote", "gloss": "促进、推动；推广；晋升", "nuance": "宾语常为发展、合作、健康、理解等。", "pattern": "promote development / cooperation / understanding", "example": "The programme promotes cooperation between schools and local businesses.", "caution": "promote sb 是“晋升某人”；不要写 promote sb to do 表“促使某人做”。"},
-      {"word": "facilitate", "gloss": "使便利；促进（过程更顺畅）", "nuance": "强调降低难度、提供便利，不保证结果一定实现。", "pattern": "facilitate communication / learning / the process", "example": "Shared online platforms can facilitate communication between teachers and parents.", "caution": "及物，后接名词或 doing；不说 facilitate sb to do。"},
-      {"word": "foster", "gloss": "培养；促进（创意、关系、氛围等）", "nuance": "强调像培育幼苗一样逐渐形成。", "pattern": "foster creativity / trust / a sense of belonging", "example": "Group projects can foster a sense of belonging.", "caution": "不接成长数字；不用于“晋升某人”。"},
-      {"word": "boost", "gloss": "提振；促进增长", "nuance": "语气较强，常指使数量、信心等明显上升。", "pattern": "boost the economy / confidence / sales / tourism", "example": "The festival is expected to boost local tourism.", "caution": "偏新闻／商务语体，别当作 promote 的万能替换。"},
-      {"word": "advance", "gloss": "推动（进步、科学、事业）；前进", "nuance": "较正式，常接 knowledge、technology、the cause of...。", "pattern": "advance science / technology / understanding", "example": "Basic research has advanced our understanding of the disease.", "caution": "advance 可作名词“进步”；in advance 是“提前”。"},
-      {"word": "stimulate", "gloss": "刺激；激发（兴趣、需求、增长）", "nuance": "强调像刺激物一样使反应或增长发生。", "pattern": "stimulate interest / demand / economic growth", "example": "Interesting questions can stimulate classroom discussion.", "caution": "更常见的是 stimulate interest / demand / growth；stimulate sb to do 也可以，但不要当作唯一句型。"}
+      {
+        "word": "promote",
+        "gloss": "促进、推动；推广；晋升",
+        "nuance": "宾语常为发展、合作、健康、理解等。",
+        "pattern": "promote development / cooperation / understanding",
+        "example": "The programme promotes cooperation between schools and local businesses.",
+        "caution": "promote sb 是“晋升某人”；不要写 promote sb to do 表“促使某人做”。"
+      },
+      {
+        "word": "facilitate",
+        "gloss": "使便利；促进（过程更顺畅）",
+        "nuance": "强调降低难度、提供便利，不保证结果一定实现。",
+        "pattern": "facilitate communication / learning / the process",
+        "example": "Shared online platforms can facilitate communication between teachers and parents.",
+        "caution": "及物，后接名词或 doing；不说 facilitate sb to do。"
+      },
+      {
+        "word": "foster",
+        "gloss": "培养；促进（创意、关系、氛围等）",
+        "nuance": "强调像培育幼苗一样逐渐形成。",
+        "pattern": "foster creativity / trust / a sense of belonging",
+        "example": "Group projects can foster a sense of belonging.",
+        "caution": "不接成长数字；不用于“晋升某人”。"
+      },
+      {
+        "word": "boost",
+        "gloss": "提振；促进增长",
+        "nuance": "语气较强，常指使数量、信心等明显上升。",
+        "pattern": "boost the economy / confidence / sales / tourism",
+        "example": "The festival is expected to boost local tourism.",
+        "caution": "偏新闻／商务语体，别当作 promote 的万能替换。"
+      },
+      {
+        "word": "advance",
+        "gloss": "推动（进步、科学、事业）；前进",
+        "nuance": "较正式，常接 knowledge、technology、the cause of...。",
+        "pattern": "advance science / technology / understanding",
+        "example": "Basic research has advanced our understanding of the disease.",
+        "caution": "advance 可作名词“进步”；in advance 是“提前”。"
+      },
+      {
+        "word": "stimulate",
+        "gloss": "刺激；激发（兴趣、需求、增长）",
+        "nuance": "强调像刺激物一样使反应或增长发生。",
+        "pattern": "stimulate interest / demand / economic growth",
+        "example": "Interesting questions can stimulate classroom discussion.",
+        "caution": "更常见的是 stimulate interest / demand / growth；stimulate sb to do 也可以，但不要当作唯一句型。"
+      }
     ]
   },
   {
@@ -255,12 +927,54 @@
     "intro": "cultivate 长期培养品质、习惯、关系；develop 发展技能最通用；enhance 提高已有能力或质量；strengthen 加强已有力量；build up 逐步积累增强。",
     "contrast": "enhance/strengthen 通常宾语是已经存在的能力或关系；develop skills 是培养起来；build up confidence 是逐步建立。",
     "candidates": [
-      {"word": "cultivate", "gloss": "培养（品质、习惯、关系，长期）", "nuance": "如园丁培育，强调持续用心。", "pattern": "cultivate curiosity / a habit / critical thinking", "example": "Reading widely helps cultivate independent thinking.", "caution": "偏正式；不接具体数字或“提高 20%”。"},
-      {"word": "develop", "gloss": "发展；培养（技能、能力）", "nuance": "最通用，强调从无到有或逐步成长。", "pattern": "develop skills / habits / confidence", "example": "The course helps students develop practical communication skills.", "caution": "develop 还有“研发、冲洗照片、患（病）”等义。"},
-      {"word": "foster", "gloss": "培育；促进形成（创意、信任、氛围）", "nuance": "强调营造有利环境，使某种品质或关系成长。", "pattern": "foster creativity / teamwork / mutual trust", "example": "A supportive classroom can foster creativity.", "caution": "不接数字；不表示把已有能力“加强”到更高水平。"},
-      {"word": "enhance", "gloss": "提高、增强（已有能力、质量、效果）", "nuance": "较正式，强调使已有优势更好。", "pattern": "enhance efficiency / skills / understanding", "example": "Group discussion can enhance students' understanding of the text.", "caution": "不接人作宾语；不说 enhance sb to do。"},
-      {"word": "strengthen", "gloss": "加强（已有力量、关系、结构）", "nuance": "使更坚固、更有力。", "pattern": "strengthen cooperation / ties / willpower", "example": "Volunteer work can strengthen our sense of responsibility.", "caution": "不接数字；与 enhance 常可互换，但更强调“原有事物更坚固”。"},
-      {"word": "build up", "gloss": "逐步建立、增强（信心、体力、信任）", "nuance": "强调过程一点一点积累。", "pattern": "build up confidence / strength / trust", "example": "The small successes gradually built up her confidence.", "caution": "宾语代词需放中间：build it up；build up to sth 是“为……做准备”。"}
+      {
+        "word": "cultivate",
+        "gloss": "培养（品质、习惯、关系，长期）",
+        "nuance": "如园丁培育，强调持续用心。",
+        "pattern": "cultivate curiosity / a habit / critical thinking",
+        "example": "Reading widely helps cultivate independent thinking.",
+        "caution": "偏正式；不接具体数字或“提高 20%”。"
+      },
+      {
+        "word": "develop",
+        "gloss": "发展；培养（技能、能力）",
+        "nuance": "最通用，强调从无到有或逐步成长。",
+        "pattern": "develop skills / habits / confidence",
+        "example": "The course helps students develop practical communication skills.",
+        "caution": "develop 还有“研发、冲洗照片、患（病）”等义。"
+      },
+      {
+        "word": "foster",
+        "gloss": "培育；促进形成（创意、信任、氛围）",
+        "nuance": "强调营造有利环境，使某种品质或关系成长。",
+        "pattern": "foster creativity / teamwork / mutual trust",
+        "example": "A supportive classroom can foster creativity.",
+        "caution": "不接数字；不表示把已有能力“加强”到更高水平。"
+      },
+      {
+        "word": "enhance",
+        "gloss": "提高、增强（已有能力、质量、效果）",
+        "nuance": "较正式，强调使已有优势更好。",
+        "pattern": "enhance efficiency / skills / understanding",
+        "example": "Group discussion can enhance students' understanding of the text.",
+        "caution": "不接人作宾语；不说 enhance sb to do。"
+      },
+      {
+        "word": "strengthen",
+        "gloss": "加强（已有力量、关系、结构）",
+        "nuance": "使更坚固、更有力。",
+        "pattern": "strengthen cooperation / ties / willpower",
+        "example": "Volunteer work can strengthen our sense of responsibility.",
+        "caution": "不接数字；与 enhance 常可互换，但更强调“原有事物更坚固”。"
+      },
+      {
+        "word": "build up",
+        "gloss": "逐步建立、增强（信心、体力、信任）",
+        "nuance": "强调过程一点一点积累。",
+        "pattern": "build up confidence / strength / trust",
+        "example": "The small successes gradually built up her confidence.",
+        "caution": "宾语代词需放中间：build it up；build up to sth 是“为……做准备”。"
+      }
     ]
   },
   {
@@ -270,12 +984,54 @@
     "intro": "fit 多指尺寸或条件合适；suit 指样式、安排、口味适合；suitable for 客观适合某用途；adapt/adjust to 是做出改变去适应；be accustomed to 是习惯于。",
     "contrast": "fit/suit 多及物；be suitable for 中 for 是介词；adapt to、adjust to、be accustomed to 的 to 都是介词。",
     "candidates": [
-      {"word": "fit", "gloss": "（尺寸、形状、条件）合适；合身", "nuance": "强调大小、空间或条件刚好适合。", "pattern": "The dress fits her；fit in with", "example": "The dormitory is small but fits the students' needs.", "caution": "fit 过去式可 fitted；be fit for 是“适合／胜任”；fit in 是融入。"},
-      {"word": "suit", "gloss": "适合（样式、安排、口味、需要）", "nuance": "强调符合某人的喜好或情况，不强调尺寸。", "pattern": "The schedule / colour suits you；be suited to", "example": "The evening course suits working parents.", "caution": "suit 可作名词“西装、诉讼”；be suited to 中 to 是介词。"},
-      {"word": "be suitable for", "gloss": "适合（某用途、某类人），客观", "nuance": "常用于选择材料、书籍、活动是否适合。", "pattern": "be suitable for sb / sth", "example": "This book is suitable for intermediate learners.", "caution": "固定 for，不用 suitable to do 作普通表语（It is suitable to... 可但不如 for）。"},
-      {"word": "adapt to", "gloss": "适应（新环境、变化），并作出改变", "nuance": "强调改变自己去适合新情况；adapt sth for/to 可表示改动用途。", "pattern": "adapt (oneself) to sth / doing", "example": "International students need time to adapt to a new learning style.", "caution": "to 是介词；adapt 与 adopt（采纳、收养）只差一字母，常考。"},
-      {"word": "adjust to", "gloss": "调整自己以适应；调整某物", "nuance": "与 adapt to 接近，但更强调具体调整，也可及物 adjust sth。", "pattern": "adjust (oneself) to sth；adjust sth to sth", "example": "It took her a month to adjust to the new timetable.", "caution": "to 是介词，接 doing；不说 adjust to do。"},
-      {"word": "be accustomed to", "gloss": "习惯于（某事、做某事）", "nuance": "to 是介词；accustomed 也可表示“通常的、惯常的”。", "pattern": "be/get accustomed to sth / doing", "example": "She is accustomed to getting up early.", "caution": "不要说 accustomed to do；be used to doing 与 used to do 也要区分。"}
+      {
+        "word": "fit",
+        "gloss": "（尺寸、形状、条件）合适；合身",
+        "nuance": "强调大小、空间或条件刚好适合。",
+        "pattern": "The dress fits her；fit in with",
+        "example": "The dormitory is small but fits the students' needs.",
+        "caution": "fit 过去式可 fitted；be fit for 是“适合／胜任”；fit in 是融入。"
+      },
+      {
+        "word": "suit",
+        "gloss": "适合（样式、安排、口味、需要）",
+        "nuance": "强调符合某人的喜好或情况，不强调尺寸。",
+        "pattern": "The schedule / colour suits you；be suited to",
+        "example": "The evening course suits working parents.",
+        "caution": "suit 可作名词“西装、诉讼”；be suited to 中 to 是介词。"
+      },
+      {
+        "word": "be suitable for",
+        "gloss": "适合（某用途、某类人），客观",
+        "nuance": "常用于选择材料、书籍、活动是否适合。",
+        "pattern": "be suitable for sb / sth",
+        "example": "This book is suitable for intermediate learners.",
+        "caution": "固定 for，不用 suitable to do 作普通表语（It is suitable to... 可但不如 for）。"
+      },
+      {
+        "word": "adapt to",
+        "gloss": "适应（新环境、变化），并作出改变",
+        "nuance": "强调改变自己去适合新情况；adapt sth for/to 可表示改动用途。",
+        "pattern": "adapt (oneself) to sth / doing",
+        "example": "International students need time to adapt to a new learning style.",
+        "caution": "to 是介词；adapt 与 adopt（采纳、收养）只差一字母，常考。"
+      },
+      {
+        "word": "adjust to",
+        "gloss": "调整自己以适应；调整某物",
+        "nuance": "与 adapt to 接近，但更强调具体调整，也可及物 adjust sth。",
+        "pattern": "adjust (oneself) to sth；adjust sth to sth",
+        "example": "It took her a month to adjust to the new timetable.",
+        "caution": "to 是介词，接 doing；不说 adjust to do。"
+      },
+      {
+        "word": "be accustomed to",
+        "gloss": "习惯于（某事、做某事）",
+        "nuance": "to 是介词；accustomed 也可表示“通常的、惯常的”。",
+        "pattern": "be/get accustomed to sth / doing",
+        "example": "She is accustomed to getting up early.",
+        "caution": "不要说 accustomed to do；be used to doing 与 used to do 也要区分。"
+      }
     ]
   },
   {
@@ -285,12 +1041,54 @@
     "intro": "重视、关注、强调不同：attach importance to 是认为重要；pay attention to 是留心；focus on 是集中精力；emphasize/highlight 是强调；prioritize 是排优先级。",
     "contrast": "attach importance to、pay attention to 的 to 都是介词；emphasize 是及物动词，直接接宾语；focus on 中 on 是介词。",
     "candidates": [
-      {"word": "attach importance to", "gloss": "重视；认为……重要", "nuance": "较正式，作文中用于表达某人／机构对某事的重视。", "pattern": "attach (great) importance to sth / doing", "example": "Schools should attach greater importance to mental health.", "caution": "to 是介词，接名词或 doing；importance 前可加 great、due 等。"},
-      {"word": "pay attention to", "gloss": "注意；关注（留心）", "nuance": "强调把注意力放在某事上，语气比 attach importance to 轻。", "pattern": "pay attention to sth / doing", "example": "Drivers must pay attention to road signs.", "caution": "attention 不可数；to 是介词，不说 pay attention sth。"},
-      {"word": "focus on", "gloss": "集中精力／注意力于；聚焦于", "nuance": "强调集中而不是同时顾很多；也可指研究重点。", "pattern": "focus on sth / doing", "example": "The report focuses on the needs of rural students.", "caution": "作“集中”时不及物，需带 on；也可作及物 focus one's attention on。"},
-      {"word": "emphasize", "gloss": "强调（重要性、观点）", "nuance": "及物动词，直接接宾语或 that 从句。", "pattern": "emphasize sth / that...；emphasize the importance of", "example": "The coach emphasized the importance of teamwork.", "caution": "不说 emphasize on sth；名词 emphasis 常用 put/lay emphasis on。"},
-      {"word": "highlight", "gloss": "强调并突出（使更显眼）", "nuance": "常指在报告、演讲、活动里把某点特别提出来。", "pattern": "highlight sth / the need for / the benefits of", "example": "The campaign highlights the benefits of a balanced diet.", "caution": "及物；不要写 highlight on sth。"},
-      {"word": "prioritize", "gloss": "优先处理；把……放在首位", "nuance": "强调在多项任务中排优先级。", "pattern": "prioritize sth / doing；prioritize A over B", "example": "The school prioritizes students' safety over convenience.", "caution": "美式 prioritize，英式 prioritise；不与 prefer 完全等同（prefer 是更喜欢）。"}
+      {
+        "word": "attach importance to",
+        "gloss": "重视；认为……重要",
+        "nuance": "较正式，作文中用于表达某人／机构对某事的重视。",
+        "pattern": "attach (great) importance to sth / doing",
+        "example": "Schools should attach greater importance to mental health.",
+        "caution": "to 是介词，接名词或 doing；importance 前可加 great、due 等。"
+      },
+      {
+        "word": "pay attention to",
+        "gloss": "注意；关注（留心）",
+        "nuance": "强调把注意力放在某事上，语气比 attach importance to 轻。",
+        "pattern": "pay attention to sth / doing",
+        "example": "Drivers must pay attention to road signs.",
+        "caution": "attention 不可数；to 是介词，不说 pay attention sth。"
+      },
+      {
+        "word": "focus on",
+        "gloss": "集中精力／注意力于；聚焦于",
+        "nuance": "强调集中而不是同时顾很多；也可指研究重点。",
+        "pattern": "focus on sth / doing",
+        "example": "The report focuses on the needs of rural students.",
+        "caution": "作“集中”时不及物，需带 on；也可作及物 focus one's attention on。"
+      },
+      {
+        "word": "emphasize",
+        "gloss": "强调（重要性、观点）",
+        "nuance": "及物动词，直接接宾语或 that 从句。",
+        "pattern": "emphasize sth / that...；emphasize the importance of",
+        "example": "The coach emphasized the importance of teamwork.",
+        "caution": "不说 emphasize on sth；名词 emphasis 常用 put/lay emphasis on。"
+      },
+      {
+        "word": "highlight",
+        "gloss": "强调并突出（使更显眼）",
+        "nuance": "常指在报告、演讲、活动里把某点特别提出来。",
+        "pattern": "highlight sth / the need for / the benefits of",
+        "example": "The campaign highlights the benefits of a balanced diet.",
+        "caution": "及物；不要写 highlight on sth。"
+      },
+      {
+        "word": "prioritize",
+        "gloss": "优先处理；把……放在首位",
+        "nuance": "强调在多项任务中排优先级。",
+        "pattern": "prioritize sth / doing；prioritize A over B",
+        "example": "The school prioritizes students' safety over convenience.",
+        "caution": "美式 prioritize，英式 prioritise；不与 prefer 完全等同（prefer 是更喜欢）。"
+      }
     ]
   },
   {
@@ -300,12 +1098,54 @@
     "intro": "more and more 不是错，但容易重复且正式度偏低。按后面的词性选 increasingly、a growing number of、gain popularity 等，能让表达更精准。",
     "contrast": "increasingly + adj./adv.；a growing number of + 可数复数；gain popularity 是变得受欢迎；become widespread 是普遍存在；be on the rise 是正在上升。",
     "candidates": [
-      {"word": "increasingly", "gloss": "越来越；日益（副词，修饰形容词或动词）", "nuance": "正式书面语，尤其适合修饰 important、difficult、aware 等。", "pattern": "increasingly important / popular / aware of", "example": "Young people are increasingly aware of environmental problems.", "caution": "不能直接修饰名词；不说 increasingly people。"},
-      {"word": "a growing number of", "gloss": "越来越多的（可数名词复数）", "nuance": "主语是复数，谓语用复数；比 more and more 正式。", "pattern": "a growing number of students / people / companies", "example": "A growing number of families choose to travel by high-speed rail.", "caution": "后面接可数名词复数；谓语用复数，不要误用单数。"},
-      {"word": "gain popularity", "gloss": "获得欢迎；流行起来", "nuance": "强调逐渐被更多人喜爱或接受。", "pattern": "sth gains popularity；gain in popularity", "example": "Shared bikes quickly gained popularity in many cities.", "caution": "不说 gain popular；popular 是形容词，popularity 是名词。"},
-      {"word": "become widespread", "gloss": "变得普遍；广泛存在", "nuance": "强调分布广、使用普遍。", "pattern": "become widespread；the widespread use of...", "example": "Online payment has become widespread in daily life.", "caution": "widespread 是形容词，不用 widespreadly；主语多为现象、做法、观念。"},
-      {"word": "be on the rise", "gloss": "正在上升；在增长", "nuance": "强调目前呈上升趋势，可指数目、价格、兴趣。", "pattern": "be on the rise", "example": "Demand for green products is on the rise.", "caution": "on the rise 作表语；不是所有“越来越”都能用，如 increasingly important 不换成 on the rise。"},
-      {"word": "more and more", "gloss": "越来越多的；越来越（通用、口语化）", "nuance": "不是错误，但作文中连续使用显得单调。", "pattern": "more and more people / important", "example": "More and more people are choosing to study online.", "caution": "可替换为 increasingly（副词）或 a growing number of（复数名词）。"}
+      {
+        "word": "increasingly",
+        "gloss": "越来越；日益（副词，修饰形容词或动词）",
+        "nuance": "正式书面语，尤其适合修饰 important、difficult、aware 等。",
+        "pattern": "increasingly important / popular / aware of",
+        "example": "Young people are increasingly aware of environmental problems.",
+        "caution": "不能直接修饰名词；不说 increasingly people。"
+      },
+      {
+        "word": "a growing number of",
+        "gloss": "越来越多的（可数名词复数）",
+        "nuance": "主语是复数，谓语用复数；比 more and more 正式。",
+        "pattern": "a growing number of students / people / companies",
+        "example": "A growing number of families choose to travel by high-speed rail.",
+        "caution": "后面接可数名词复数；谓语用复数，不要误用单数。"
+      },
+      {
+        "word": "gain popularity",
+        "gloss": "获得欢迎；流行起来",
+        "nuance": "强调逐渐被更多人喜爱或接受。",
+        "pattern": "sth gains popularity；gain in popularity",
+        "example": "Shared bikes quickly gained popularity in many cities.",
+        "caution": "不说 gain popular；popular 是形容词，popularity 是名词。"
+      },
+      {
+        "word": "become widespread",
+        "gloss": "变得普遍；广泛存在",
+        "nuance": "强调分布广、使用普遍。",
+        "pattern": "become widespread；the widespread use of...",
+        "example": "Online payment has become widespread in daily life.",
+        "caution": "widespread 是形容词，不用 widespreadly；主语多为现象、做法、观念。"
+      },
+      {
+        "word": "be on the rise",
+        "gloss": "正在上升；在增长",
+        "nuance": "强调目前呈上升趋势，可指数目、价格、兴趣。",
+        "pattern": "be on the rise",
+        "example": "Demand for green products is on the rise.",
+        "caution": "on the rise 作表语；不是所有“越来越”都能用，如 increasingly important 不换成 on the rise。"
+      },
+      {
+        "word": "more and more",
+        "gloss": "越来越多的；越来越（通用、口语化）",
+        "nuance": "不是错误，但作文中连续使用显得单调。",
+        "pattern": "more and more people / important",
+        "example": "More and more people are choosing to study online.",
+        "caution": "可替换为 increasingly（副词）或 a growing number of（复数名词）。"
+      }
     ]
   }
 ]

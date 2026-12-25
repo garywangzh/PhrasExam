@@ -103,7 +103,7 @@ SOURCES = {
     "fourchar1121": {"label": "1121 · Set phrases", "detail": "56 four-character translation items with answers"},
     "fourchar1128": {"label": "1128 · Set phrases II", "detail": "55 items with answers"},
     "translation": {"label": "Translation · Sentences", "detail": "89 items: tense, inversion, it, clauses, non-finites and phrases"},
-    "choice": {"label": "Precision choice", "detail": "Editorial contrast sets built around the supplied vocabulary"},
+    "choice": {"label": "Editorial contrast set", "detail": "Editorial contrast sets built around the supplied vocabulary"},
 }
 
 PREP_RE = re.compile(
@@ -365,8 +365,8 @@ def build_choice(clusters):
                 id=cid,
                 type="choice",
                 source="choice",
-                prompt=f"Precision choice · {cluster['title']}: write the English word or phrase meaning “{cand['gloss']}”.",
-                hint="Write one candidate from this set.",
+                prompt=cand["gloss"],
+                hint="Some candidates overlap; compare the nuance after answering.",
                 answer=cand["word"],
                 example=cand["example"],
                 note=note,
@@ -374,6 +374,11 @@ def build_choice(clusters):
                 difficulty=3,
                 sourceRef=f"Precision choice · {cluster['title']}",
             )
+            # "Decisive/critical to success" is a genuine overlap. Accept
+            # critical alongside the precision target crucial and show why.
+            if cid == "CHOICE-important-03":
+                card["answers"] = ["crucial", "critical"]
+            card["setTitle"] = cluster["title"]
             cards.append(card)
             practice.append(cid)
             by_word[(cluster["id"], cand["word"])] = cid

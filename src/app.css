@@ -1034,3 +1034,53 @@ kbd { border-radius: 2px; border-color: var(--line); background: var(--surface-2
 .progress, .session-progress, .progress i, .session-progress i { border-radius: 0 !important; }
 .teacher-note { border-radius: 2px; }
 button, a, summary { text-underline-offset: 2px; }
+
+/* Question-type banner: separate the task from the Chinese material to read. */
+.card-topline { justify-content: flex-end; margin-bottom: 15px; }
+.question-type {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 10px;
+  margin: 0 0 20px;
+  padding: 10px 14px 11px 13px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 2px;
+  background: var(--surface-2);
+}
+.qt-label {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.qt-name { color: var(--ink); font-size: 14px; font-weight: 700; letter-spacing: .005em; }
+.qt-set {
+  margin-left: auto;
+  padding: 1px 7px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+.qt-instruction { flex-basis: 100%; margin: 0; color: var(--ink-soft); font-size: 13px; line-height: 1.55; }
+.question-type.type-choice { border-left-color: var(--gold); background: color-mix(in srgb, var(--gold-soft) 58%, var(--surface)); }
+.question-type.type-choice .qt-name { color: var(--gold); }
+.question-type.type-translation { border-left-color: var(--accent); }
+.question-type.type-fourchar { border-left-color: #14866d; }
+.question-type.type-prep { border-left-color: #72777d; }
+.question-type.type-chunk { border-left-color: #3366cc; }
+.question-type.compact { margin-bottom: 14px; padding-top: 7px; padding-bottom: 7px; border-left-width: 3px; background: var(--surface-2); }
+.question-type.compact .qt-name { font-size: 12px; }
+.question-type.compact .qt-label { font-size: 8px; }
+.question-type.compact .qt-set { font-size: 10px; }
+@media (max-width: 520px) {
+  .question-type { padding: 9px 11px 10px 10px; margin-bottom: 16px; gap: 3px 8px; }
+  .qt-name { font-size: 13px; }
+  .qt-instruction { font-size: 12px; line-height: 1.5; }
+  .qt-set { margin-left: 0; flex-basis: 100%; width: fit-content; }
+}
