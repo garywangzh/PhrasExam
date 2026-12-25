@@ -14,7 +14,7 @@ Typed English output practice for translation and writing, built from the suppli
 - **Separate local profiles.** On first launch, enter a learner’s name. Later, choose an existing name or type a new one. Each profile has its own progress, history, draft and daily plan.
 - **A 14-day core, not a guessing game.** Today schedules due reviews first, then 8 new core items by default (6, 8, 10 or 12 can be chosen in the profile menu). The full library remains available for elective practice.
 - **Track what actually happened.** Every submission stores your input, reference, self-rating, optional issue tag and time spent. History and coverage are per profile.
-- **Writing bank — collect examples, then write your own.** On a revealed card choose *Save to Writing bank*; add your own sentence and an optional essay note. Device-shared: every profile in the same browser sees the same bank, and deleting a profile keeps it. You can also add an idea from scratch.
+- **Writing bank — collect examples, then write your own.** On a revealed card choose *Save to Writing bank*; add your own sentence and an optional essay note. Device-shared: every profile in the same browser sees the same bank, and deleting a profile keeps it. You can also add an idea from scratch, then **Contribute to shared examples** to publish that sentence to the Cloudflare backend for other learners.
 - **Backup and move.** Export one profile or all profiles as JSON. Import can create a new profile or merge into the current one, de-duplicating records by ID and replaying the schedule in time order.
 - **Works offline after the first load.** A self-contained `index.html`, web manifest and service worker make the GitHub Pages site installable as a PWA. No CDN, remote font, analytics or API is requested at runtime.
 
@@ -54,6 +54,30 @@ When a phrase or example looks useful for an essay, press **☆ Save to Writing 
 - **Not tied to a card:** *＋ New idea* lets you collect an expression from elsewhere, with an optional meaning and model example.
 - **Find and filter:** search expressions, sentences, model examples or notes; filter *All / With my sentence / Drafts*. Delete an idea from the bank with confirmation.
 - **Persistence and backup:** typing in a bank card autosaves locally. Single-profile and all-profile backups now include `writingBank` entries; importing merges them into the device-shared bank by ID, keeping the newer version. Like all other local data, the bank is shared only within the same browser profile and origin, not automatically between devices.
+
+### Shared examples backend
+
+![Writing bank with shared examples section](docs/screenshots/writing-bank-shared.png)
+
+The lower **Shared examples** section on the Writing bank page is backed by **Cloudflare Pages Functions + D1** at <https://phrasexam-api.pages.dev>. Local ideas stay private on the device until you explicitly press **Contribute to shared examples** on a card that has your own sentence.
+
+- **What becomes public:** only `expression`, `meaning` and your final `sentence`, plus server timestamps. Your essay note, original study history, answers and profile name are never sent.
+- **Submit:** press *Contribute to shared examples*. The card becomes **Shared · up to date** and appears for other devices. The backend is anonymous; anyone who can open the site can read shared sentences, so do not submit personal information.
+- **Edit or withdraw:** the server returns a private edit token once. It is stored only in your local Writing bank. If you change your sentence later, the button becomes *Update shared example*. **Withdraw from shared** removes the public copy using that token while keeping the local idea. Deleting the local idea does not withdraw the public copy; do it in that order if you want both gone.
+- **Reliable retrying:** the browser retries interrupted requests and uses a client-generated id + edit token, so a retry after a lost response updates/reuses the same contribution instead of duplicating it. The edit token is included in a local backup; keep backups private.
+- **Server-side limits:** expression ≤ 240 characters, meaning ≤ 300, sentence ≤ 1,200; non-empty expression and sentence; duplicate sentence+expression pairs return 409. Writes are limited to 8/minute and 60/hour per connection, using a salted hash of the Cloudflare connection IP for rate limiting. The backend stores no account, name, email or raw IP.
+
+API surface (JSON; CORS allows the GitHub Pages origin and localhost development):
+
+| Method | Path | Use |
+| --- | --- | --- |
+| `GET` | `/api/examples?limit=30&offset=0&q=keyword` | Public list/search; returns only public fields |
+| `POST` | `/api/examples` | Create: `{ expression, meaning, sentence, id?, editToken? }` → returns public item and private edit token |
+| `PUT` | `/api/examples/:id` | Update with `{ expression, meaning, sentence, editToken }` |
+| `DELETE` | `/api/examples/:id` | Withdraw with `{ editToken }` |
+| `GET` | `/health` | Service health |
+
+The implementation is in [`cloudflare/worker.js`](cloudflare/worker.js), the D1 schema in [`cloudflare/schema.sql`](cloudflare/schema.sql), and the Pages Functions wrapper/config in [`cloudflare/pages/`](cloudflare/pages/). The Cloudflare API token is never stored in the repository, page or backup.
 
 ## Profiles, storage and privacy
 
@@ -113,6 +137,10 @@ data/
   clusters.json             # editorial precision-choice content
   translation_corrections.json
   source/                   # reviewed JSON snapshots extracted from the handouts
+cloudflare/
+  worker.js                 # shared-examples API (also used by Pages Functions)
+  schema.sql                # D1 tables for shared_examples + rate_events
+  pages/                    # wrangler.toml, public notice page, Functions wrapper
 tools/                      # extraction, OCR, assembly, validation and build scripts
 tests/e2e_edge.py           # Microsoft Edge acceptance suite
 docs/screenshots/           # images used above
@@ -137,6 +165,19 @@ python tests/e2e_edge.py
 The Edge test covers first-run naming, blank-Enter rejection, typed reveal, literal matching, cause tags, keyboard rating, Ctrl+Z undo, eight-item completion, scheduled/due state, reload persistence, history and coverage, all guide tabs, topic practice, library search, settings, download backup, two-profile isolation, merge de-duplication, import-as-new, delete, browser restart persistence, offline reload, the phone-sized layout and touch rating.
 
 `tests/writing_bank.py` separately verifies saving from a card, autosaving a learner-written sentence and note, reload persistence, sharing the bank between Alice and Bob while keeping their study progress separate, adding a custom idea, backup/import of the shared bank, keeping the bank after profile deletion, and the five-tab phone layout. `tests/feedback_regression.py` verifies the precise-choice type banner and that `critical` is accepted for the genuine `crucial/critical` overlap with the distinction shown in the feedback.
+
+`tests/shared_examples_e2e.py` exercises the real Cloudflare backend end to end: contribute, read from a second browser profile, update, withdraw, and cleanup. It uses the deployed API; run it against the local server or the live Pages URL:
+
+```powershell
+python tests/shared_examples_e2e.py
+# or: $env:PHRASEXAM_URL='https://garywangzh.github.io/PhrasExam/'; python tests/shared_examples_e2e.py
+```
+
+Backend redeploy from `cloudflare/pages` (after setting `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment; do not commit either):
+
+```powershell
+npx wrangler pages deploy public --project-name phrasexam-api --branch main
+```
 
 ## Notes on grading and ownership
 

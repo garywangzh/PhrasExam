@@ -563,7 +563,7 @@ def main():
     catalog = {
         "meta": {
             "name": "PhrasExam",
-            "version": "1.1.0",
+            "version": "1.3.0",
             "builtAt": "2026-12-25",
             "note": "The public repository contains reviewed study data only. Progress lives in each browser profile’s IndexedDB.",
         },

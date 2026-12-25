@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhrasExam Shared Examples API</title>
+  <style>
+    body { max-width: 720px; margin: 60px auto; padding: 0 22px; background: #fff; color: #202122; font: 16px/1.65 "Helvetica Neue", Arial, sans-serif; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; border-bottom: 1px solid #a2a9b1; padding-bottom: 8px; }
+    code { background: #f8f9fa; border: 1px solid #eaecf0; padding: 2px 5px; }
+    a { color: #3366cc; }
+    .box { border-left: 4px solid #3366cc; background: #f8f9fa; padding: 12px 16px; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <h1>PhrasExam · Shared Examples API</h1>
+  <div class="box">This subdomain hosts the anonymous sharing API for the PhrasExam Writing bank. The app itself lives at <a href="https://garywangzh.github.io/PhrasExam/">garywangzh.github.io/PhrasExam/</a>.</div>
+  <p>Public endpoints:</p>
+  <ul>
+    <li><code>GET /api/examples?limit=30&amp;offset=0&amp;q=keyword</code></li>
+    <li><code>POST /api/examples</code> with <code>{ expression, meaning, sentence }</code></li>
+    <li><code>PUT /api/examples/:id</code> or <code>DELETE /api/examples/:id</code> with the private edit token returned on creation</li>
+  </ul>
+  <p>Only the expression, its short meaning and the learner-written sentence are public. Study notes and local history never leave the browser.</p>
+</body>
+</html>

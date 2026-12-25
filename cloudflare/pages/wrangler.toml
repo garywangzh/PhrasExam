@@ -1,0 +1,11 @@
+name = "phrasexam-api"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "phrasexam-examples"
+database_id = "c91fafe4-6459-440b-96a6-ab6f3150fe75"
+
+[vars]
+RATE_SALT = "e4913fd8e3afbf6b340c81f83f6504272b7ded27625f4b65"

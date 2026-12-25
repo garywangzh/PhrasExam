@@ -1177,3 +1177,42 @@ button, a, summary { text-underline-offset: 2px; }
   .bank-mini { font-size: 10px; padding: 3px 6px; }
   .bottom-nav button { font-size: 10px; gap: 3px; }
 }
+
+/* Shared examples: public data from the Cloudflare backend, separate from local ideas. */
+.bank-share-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 9px; margin-top: 12px; padding-top: 11px; border-top: 1px dashed var(--line); }
+.share-btn { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.share-btn:hover:not(:disabled) { background: var(--accent-strong); border-color: var(--accent-strong); color: #ffffff; }
+.share-btn.share-update { background: var(--gold); border-color: var(--gold); color: #ffffff; }
+.share-btn.share-update:hover:not(:disabled) { background: #8f570f; border-color: #8f570f; }
+.share-btn:disabled { opacity: .65; }
+:root[data-theme="dark"] .share-btn.share-update { color: #1a1b1c; }
+.share-note { flex: 1 1 100%; color: var(--muted); font-size: 11px; line-height: 1.55; }
+.shared-section { margin-top: 36px; padding-top: 22px; border-top: 3px solid var(--line); }
+.shared-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; margin-bottom: 11px; }
+.shared-heading h2 { margin: 0 0 4px; font-family: Georgia, "Noto Serif SC", "Songti SC", serif; font-weight: 400; font-size: 27px; letter-spacing: 0; line-height: 1.25; }
+.shared-heading .subtle { max-width: 660px; font-size: 12px; line-height: 1.65; }
+.shared-search { max-width: 690px; margin-bottom: 14px; }
+.shared-list { display: flex; flex-direction: column; gap: 11px; }
+.shared-loading, .shared-error { border: 1px solid var(--line); background: var(--surface-2); padding: 18px 16px; color: var(--muted); text-align: center; font-size: 13px; }
+.shared-error p { margin: 0 0 10px; }
+.shared-card { border: 1px solid var(--line); border-left: 4px solid var(--accent); background: var(--surface); padding: 14px 17px 15px; }
+.shared-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.shared-card-head .eyebrow { margin: 0; color: var(--accent); font-size: 9px; }
+.shared-card-head time { flex: 0 0 auto; color: var(--faint); font-size: 10px; }
+.shared-card h3 { margin: 1px 0 0; font-family: Georgia, "Times New Roman", "Microsoft YaHei UI", serif; font-weight: 400; font-size: 21px; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
+.shared-meaning { margin: 2px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+.shared-sentence { margin: 10px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); background: var(--surface-2); font-family: Georgia, "Times New Roman", "Microsoft YaHei UI", serif; font-size: 17px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.shared-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 2px; color: var(--muted); font-size: 11px; }
+@media (max-width: 780px) {
+  .shared-heading { flex-wrap: wrap; }
+  .shared-section { margin-top: 28px; }
+}
+@media (max-width: 520px) {
+  .shared-heading h2 { font-size: 23px; }
+  .shared-card { padding: 12px 12px 13px; }
+  .shared-card h3 { font-size: 19px; }
+  .shared-sentence { font-size: 16px; padding: 8px 9px; }
+  .shared-foot { flex-wrap: wrap; }
+  .bank-share-row .btn { min-height: 34px; }
+  .share-note { font-size: 10px; }
+}

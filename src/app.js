@@ -10,6 +10,7 @@
   const DB_NAME = "phrasexam";
   const DB_VERSION = 2;
   const ACTIVE_SESSION_KEY = "phrasexam.activeSession";
+  const SHARED_API_BASE = "https://phrasexam-api.pages.dev";
 
   const RATINGS = {
     1: { label: "Not yet", short: "Again", className: "again" },
@@ -58,6 +59,13 @@
     bankEntries: [],
     bankQuery: "",
     bankFilter: "all",
+    sharedExamples: [],
+    sharedTotal: 0,
+    sharedQuery: "",
+    sharedStatus: "idle",
+    sharedError: "",
+    sharedSeq: 0,
+    sharedLoadingMore: false,
     view: "home",
     guideTab: "clusters",
     historyTab: "log",
@@ -84,6 +92,10 @@
   function uid() {
     if (globalThis.crypto?.randomUUID) return crypto.randomUUID();
     return "id-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+  }
+
+  function randomHex(byteCount = 24) {
+    return [...crypto.getRandomValues(new Uint8Array(byteCount))].map((b) => b.toString(16).padStart(2, "0")).join("");
   }
 
   function dateKey(ts) {
@@ -1456,13 +1468,17 @@
     const ready = Boolean(entry.sentence.trim());
     status.textContent = ready ? "Sentence saved" : "Draft · write your sentence";
     status.className = `bank-state ${ready ? "ready" : "draft"}`;
+    updateShareState(entry);
   }
 
   async function deleteBankEntry(entryId) {
     const entry = state.bankEntries.find((item) => item.id === entryId);
     if (!entry) return;
     const label = String(entry.expression || "this writing idea").slice(0, 80);
-    if (!window.confirm(`Delete “${label}” from Writing bank for every profile on this device?`)) return;
+    const sharedNote = entry.sharedId
+      ? "\nIts public Shared example is separate and stays online unless you withdraw it first."
+      : "";
+    if (!window.confirm(`Delete “${label}” from Writing bank for every profile on this device?${sharedNote}`)) return;
     clearTimeout(bankSaveTimers.get(entryId));
     bankSaveTimers.delete(entryId);
     await dbDelete("writingBank", entryId);
@@ -1483,11 +1499,16 @@
     const total = state.bankEntries.length;
     const ready = state.bankEntries.filter((entry) => entry.sentence.trim()).length;
     document.getElementById("main").innerHTML = `<div class="page bank-page">
-      <div class="page-heading"><div><p class="eyebrow">SHARED ON THIS DEVICE · ALL PROFILES</p><h1>Writing bank</h1></div><button type="button" class="btn primary" data-action="new-bank-idea">＋ New idea</button></div>
-      <div class="guide-intro"><strong>Good examples become your sentences.</strong> Save an expression you want to use in an essay, then write your own sentence. Every profile on this device shares this bank; deleting a profile does not delete it.</div>
+      <div class="page-heading"><div><p class="eyebrow">LOCAL IDEAS · SHARED ACROSS THIS DEVICE’S PROFILES</p><h1>Writing bank</h1></div><button type="button" class="btn primary" data-action="new-bank-idea">＋ New idea</button></div>
+      <div class="guide-intro"><strong>Good examples become your sentences.</strong> Save an expression, then write your own sentence in your private working bank. Every profile on this device shares these local ideas; deleting a profile does not delete them. When a sentence is ready, choose <em>Contribute to shared examples</em> to publish it below and help other learners.</div>
       <div class="bank-summary"><span><b>${total}</b> saved ${total === 1 ? "idea" : "ideas"}</span><span><b>${ready}</b> with my sentence</span><span><b>${total - ready}</b> still drafting</span></div>
       <div class="bank-toolbar"><div class="library-search"><span aria-hidden="true">⌕</span><label class="sr-only" for="bankSearch">Search saved expressions, sentences or notes</label><input id="bankSearch" class="input" type="search" value="${escapeHtml(state.bankQuery)}" placeholder="Search expressions, sentences or notes…" autocomplete="off"><button type="button" class="icon-btn" data-action="clear-bank-search" aria-label="Clear search" ${state.bankQuery ? "" : "hidden"}>×</button></div><div class="segmented" role="group" aria-label="Filter writing ideas"><button type="button" class="${state.bankFilter === "all" ? "active" : ""}" data-action="bank-filter" data-filter="all">All</button><button type="button" class="${state.bankFilter === "ready" ? "active" : ""}" data-action="bank-filter" data-filter="ready">With my sentence</button><button type="button" class="${state.bankFilter === "drafts" ? "active" : ""}" data-action="bank-filter" data-filter="drafts">Drafts</button></div></div>
       <div id="bankList" class="bank-list"></div>
+      <section class="shared-section" aria-labelledby="shared-heading">
+        <div class="shared-heading"><div><p class="eyebrow">COMMUNITY · FROM THE SHARED BACKEND</p><h2 id="shared-heading">Shared examples</h2><p class="subtle">Public, anonymous sentences contributed by learners. Only the expression, its meaning and the sentence are shared — your notes and study history stay local.</p></div><button type="button" class="btn ghost small" data-action="refresh-shared">Refresh</button></div>
+        <div class="library-search shared-search"><span aria-hidden="true">⌕</span><label class="sr-only" for="sharedSearch">Search public shared examples</label><input id="sharedSearch" class="input" type="search" value="${escapeHtml(state.sharedQuery)}" placeholder="Search shared expressions, meanings or sentences…" autocomplete="off"><button type="button" id="clearSharedSearch" class="icon-btn" data-action="clear-shared-search" aria-label="Clear shared search" ${state.sharedQuery ? "" : "hidden"}>×</button></div>
+        <div id="sharedList" class="shared-list"></div>
+      </section>
     </div>`;
     const search = document.getElementById("bankSearch");
     search.addEventListener("input", () => {
@@ -1496,7 +1517,16 @@
       if (clear) clear.hidden = !search.value;
       renderBankList();
     });
+    const sharedSearch = document.getElementById("sharedSearch");
+    sharedSearch.addEventListener("input", () => {
+      state.sharedQuery = sharedSearch.value;
+      const clear = document.getElementById("clearSharedSearch");
+      if (clear) clear.hidden = !sharedSearch.value;
+      clearTimeout(sharedSearchTimer);
+      sharedSearchTimer = setTimeout(() => loadSharedExamples(false), 320);
+    });
     renderBankList();
+    ensureSharedLoaded();
   }
 
   function renderBankList() {
@@ -1516,6 +1546,15 @@
     list.innerHTML = entries
       .map((entry) => {
         const ready = Boolean(entry.sentence.trim());
+        const managed = Boolean(entry.sharedId && entry.sharedToken);
+        const pending = !managed && Boolean(entry.sharedPendingId && entry.sharedPendingToken);
+        const dirty = managed && entry.sentence.trim() !== (entry.sharedSentence || "").trim();
+        const shareLabel = !ready ? "Write a sentence to contribute" : !managed ? (pending ? "Retry contribution" : "Contribute to shared examples") : dirty ? "Update shared example" : "Shared · up to date";
+        const sharedInfo = managed
+          ? `Public · shared ${entry.sharedAt ? sharedDate(entry.sharedAt) : ""}${dirty ? " · local changes not shared yet" : ""}. Only the expression, meaning and sentence are public.`
+          : pending
+            ? "The last attempt was interrupted. Retry is safe and will not create a duplicate."
+            : "Contribute only when ready. Only the expression, meaning and sentence become public; your notes stay local.";
         return `<article class="bank-card" data-bank-id="${escapeHtml(entry.id)}" id="bank-${escapeHtml(entry.id)}">
           <header class="bank-card-head"><div class="bank-idea"><p class="eyebrow">${entry.cardId ? "SAVED FROM YOUR LIBRARY" : "CUSTOM WRITING IDEA"}</p><h2>${escapeHtml(entry.expression || "Untitled expression")}</h2>${entry.meaning ? `<p class="bank-meaning">${escapeHtml(entry.meaning)}</p>` : ""}</div><span id="bank-status-${escapeHtml(entry.id)}" class="bank-state ${ready ? "ready" : "draft"}">${ready ? "Sentence saved" : "Draft · write your sentence"}</span></header>
           ${entry.example || entry.contextZh ? `<div class="bank-model"><span>MODEL</span><p>${escapeHtml(entry.example || entry.contextZh)}</p></div>` : ""}
@@ -1524,6 +1563,11 @@
             <textarea id="bank-sentence-${escapeHtml(entry.id)}" class="answer-input bank-sentence" rows="3" maxlength="1200" spellcheck="false" placeholder="Write your own sentence using this expression…" data-bank-field="sentence" data-bank-id="${escapeHtml(entry.id)}">${escapeHtml(entry.sentence || "")}</textarea>
             <label for="bank-note-${escapeHtml(entry.id)}">Note for your essay <small>Optional — where or how you might use it.</small></label>
             <textarea id="bank-note-${escapeHtml(entry.id)}" class="input bank-note" rows="2" maxlength="800" placeholder="Optional note…" data-bank-field="note" data-bank-id="${escapeHtml(entry.id)}">${escapeHtml(entry.note || "")}</textarea>
+            <div class="bank-share-row">
+              <button type="button" id="share-btn-${escapeHtml(entry.id)}" class="btn secondary small share-btn ${dirty ? "share-update" : ""}" data-action="contribute-bank-entry" data-bank-id="${escapeHtml(entry.id)}" ${!ready || (managed && !dirty) ? "disabled" : ""}>${shareLabel}</button>
+              ${managed ? `<button type="button" class="btn text-link danger-link" data-action="withdraw-shared" data-bank-id="${escapeHtml(entry.id)}">Withdraw from shared</button>` : ""}
+              <span class="share-note">${escapeHtml(sharedInfo)}</span>
+            </div>
             <div class="bank-card-foot"><span class="bank-provenance">${escapeHtml(entry.sourceRef || "PhrasExam")} · ${new Date(entry.updatedAt || entry.createdAt || Date.now()).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span><button type="button" class="btn text-link danger-link" data-action="delete-bank-entry" data-bank-id="${escapeHtml(entry.id)}">Delete from bank</button></div>
           </div>
         </article>`;
@@ -1548,6 +1592,12 @@
         tags: Array.isArray(raw.tags) ? raw.tags.filter((tag) => typeof tag === "string").slice(0, 20) : [],
         sentence: typeof raw.sentence === "string" ? raw.sentence.slice(0, 1200) : "",
         note: typeof raw.note === "string" ? raw.note.slice(0, 800) : "",
+        sharedId: typeof raw.sharedId === "string" ? raw.sharedId.slice(0, 80) : "",
+        sharedToken: typeof raw.sharedToken === "string" ? raw.sharedToken.slice(0, 160) : "",
+        sharedSentence: typeof raw.sharedSentence === "string" ? raw.sharedSentence.slice(0, 1200) : "",
+        sharedAt: Number.isFinite(raw.sharedAt) ? raw.sharedAt : 0,
+        sharedPendingId: typeof raw.sharedPendingId === "string" ? raw.sharedPendingId.slice(0, 80) : "",
+        sharedPendingToken: typeof raw.sharedPendingToken === "string" ? raw.sharedPendingToken.slice(0, 160) : "",
         createdAt: Number.isFinite(raw.createdAt) ? raw.createdAt : Date.now(),
         updatedAt: Number.isFinite(raw.updatedAt) ? raw.updatedAt : Date.now(),
       };
@@ -1559,6 +1609,242 @@
     }
     state.bankEntries = [...byId.values()];
     return changed;
+  }
+
+  let sharedSearchTimer = null;
+
+  async function sharedFetch(path, options = {}, attempts = 3) {
+    let lastError = null;
+    for (let attempt = 0; attempt < attempts; attempt += 1) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 12000);
+      try {
+        const response = await fetch(`${SHARED_API_BASE}${path}`, { ...options, signal: controller.signal });
+        clearTimeout(timer);
+        if (response.status >= 500 && attempt < attempts - 1) {
+          await new Promise((resolve) => setTimeout(resolve, 650 * (attempt + 1)));
+          continue;
+        }
+        return response;
+      } catch (error) {
+        clearTimeout(timer);
+        lastError = error;
+        if (attempt < attempts - 1) await new Promise((resolve) => setTimeout(resolve, 650 * (attempt + 1)));
+      }
+    }
+    if (lastError?.name === "AbortError") throw new Error("The shared service timed out. Please try again.");
+    throw lastError || new Error("Shared service could not be reached.");
+  }
+
+  async function loadSharedExamples(append = false) {
+    const requestSeq = ++state.sharedSeq;
+    if (append) {
+      if (state.sharedLoadingMore || state.sharedStatus !== "ready") return;
+      state.sharedLoadingMore = true;
+    } else {
+      state.sharedStatus = "loading";
+      state.sharedLoadingMore = false;
+    }
+    state.sharedError = "";
+    renderSharedList();
+    const params = new URLSearchParams({ limit: "30", offset: String(append ? state.sharedExamples.length : 0) });
+    if (state.sharedQuery.trim()) params.set("q", state.sharedQuery.trim());
+    try {
+      const response = await sharedFetch(`/api/examples?${params.toString()}`, { headers: { Accept: "application/json" } });
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(payload?.error?.message || `Request failed (${response.status})`);
+      if (requestSeq !== state.sharedSeq) return;
+      const items = Array.isArray(payload.items) ? payload.items : [];
+      state.sharedExamples = append ? [...state.sharedExamples, ...items] : items;
+      state.sharedTotal = Number.isFinite(payload.total) ? payload.total : state.sharedExamples.length;
+      state.sharedStatus = "ready";
+      state.sharedLoadingMore = false;
+      state.sharedError = "";
+    } catch (error) {
+      if (requestSeq !== state.sharedSeq) return;
+      state.sharedLoadingMore = false;
+      if (append) {
+        state.sharedStatus = "ready";
+        toast("Could not load more shared examples. Try Refresh.", "error");
+      } else {
+        state.sharedStatus = "error";
+        state.sharedError = "Shared examples are unavailable right now. Your local Writing bank still works.";
+      }
+    }
+    renderSharedList();
+  }
+
+  function ensureSharedLoaded() {
+    if (state.sharedStatus === "idle") loadSharedExamples(false);
+    else renderSharedList();
+  }
+
+  function sharedDate(ts) {
+    return new Date(ts).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  }
+
+  function renderSharedList() {
+    const host = document.getElementById("sharedList");
+    if (!host) return;
+    if (state.sharedStatus === "idle") {
+      host.innerHTML = "";
+      return;
+    }
+    if (state.sharedStatus === "loading") {
+      host.innerHTML = `<div class="shared-loading" role="status">Loading shared examples…</div>`;
+      return;
+    }
+    if (state.sharedStatus === "error") {
+      host.innerHTML = `<div class="shared-error"><p>${escapeHtml(state.sharedError)}</p><button type="button" class="btn secondary small" data-action="refresh-shared">Try again</button></div>`;
+      return;
+    }
+    const items = state.sharedExamples;
+    if (!items.length) {
+      host.innerHTML = `<div class="empty-state"><strong>${state.sharedQuery.trim() ? "No shared examples match that search." : "No shared examples yet."}</strong><span>${state.sharedQuery.trim() ? "Try a shorter expression or clear the search." : "Write a sentence in your local bank and press “Contribute to shared examples”."}</span></div>`;
+      return;
+    }
+    const mine = new Set(state.bankEntries.map((entry) => entry.sharedId).filter(Boolean));
+    host.innerHTML = `${items
+      .map(
+        (item) => `<article class="shared-card" data-shared-id="${escapeHtml(item.id)}">
+          <header class="shared-card-head"><span class="eyebrow">COMMUNITY EXAMPLE${mine.has(item.id) ? " · YOURS" : ""}</span><time datetime="${new Date(item.updatedAt || item.createdAt).toISOString()}">${sharedDate(item.updatedAt || item.createdAt)}</time></header>
+          <h3>${escapeHtml(item.expression)}</h3>
+          ${item.meaning ? `<p class="shared-meaning">${escapeHtml(item.meaning)}</p>` : ""}
+          <blockquote class="shared-sentence">${escapeHtml(item.sentence)}</blockquote>
+        </article>`
+      )
+      .join("")}
+      <div class="shared-foot"><span>Showing ${items.length} of ${state.sharedTotal} shared ${state.sharedTotal === 1 ? "example" : "examples"}</span>${items.length < state.sharedTotal ? `<button type="button" class="btn secondary small" data-action="more-shared" ${state.sharedLoadingMore ? "disabled" : ""}>${state.sharedLoadingMore ? "Loading…" : "Show more"}</button>` : ""}</div>`;
+  }
+
+  function updateShareState(entry) {
+    const button = document.getElementById(`share-btn-${entry.id}`);
+    if (!button) return;
+    const clean = Boolean(entry.sentence.trim());
+    const managed = Boolean(entry.sharedId && entry.sharedToken);
+    const pending = !managed && Boolean(entry.sharedPendingId && entry.sharedPendingToken);
+    const dirty = managed && entry.sentence.trim() !== (entry.sharedSentence || "").trim();
+    button.disabled = !clean || (managed && !dirty);
+    button.textContent = !clean ? "Write a sentence to contribute" : !managed ? (pending ? "Retry contribution" : "Contribute to shared examples") : dirty ? "Update shared example" : "Shared · up to date";
+    button.classList.toggle("share-update", dirty);
+  }
+
+  async function contributeBankEntry(entryId, trigger) {
+    const entry = state.bankEntries.find((item) => item.id === entryId);
+    if (!entry) return;
+    if (!entry.sentence.trim()) {
+      toast("Write your own sentence before contributing.");
+      document.getElementById(`bank-sentence-${entryId}`)?.focus();
+      return;
+    }
+    const updating = Boolean(entry.sharedId && entry.sharedToken);
+    const sentence = entry.sentence.trim();
+    if (updating && sentence === (entry.sharedSentence || "").trim()) {
+      toast("This shared example is already up to date.");
+      return;
+    }
+    if (!updating && !(entry.sharedPendingId && entry.sharedPendingToken)) {
+      // Keep the id + edit key locally before the first request. A timed-out
+      // request can then be retried safely without creating a duplicate.
+      entry.sharedPendingId = uid();
+      entry.sharedPendingToken = randomHex(24);
+      entry.updatedAt = Date.now();
+      await dbPut("writingBank", entry);
+    }
+    clearTimeout(bankSaveTimers.get(entry.id));
+    bankSaveTimers.delete(entry.id);
+    if (trigger) {
+      trigger.disabled = true;
+      trigger.textContent = updating ? "Updating…" : "Submitting…";
+    }
+    try {
+      const payload = { expression: entry.expression, meaning: entry.meaning || "", sentence };
+      let path;
+      if (updating) {
+        path = `/api/examples/${encodeURIComponent(entry.sharedId)}`;
+        payload.editToken = entry.sharedToken;
+      } else {
+        path = "/api/examples";
+        payload.id = entry.sharedPendingId;
+        payload.editToken = entry.sharedPendingToken;
+      }
+      const response = await sharedFetch(path, {
+        method: updating ? "PUT" : "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data?.error?.message || `Request failed (${response.status})`);
+      if (updating) {
+        entry.sharedSentence = sentence;
+        entry.sharedAt = Date.now();
+      } else {
+        entry.sharedId = data.item.id;
+        entry.sharedToken = data.editToken || entry.sharedPendingToken;
+        entry.sharedSentence = sentence;
+        entry.sharedAt = Date.now();
+        delete entry.sharedPendingId;
+        delete entry.sharedPendingToken;
+      }
+      entry.updatedAt = Date.now();
+      await dbPut("writingBank", entry);
+      toast(updating ? "Shared example updated." : "Shared with the community. Thank you.", "success");
+      renderBank();
+      await loadSharedExamples(false);
+    } catch (error) {
+      toast("Could not share this sentence: " + (error?.message || "network error"), "error");
+      renderBank();
+    }
+  }
+
+  async function withdrawSharedEntry(entryId) {
+    const entry = state.bankEntries.find((item) => item.id === entryId);
+    if (!entry?.sharedId || !entry.sharedToken) return;
+    if (!window.confirm("Withdraw this sentence from Shared examples? It will disappear from the public backend. Your local idea stays in your Writing bank.")) return;
+    let removed = false;
+    let alreadyGone = false;
+    try {
+      const response = await sharedFetch(`/api/examples/${encodeURIComponent(entry.sharedId)}`, {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ editToken: entry.sharedToken }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok && response.status !== 404) throw new Error(data?.error?.message || `Request failed (${response.status})`);
+      removed = true;
+      alreadyGone = response.status === 404;
+    } catch (error) {
+      // A DELETE may have reached the server even when every response was
+      // lost. Check the public list before asking the learner to try again.
+      try {
+        const params = new URLSearchParams({ q: entry.expression, limit: "100" });
+        const check = await sharedFetch(`/api/examples?${params.toString()}`, { headers: { Accept: "application/json" } });
+        if (check.ok) {
+          const payload = await check.json().catch(() => ({}));
+          if (Array.isArray(payload.items) && !payload.items.some((item) => item.id === entry.sharedId)) {
+            removed = true;
+            alreadyGone = true;
+          }
+        }
+      } catch {
+        // The original error is the useful message below.
+      }
+      if (!removed) {
+        toast("Could not withdraw the shared example: " + (error?.message || "network error"), "error");
+        return;
+      }
+    }
+    if (removed) {
+      delete entry.sharedId;
+      delete entry.sharedToken;
+      delete entry.sharedSentence;
+      delete entry.sharedAt;
+      entry.updatedAt = Date.now();
+      await dbPut("writingBank", entry);
+      toast(alreadyGone ? "That contribution was already gone; the local link was cleared." : "Shared example withdrawn. Your local idea is still here.");
+      renderBank();
+      await loadSharedExamples(false);
+    }
   }
 
   // ---------------------------------------------------------------------------
@@ -2009,6 +2295,25 @@
           document.getElementById("bankSearch")?.focus();
           break;
         }
+        case "contribute-bank-entry":
+          await contributeBankEntry(target.dataset.bankId, target);
+          break;
+        case "withdraw-shared":
+          await withdrawSharedEntry(target.dataset.bankId);
+          break;
+        case "refresh-shared":
+          await loadSharedExamples(false);
+          break;
+        case "more-shared":
+          await loadSharedExamples(true);
+          break;
+        case "clear-shared-search": {
+          state.sharedQuery = "";
+          renderBank();
+          await loadSharedExamples(false);
+          document.getElementById("sharedSearch")?.focus();
+          break;
+        }
         case "print-guide":
           window.print();
           break;
@@ -2188,7 +2493,7 @@
   window.PhrasExam = {
     ready: null,
     data: DATA,
-    getState: () => ({ profiles: state.profiles.map((p) => ({ id: p.id, name: p.name, settings: p.settings })), profileId: state.profile?.id || null, view: state.view, session: state.session, attempts: state.attempts, cardStates: Object.fromEntries(state.cardStates), plan: state.lastPlan, bankEntries: state.bankEntries.map((entry) => ({ ...entry })) }),
+    getState: () => ({ profiles: state.profiles.map((p) => ({ id: p.id, name: p.name, settings: p.settings })), profileId: state.profile?.id || null, view: state.view, session: state.session, attempts: state.attempts, cardStates: Object.fromEntries(state.cardStates), plan: state.lastPlan, bankEntries: state.bankEntries.map((entry) => ({ ...entry })), sharedExamples: state.sharedExamples, sharedTotal: state.sharedTotal, sharedStatus: state.sharedStatus, sharedError: state.sharedError, sharedQuery: state.sharedQuery, sharedLoadingMore: state.sharedLoadingMore }),
     getCard: (id) => CARD_BY_ID.get(id),
     getPlan,
   };
