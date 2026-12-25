@@ -184,6 +184,9 @@ with sync_playwright() as p:
     page.screenshot(path=str(SHOTS / "16-library.png"))
     page.locator("#librarySearch").fill("共鸣")
     expect(page.locator("#libraryList")).to_contain_text("产生共鸣")
+    page.locator("#librarySearch").fill("call in")
+    expect(page.locator("#libraryList")).to_contain_text("call in")
+    expect(page.locator("#libraryList")).to_contain_text("Editorial supplement")
     page.locator('.bottom-nav [data-nav="home"]').click()
     page.locator(".hero-card").wait_for()
 

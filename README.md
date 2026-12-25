@@ -94,12 +94,13 @@ The implementation is in [`cloudflare/worker.js`](cloudflare/worker.js), the D1 
 
 ![Precision choice sets](docs/screenshots/precision-sets.png)
 
-The generated catalog has **2,603 typed practice cards**:
+The generated catalog has **2,612 typed practice cards**:
 
 | Practice type | Cards | Source / treatment |
 | --- | ---: | --- |
 | Prepositions | 1,355 | The supplied preposition book, entries 390–1744. Reconstructed from PDF word coordinates so each Chinese gloss sits with its own headword. |
 | A–N / O–Z collocations | 911 | Two scanned three-column tables; OCR + visual page review, then row reconstruction and cross-source de-duplication (4 exact duplicates merged and all locations kept). |
+| Editorial call-family supplement | 9 | Clearly marked additions, not source rows: call in / on / for / off / up / back / at / by / out. |
 | Four-character phrases | 128 | 1121 handout (56 items) + 1128 handout, part 2 (55 items). Multi-blank items become one card per clearly paired blank; answers come from the supplied keys. |
 | Sentence translation | 89 | 翻译·句式: tense, inversion, *it*, noun clauses, adverbial clauses and non-finites. Obvious errors in the supplied answers were corrected (see below). |
 | Precision word choice | 120 | 21 editorial contrast sets built around the supplied vocabulary (6 candidates each). |
@@ -122,12 +123,12 @@ The generated catalog has **2,603 typed practice cards**:
 - The scanned tables have no text layer. OCR was corrected page by page for structure and spot-checked visually; **OCR punctuation or a rare word can still be imperfect**. Low-confidence rows carry a visible note asking you to trust the source page. Original PDFs and raw OCR images are not published.
 - The source answer keys contained a few obvious grammar/typo slips. They were corrected rather than copied; the overrides live in [`data/translation_corrections.json`](data/translation_corrections.json). The source forms remain recoverable from [`data/source/translation_drills.json`](data/source/translation_drills.json).
 - For 生活化词汇, the worksheets have Chinese prompts and the answer key has English words only. They were aligned by the section headings and printed item numbers. **915 clear pairs** are included; 35 answer tokens that could not be paired/OCR-read reliably were omitted rather than guessed. The source alignment evidence is in [`data/source/life_report.json`](data/source/life_report.json).
-- The preposition handout starts at entry 390; only what was actually supplied is published. No missing entries were invented.
+- The preposition handout starts at entry 390 (`under control`) and its pages contain no `call` forms at all. The supplied excerpt does not include the earlier A–C portion where entries such as `call in` would normally sit, so **call in was not silently dropped and it is not a search failure**. Nine common `call` phrasal verbs were added as a clearly marked **Editorial supplement · call family** source — searchable in the Library, with an explicit “not in supplied PDF” reference and no claim to be source rows.
 
 ## How it is built
 
 ```text
-index.html                  # single-file app: inline CSS + JS + 2,603-card catalog
+index.html                  # single-file app: inline CSS + JS + 2,612-card catalog
 manifest.webmanifest, sw.js # PWA shell, network-first HTML, offline fallback
 icons/                      # application icons
 src/                        # readable HTML shell, CSS and JavaScript source

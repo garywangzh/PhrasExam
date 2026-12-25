@@ -983,6 +983,7 @@ kbd { border-radius: 2px; border-color: var(--line); background: var(--surface-2
 .lib-item > summary:hover { background: var(--accent-softer); }
 .lib-body { background: var(--surface-2); border-top-color: var(--line); }
 .lib-tags span { border-color: var(--line); border-radius: 2px; background: var(--surface); }
+.source-ref { margin: 8px 0 0; color: var(--faint); font-size: 10px; line-height: 1.5; }
 .rating-pill { border-radius: 2px; }
 .history-item { border-color: var(--line); border-radius: 2px; background: var(--surface); }
 .history-item > summary:hover { background: var(--accent-softer); }

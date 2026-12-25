@@ -1,8 +1,8 @@
 {
-  "cards": 2603,
+  "cards": 2612,
   "byType": {
     "prep": 1355,
-    "chunk": 911,
+    "chunk": 920,
     "fourchar": 128,
     "translation": 89,
     "choice": 120
@@ -13,7 +13,8 @@
     "fourchar1121": 64,
     "fourchar1128": 64,
     "translation": 89,
-    "choice": 120
+    "choice": 120,
+    "editorial-call": 9
   },
   "core": 125,
   "coreByType": {

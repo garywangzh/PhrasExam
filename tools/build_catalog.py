@@ -104,6 +104,7 @@ SOURCES = {
     "fourchar1128": {"label": "1128 · Set phrases II", "detail": "55 items with answers"},
     "translation": {"label": "Translation · Sentences", "detail": "89 items: tense, inversion, it, clauses, non-finites and phrases"},
     "choice": {"label": "Editorial contrast set", "detail": "Editorial contrast sets built around the supplied vocabulary"},
+    "editorial-call": {"label": "Editorial supplement · call family", "detail": "Clearly marked additions: common call phrasal verbs that are not in the supplied PDF"},
 }
 
 PREP_RE = re.compile(
@@ -388,6 +389,41 @@ def build_choice(clusters):
     return cards, out_clusters, by_word
 
 
+def build_call_supplement():
+    """High-frequency call phrases absent from the supplied excerpt (begins at 390).
+
+    These are explicitly editorial additions, never presented as source rows.
+    """
+    rows = [
+        ("CALL-IN", "请来；召来（医生、专家、警察等）", "call in", "The school called in a security expert after the break-in.", "call in sb / call sb in；也可表示顺路拜访：call in on sb。"),
+        ("CALL-ON", "号召；呼吁（某人做某事）；拜访（某人）", "call on", "The mayor called on residents to save water.", "call on sb to do sth；call on / upon sb 也可表示“拜访某人”。"),
+        ("CALL-FOR", "需要（某种行动）；公开要求", "call for", "The situation calls for immediate action.", "后常接事物或行动：call for sth；也可说 call for sb to do sth。"),
+        ("CALL-OFF", "取消（活动、计划等）", "call off", "The match was called off because of heavy rain.", "call off sth / call sth off；代词放中间：call it off。"),
+        ("CALL-UP", "使回想起；给……打电话；征召", "call up", "The old photograph called up memories of my childhood.", "call up memories；call sb up 是“给某人打电话”。"),
+        ("CALL-BACK", "回电话；叫某人回来", "call back", "I'll call you back this afternoon.", "call sb back；代词放中间。"),
+        ("CALL-AT", "（列车等）停靠；到（某地）拜访", "call at", "The train calls at several small stations.", "call at + 地点；call on + 人。"),
+        ("CALL-BY", "顺路拜访", "call by", "I'll call by your office after lunch.", "call by + 地点 / call by to do sth。"),
+        ("CALL-OUT", "大声呼喊；叫来（救援人员等）", "call out", "She called out for help when she saw the smoke.", "call out for help；call sb/sth out 也可表示“叫某人/某物出来”。"),
+    ]
+    cards = []
+    for slug, meaning, en, example, note in rows:
+        cards.append(
+            make_card(
+                id="EXTRA-" + slug,
+                type="chunk",
+                source="editorial-call",
+                prompt=meaning,
+                answer=en,
+                example=example,
+                note=note,
+                tags=["collocation", "phrasal-verb", "editorial"],
+                difficulty=2,
+                sourceRef="Editorial supplement · call family (not in supplied PDF)",
+            )
+        )
+    return cards
+
+
 def tag_slice(cards, tag):
     return [c["id"] for c in cards if tag in c.get("tags", [])]
 
@@ -403,7 +439,8 @@ def main():
     four_cards, four_groups = build_fourchar()
     trans_cards = build_translation()
     choice_cards, clusters, choice_by_word = build_choice(clusters_raw)
-    all_cards = prep_cards + chunk_cards + four_cards + trans_cards + choice_cards
+    call_supplement = build_call_supplement()
+    all_cards = prep_cards + chunk_cards + four_cards + trans_cards + choice_cards + call_supplement
 
     # Resolve original-source IDs after cross-file de-duplication.
     by_origin = {}
@@ -563,7 +600,7 @@ def main():
     catalog = {
         "meta": {
             "name": "PhrasExam",
-            "version": "1.3.0",
+            "version": "1.4.0",
             "builtAt": "2026-12-25",
             "note": "The public repository contains reviewed study data only. Progress lives in each browser profile’s IndexedDB.",
         },
