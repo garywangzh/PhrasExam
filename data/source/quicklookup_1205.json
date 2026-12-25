@@ -1,0 +1,2257 @@
+[
+  {
+    "word": "act",
+    "pos": "n.",
+    "senses": [
+      "法令",
+      "幕"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-001"
+  },
+  {
+    "word": "administer",
+    "pos": "v.",
+    "senses": [
+      "给予",
+      "投药"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-002"
+  },
+  {
+    "word": "arch",
+    "pos": "adj.",
+    "senses": [
+      "淘气的"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-003"
+  },
+  {
+    "word": "bear",
+    "pos": "v.",
+    "senses": [
+      "刻有"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-004"
+  },
+  {
+    "word": "clock",
+    "pos": "v.",
+    "senses": [
+      "达到里程/速度"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-005"
+  },
+  {
+    "word": "coin",
+    "pos": "vt.",
+    "senses": [
+      "创造新词"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-006"
+  },
+  {
+    "word": "collect",
+    "pos": "adj./adv.",
+    "senses": [
+      "对方付费的/地"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-007"
+  },
+  {
+    "word": "concert",
+    "pos": "n.",
+    "senses": [
+      "一致"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-008"
+  },
+  {
+    "word": "control",
+    "pos": "n.",
+    "senses": [
+      "对照物/系统"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-009"
+  },
+  {
+    "word": "couch",
+    "pos": "vt.",
+    "senses": [
+      "表达"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-010"
+  },
+  {
+    "word": "cousin",
+    "pos": "n.",
+    "senses": [
+      "对等物",
+      "相关事物"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-011"
+  },
+  {
+    "word": "description",
+    "pos": "n.",
+    "senses": [
+      "种类"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-012"
+  },
+  {
+    "word": "echo",
+    "pos": "v.",
+    "senses": [
+      "持续影响"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-013"
+  },
+  {
+    "word": "harp",
+    "pos": "vi.",
+    "senses": [
+      "唠叨"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-014"
+  },
+  {
+    "word": "level",
+    "pos": "vt.",
+    "senses": [
+      "使矛头指向"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-015"
+  },
+  {
+    "word": "map",
+    "pos": "vt.",
+    "senses": [
+      "呈现",
+      "提供信息"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-016"
+  },
+  {
+    "word": "minute",
+    "pos": "adj./n.",
+    "senses": [
+      "微细的",
+      "会议记录"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-017"
+  },
+  {
+    "word": "save",
+    "pos": "prep.",
+    "senses": [
+      "除……之外"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-018"
+  },
+  {
+    "word": "shore",
+    "pos": "vt.",
+    "senses": [
+      "支撑"
+    ],
+    "levelRaw": "1.***",
+    "level": "★★★",
+    "id": "QL-019"
+  },
+  {
+    "word": "advance",
+    "pos": "n./v.",
+    "senses": [
+      "预付",
+      "上涨",
+      "预先发放"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-020"
+  },
+  {
+    "word": "air",
+    "pos": "n./v.",
+    "senses": [
+      "样子",
+      "使公开"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-021"
+  },
+  {
+    "word": "bar",
+    "pos": "v.",
+    "senses": [
+      "阻碍",
+      "闩"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-022"
+  },
+  {
+    "word": "belt",
+    "pos": "n.",
+    "senses": [
+      "区",
+      "产区"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-023"
+  },
+  {
+    "word": "body",
+    "pos": "n.",
+    "senses": [
+      "团体",
+      "水体"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-024"
+  },
+  {
+    "word": "browse",
+    "pos": "vi.",
+    "senses": [
+      "吃草"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-025"
+  },
+  {
+    "word": "cap",
+    "pos": "n.",
+    "senses": [
+      "最高限额"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-026"
+  },
+  {
+    "word": "choice",
+    "pos": "adj.",
+    "senses": [
+      "上等的",
+      "精选的"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-027"
+  },
+  {
+    "word": "couple",
+    "pos": "vt.",
+    "senses": [
+      "连接",
+      "加上"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-028"
+  },
+  {
+    "word": "crop",
+    "pos": "n./vt.",
+    "senses": [
+      "一批",
+      "剪短"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-029"
+  },
+  {
+    "word": "cross",
+    "pos": "adj.",
+    "senses": [
+      "脾气坏的"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-030"
+  },
+  {
+    "word": "deal",
+    "pos": "vt.",
+    "senses": [
+      "给予",
+      "分给"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-031"
+  },
+  {
+    "word": "deed",
+    "pos": "n.",
+    "senses": [
+      "契约",
+      "证书"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-032"
+  },
+  {
+    "word": "deliver",
+    "pos": "vt.",
+    "senses": [
+      "接生",
+      "拯救",
+      "兑现"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-033"
+  },
+  {
+    "word": "dividend",
+    "pos": "n.",
+    "senses": [
+      "红利",
+      "回报"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-034"
+  },
+  {
+    "word": "doctor",
+    "pos": "vt.",
+    "senses": [
+      "篡改"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-035"
+  },
+  {
+    "word": "edge",
+    "pos": "n./v.",
+    "senses": [
+      "优势",
+      "侧着移动"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-036"
+  },
+  {
+    "word": "employ",
+    "pos": "vt.",
+    "senses": [
+      "使忙于"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-037"
+  },
+  {
+    "word": "familiar",
+    "pos": "adj.",
+    "senses": [
+      "冒昧的",
+      "放肆的"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-038"
+  },
+  {
+    "word": "fare",
+    "pos": "vi.",
+    "senses": [
+      "进展"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-039"
+  },
+  {
+    "word": "ground",
+    "pos": "n.",
+    "senses": [
+      "理由",
+      "场地"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-040"
+  },
+  {
+    "word": "hail",
+    "pos": "v.",
+    "senses": [
+      "称赞",
+      "招呼"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-041"
+  },
+  {
+    "word": "handsome",
+    "pos": "adj.",
+    "senses": [
+      "相当大的"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-042"
+  },
+  {
+    "word": "hit",
+    "pos": "n.",
+    "senses": [
+      "风行一时的事物"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-043"
+  },
+  {
+    "word": "house",
+    "pos": "n./vt.",
+    "senses": [
+      "商号",
+      "议院",
+      "收藏"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-044"
+  },
+  {
+    "word": "industry",
+    "pos": "n.",
+    "senses": [
+      "勤劳"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-045"
+  },
+  {
+    "word": "iron",
+    "pos": "vt.",
+    "senses": [
+      "熨",
+      "消除"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-046"
+  },
+  {
+    "word": "lead",
+    "pos": "n.",
+    "senses": [
+      "铅"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-047"
+  },
+  {
+    "word": "letter",
+    "pos": "n.",
+    "senses": [
+      "证书"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-048"
+  },
+  {
+    "word": "lot",
+    "pos": "n.",
+    "senses": [
+      "签",
+      "命运",
+      "一块地"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-049"
+  },
+  {
+    "word": "might",
+    "pos": "n.",
+    "senses": [
+      "力量"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-050"
+  },
+  {
+    "word": "mould",
+    "pos": "vt.",
+    "senses": [
+      "塑造"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-051"
+  },
+  {
+    "word": "peanut",
+    "pos": "n.pl.",
+    "senses": [
+      "很少的钱"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-052"
+  },
+  {
+    "word": "plate",
+    "pos": "vt.",
+    "senses": [
+      "电镀"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-053"
+  },
+  {
+    "word": "pound",
+    "pos": "vt.",
+    "senses": [
+      "捣碎",
+      "猛击"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-054"
+  },
+  {
+    "word": "rapid",
+    "pos": "n.pl.",
+    "senses": [
+      "急流"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-055"
+  },
+  {
+    "word": "rest",
+    "pos": "v.",
+    "senses": [
+      "依赖",
+      "基于"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-056"
+  },
+  {
+    "word": "row",
+    "pos": "n./v.",
+    "senses": [
+      "争吵"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-057"
+  },
+  {
+    "word": "satisfaction",
+    "pos": "n.",
+    "senses": [
+      "赔偿"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-058"
+  },
+  {
+    "word": "score",
+    "pos": "n.",
+    "senses": [
+      "二十",
+      "许多"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-059"
+  },
+  {
+    "word": "shoot",
+    "pos": "n./vi.",
+    "senses": [
+      "嫩枝",
+      "疾驰"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-060"
+  },
+  {
+    "word": "skirt",
+    "pos": "n./vt.",
+    "senses": [
+      "边缘",
+      "绕开"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-061"
+  },
+  {
+    "word": "sound",
+    "pos": "adj./adv.",
+    "senses": [
+      "健全的",
+      "彻底的",
+      "充分地"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-062"
+  },
+  {
+    "word": "stomach",
+    "pos": "vt.",
+    "senses": [
+      "忍受"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-063"
+  },
+  {
+    "word": "succeed",
+    "pos": "v.",
+    "senses": [
+      "继承",
+      "接替"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-064"
+  },
+  {
+    "word": "tap",
+    "pos": "vt.",
+    "senses": [
+      "开发",
+      "窃听"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-065"
+  },
+  {
+    "word": "tower",
+    "pos": "vi.",
+    "senses": [
+      "高耸",
+      "胜过"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-066"
+  },
+  {
+    "word": "translate",
+    "pos": "v.",
+    "senses": [
+      "相当于",
+      "意味着"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-067"
+  },
+  {
+    "word": "wage",
+    "pos": "vt.",
+    "senses": [
+      "开展",
+      "发动"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-068"
+  },
+  {
+    "word": "want",
+    "pos": "n.",
+    "senses": [
+      "缺乏",
+      "需要"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-069"
+  },
+  {
+    "word": "wind",
+    "pos": "v.",
+    "senses": [
+      "蜿蜒",
+      "缠绕"
+    ],
+    "levelRaw": "2**",
+    "level": "★★",
+    "id": "QL-070"
+  },
+  {
+    "word": "article",
+    "pos": "n.",
+    "senses": [
+      "条款"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-071"
+  },
+  {
+    "word": "associate",
+    "pos": "adj./n.",
+    "senses": [
+      "副的",
+      "伙伴"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-072"
+  },
+  {
+    "word": "attend",
+    "pos": "v.",
+    "senses": [
+      "照料",
+      "护理"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-073"
+  },
+  {
+    "word": "balloon",
+    "pos": "v.",
+    "senses": [
+      "激增"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-074"
+  },
+  {
+    "word": "boss",
+    "pos": "v.",
+    "senses": [
+      "指挥"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-075"
+  },
+  {
+    "word": "bridge",
+    "pos": "n.",
+    "senses": [
+      "桥牌"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-076"
+  },
+  {
+    "word": "bug",
+    "pos": "vt.",
+    "senses": [
+      "烦扰",
+      "装窃听器"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-077"
+  },
+  {
+    "word": "button",
+    "pos": "v.",
+    "senses": [
+      "系扣"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-078"
+  },
+  {
+    "word": "cell",
+    "pos": "n.",
+    "senses": [
+      "电池",
+      "基层组织"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-079"
+  },
+  {
+    "word": "chair",
+    "pos": "v.",
+    "senses": [
+      "主持"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-080"
+  },
+  {
+    "word": "cheap",
+    "pos": "adj.",
+    "senses": [
+      "卑鄙的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-081"
+  },
+  {
+    "word": "climb",
+    "pos": "n.",
+    "senses": [
+      "上升",
+      "增值"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-082"
+  },
+  {
+    "word": "code",
+    "pos": "n.",
+    "senses": [
+      "准则",
+      "法典"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-083"
+  },
+  {
+    "word": "composition",
+    "pos": "n.",
+    "senses": [
+      "构成"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-084"
+  },
+  {
+    "word": "content",
+    "pos": "vt./adj.",
+    "senses": [
+      "使满足",
+      "满意的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-085"
+  },
+  {
+    "word": "custom",
+    "pos": "n.pl.",
+    "senses": [
+      "海关",
+      "关税"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-086"
+  },
+  {
+    "word": "desert",
+    "pos": "v.",
+    "senses": [
+      "离弃",
+      "擅离"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-087"
+  },
+  {
+    "word": "document",
+    "pos": "v.",
+    "senses": [
+      "记录",
+      "证明"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-088"
+  },
+  {
+    "word": "empty",
+    "pos": "v.",
+    "senses": [
+      "清空",
+      "变空"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-089"
+  },
+  {
+    "word": "erase",
+    "pos": "v.",
+    "senses": [
+      "消除",
+      "忘却"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-090"
+  },
+  {
+    "word": "even",
+    "pos": "adj./v.",
+    "senses": [
+      "平的",
+      "使相等"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-091"
+  },
+  {
+    "word": "fair",
+    "pos": "adj./n.",
+    "senses": [
+      "金发的",
+      "博览会"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-092"
+  },
+  {
+    "word": "file",
+    "pos": "v.",
+    "senses": [
+      "归档",
+      "提出",
+      "排成纵队"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-093"
+  },
+  {
+    "word": "fine",
+    "pos": "n./vt./adj.",
+    "senses": [
+      "罚款",
+      "细微的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-094"
+  },
+  {
+    "word": "flood",
+    "pos": "v.",
+    "senses": [
+      "充斥"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-095"
+  },
+  {
+    "word": "flow",
+    "pos": "n.",
+    "senses": [
+      "流量"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-096"
+  },
+  {
+    "word": "garage",
+    "pos": "n.",
+    "senses": [
+      "汽车修理行"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-097"
+  },
+  {
+    "word": "grab",
+    "pos": "v.",
+    "senses": [
+      "赶紧吃",
+      "抓紧"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-098"
+  },
+  {
+    "word": "green",
+    "pos": "adj.",
+    "senses": [
+      "缺乏经验的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-099"
+  },
+  {
+    "word": "hear",
+    "pos": "v.",
+    "senses": [
+      "审理",
+      "听证"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-100"
+  },
+  {
+    "word": "hooked",
+    "pos": "adj.",
+    "senses": [
+      "着迷的",
+      "上瘾的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-101"
+  },
+  {
+    "word": "immediate",
+    "pos": "adj.",
+    "senses": [
+      "直接的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-102"
+  },
+  {
+    "word": "jump",
+    "pos": "n.",
+    "senses": [
+      "激增"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-103"
+  },
+  {
+    "word": "kill",
+    "pos": "vt.",
+    "senses": [
+      "消磨时间"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-104"
+  },
+  {
+    "word": "library",
+    "pos": "n.",
+    "senses": [
+      "藏书"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-105"
+  },
+  {
+    "word": "lie",
+    "pos": "vi.",
+    "senses": [
+      "在于",
+      "存在"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-106"
+  },
+  {
+    "word": "market",
+    "pos": "vt.",
+    "senses": [
+      "推销"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-107"
+  },
+  {
+    "word": "master",
+    "pos": "n./adj.",
+    "senses": [
+      "硕士",
+      "精通的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-108"
+  },
+  {
+    "word": "mean",
+    "pos": "adj.",
+    "senses": [
+      "吝啬的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-109"
+  },
+  {
+    "word": "model",
+    "pos": "adj.",
+    "senses": [
+      "模范的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-110"
+  },
+  {
+    "word": "moon",
+    "pos": "n.",
+    "senses": [
+      "卫星"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-111"
+  },
+  {
+    "word": "network",
+    "pos": "vi.",
+    "senses": [
+      "建立人际关系网"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-112"
+  },
+  {
+    "word": "novel",
+    "pos": "adj.",
+    "senses": [
+      "新颖的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-113"
+  },
+  {
+    "word": "paper",
+    "pos": "n.",
+    "senses": [
+      "论文",
+      "试卷"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-114"
+  },
+  {
+    "word": "partner",
+    "pos": "v.",
+    "senses": [
+      "合作"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-115"
+  },
+  {
+    "word": "period",
+    "pos": "n.",
+    "senses": [
+      "学时",
+      "句号"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-116"
+  },
+  {
+    "word": "picture",
+    "pos": "v.",
+    "senses": [
+      "想象"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-117"
+  },
+  {
+    "word": "piece",
+    "pos": "v.",
+    "senses": [
+      "拼合"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-118"
+  },
+  {
+    "word": "pipe",
+    "pos": "n.",
+    "senses": [
+      "烟斗"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-119"
+  },
+  {
+    "word": "plain",
+    "pos": "adj.",
+    "senses": [
+      "清晰的",
+      "朴素的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-120"
+  },
+  {
+    "word": "plane",
+    "pos": "n./adj.",
+    "senses": [
+      "平面",
+      "平坦的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-121"
+  },
+  {
+    "word": "plant",
+    "pos": "n.",
+    "senses": [
+      "工厂",
+      "间谍"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-122"
+  },
+  {
+    "word": "pool",
+    "pos": "vt./n.",
+    "senses": [
+      "共用",
+      "联营"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-123"
+  },
+  {
+    "word": "post",
+    "pos": "vt.",
+    "senses": [
+      "贴出",
+      "公告"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-124"
+  },
+  {
+    "word": "power",
+    "pos": "vt.",
+    "senses": [
+      "驱动"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-125"
+  },
+  {
+    "word": "press",
+    "pos": "n.",
+    "senses": [
+      "新闻界",
+      "出版社"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-126"
+  },
+  {
+    "word": "price",
+    "pos": "v.",
+    "senses": [
+      "定价"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-127"
+  },
+  {
+    "word": "pride",
+    "pos": "vt.",
+    "senses": [
+      "自夸"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-128"
+  },
+  {
+    "word": "prize",
+    "pos": "vt./adj.",
+    "senses": [
+      "珍视",
+      "第一流的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-129"
+  },
+  {
+    "word": "program",
+    "pos": "n.",
+    "senses": [
+      "大纲",
+      "节目单"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-130"
+  },
+  {
+    "word": "pronounce",
+    "pos": "vt.",
+    "senses": [
+      "宣布",
+      "宣判"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-131"
+  },
+  {
+    "word": "pupil",
+    "pos": "n.",
+    "senses": [
+      "瞳孔"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-132"
+  },
+  {
+    "word": "reason",
+    "pos": "v.",
+    "senses": [
+      "推断"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-133"
+  },
+  {
+    "word": "refer",
+    "pos": "v.",
+    "senses": [
+      "查阅",
+      "参考"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-134"
+  },
+  {
+    "word": "revolution",
+    "pos": "n.",
+    "senses": [
+      "旋转"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-135"
+  },
+  {
+    "word": "rush",
+    "pos": "v.",
+    "senses": [
+      "催促"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-136"
+  },
+  {
+    "word": "safe",
+    "pos": "n.",
+    "senses": [
+      "保险箱"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-137"
+  },
+  {
+    "word": "sandwich",
+    "pos": "vt.",
+    "senses": [
+      "夹入"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-138"
+  },
+  {
+    "word": "school",
+    "pos": "n.",
+    "senses": [
+      "学派"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-139"
+  },
+  {
+    "word": "select",
+    "pos": "adj.",
+    "senses": [
+      "精选的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-140"
+  },
+  {
+    "word": "shape",
+    "pos": "v.",
+    "senses": [
+      "塑造",
+      "决定"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-141"
+  },
+  {
+    "word": "share",
+    "pos": "n.pl.",
+    "senses": [
+      "股份"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-142"
+  },
+  {
+    "word": "shoulder",
+    "pos": "vt.",
+    "senses": [
+      "承担"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-143"
+  },
+  {
+    "word": "society",
+    "pos": "n.",
+    "senses": [
+      "上流社会"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-144"
+  },
+  {
+    "word": "soil",
+    "pos": "v.",
+    "senses": [
+      "弄脏"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-145"
+  },
+  {
+    "word": "source",
+    "pos": "v.",
+    "senses": [
+      "从……获得"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-146"
+  },
+  {
+    "word": "spare",
+    "pos": "v.",
+    "senses": [
+      "饶恕",
+      "节约"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-147"
+  },
+  {
+    "word": "spring",
+    "pos": "v./n.",
+    "senses": [
+      "跳",
+      "泉",
+      "弹簧"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-148"
+  },
+  {
+    "word": "stamp",
+    "pos": "n./v.",
+    "senses": [
+      "图章",
+      "跺脚",
+      "盖印"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-149"
+  },
+  {
+    "word": "stem",
+    "pos": "v.",
+    "senses": [
+      "起源于"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-150"
+  },
+  {
+    "word": "stone",
+    "pos": "n.",
+    "senses": [
+      "结石"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-151"
+  },
+  {
+    "word": "structure",
+    "pos": "v.",
+    "senses": [
+      "组织",
+      "安排"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-152"
+  },
+  {
+    "word": "suggest",
+    "pos": "vt.",
+    "senses": [
+      "暗示"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-153"
+  },
+  {
+    "word": "suit",
+    "pos": "n.",
+    "senses": [
+      "诉讼"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-154"
+  },
+  {
+    "word": "sunny",
+    "pos": "adj.",
+    "senses": [
+      "乐观的",
+      "快活的"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-155"
+  },
+  {
+    "word": "table",
+    "pos": "n.",
+    "senses": [
+      "项目表"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-156"
+  },
+  {
+    "word": "tablet",
+    "pos": "n.",
+    "senses": [
+      "碑",
+      "牌"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-157"
+  },
+  {
+    "word": "tank",
+    "pos": "n./v.",
+    "senses": [
+      "水池",
+      "彻底失败"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-158"
+  },
+  {
+    "word": "term",
+    "pos": "vt.",
+    "senses": [
+      "把……称为"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-159"
+  },
+  {
+    "word": "ticket",
+    "pos": "n.",
+    "senses": [
+      "罚款传票",
+      "候选人名单"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-160"
+  },
+  {
+    "word": "top",
+    "pos": "v.",
+    "senses": [
+      "覆盖",
+      "放在……上面"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-161"
+  },
+  {
+    "word": "try",
+    "pos": "v.",
+    "senses": [
+      "审问"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-162"
+  },
+  {
+    "word": "unit",
+    "pos": "n.",
+    "senses": [
+      "部件",
+      "元件"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-163"
+  },
+  {
+    "word": "will",
+    "pos": "n.",
+    "senses": [
+      "遗嘱",
+      "意志"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-164"
+  },
+  {
+    "word": "world",
+    "pos": "n.",
+    "senses": [
+      "领域",
+      "眼界"
+    ],
+    "levelRaw": "3.*",
+    "level": "★",
+    "id": "QL-165"
+  },
+  {
+    "word": "address",
+    "pos": "n.",
+    "senses": [
+      "演说",
+      "谈吐"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-166"
+  },
+  {
+    "word": "badly",
+    "pos": "adv.",
+    "senses": [
+      "严重地",
+      "非常"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-167"
+  },
+  {
+    "word": "battle",
+    "pos": "vi.",
+    "senses": [
+      "搏斗"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-168"
+  },
+  {
+    "word": "blue",
+    "pos": "adj.",
+    "senses": [
+      "忧郁的"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-169"
+  },
+  {
+    "word": "bother",
+    "pos": "n.",
+    "senses": [
+      "麻烦",
+      "费劲"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-170"
+  },
+  {
+    "word": "branch",
+    "pos": "n.",
+    "senses": [
+      "分部",
+      "分科"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-171"
+  },
+  {
+    "word": "capital",
+    "pos": "n.",
+    "senses": [
+      "资金"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-172"
+  },
+  {
+    "word": "coat",
+    "pos": "n.",
+    "senses": [
+      "皮毛"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-173"
+  },
+  {
+    "word": "company",
+    "pos": "n.",
+    "senses": [
+      "同伴",
+      "陪伴"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-174"
+  },
+  {
+    "word": "course",
+    "pos": "n.",
+    "senses": [
+      "一道菜"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-175"
+  },
+  {
+    "word": "express",
+    "pos": "n./adj./adv.",
+    "senses": [
+      "快车",
+      "快递",
+      "特快的"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-176"
+  },
+  {
+    "word": "feed",
+    "pos": "n.",
+    "senses": [
+      "饲料"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-177"
+  },
+  {
+    "word": "firm",
+    "pos": "n.",
+    "senses": [
+      "公司",
+      "商行"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-178"
+  },
+  {
+    "word": "gift",
+    "pos": "n.",
+    "senses": [
+      "天赋"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-179"
+  },
+  {
+    "word": "goal",
+    "pos": "n./v.",
+    "senses": [
+      "得分"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-180"
+  },
+  {
+    "word": "golden",
+    "pos": "adj.",
+    "senses": [
+      "极好的"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-181"
+  },
+  {
+    "word": "hand",
+    "pos": "n.",
+    "senses": [
+      "指针"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-182"
+  },
+  {
+    "word": "hero",
+    "pos": "n.",
+    "senses": [
+      "男主角"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-183"
+  },
+  {
+    "word": "live",
+    "pos": "adj./adv.",
+    "senses": [
+      "活的",
+      "现场直播的"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-184"
+  },
+  {
+    "word": "mark",
+    "pos": "n.",
+    "senses": [
+      "斑点",
+      "污迹"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-185"
+  },
+  {
+    "word": "mirror",
+    "pos": "vt.",
+    "senses": [
+      "反映"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-186"
+  },
+  {
+    "word": "nurse",
+    "pos": "v.",
+    "senses": [
+      "看护"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-187"
+  },
+  {
+    "word": "part",
+    "pos": "n.",
+    "senses": [
+      "角色",
+      "器官"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-188"
+  },
+  {
+    "word": "permit",
+    "pos": "n.",
+    "senses": [
+      "许可证",
+      "执照"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-189"
+  },
+  {
+    "word": "present",
+    "pos": "vt.",
+    "senses": [
+      "介绍"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-190"
+  },
+  {
+    "word": "pretty",
+    "pos": "adv.",
+    "senses": [
+      "很",
+      "相当"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-191"
+  },
+  {
+    "word": "puzzle",
+    "pos": "vt.",
+    "senses": [
+      "使迷惑"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-192"
+  },
+  {
+    "word": "race",
+    "pos": "n.",
+    "senses": [
+      "种族"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-193"
+  },
+  {
+    "word": "receive",
+    "pos": "vt.",
+    "senses": [
+      "接待"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-194"
+  },
+  {
+    "word": "role",
+    "pos": "n.",
+    "senses": [
+      "作用"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-195"
+  },
+  {
+    "word": "rough",
+    "pos": "adj.",
+    "senses": [
+      "粗略的"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-196"
+  },
+  {
+    "word": "season",
+    "pos": "n.",
+    "senses": [
+      "时节"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-197"
+  },
+  {
+    "word": "sentence",
+    "pos": "vt.",
+    "senses": [
+      "宣判"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-198"
+  },
+  {
+    "word": "shelter",
+    "pos": "v.",
+    "senses": [
+      "保护",
+      "避难"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-199"
+  },
+  {
+    "word": "silence",
+    "pos": "vt.",
+    "senses": [
+      "使安静"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-200"
+  },
+  {
+    "word": "sort",
+    "pos": "v.",
+    "senses": [
+      "整理"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-201"
+  },
+  {
+    "word": "stage",
+    "pos": "n.",
+    "senses": [
+      "阶段"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-202"
+  },
+  {
+    "word": "store",
+    "pos": "v.",
+    "senses": [
+      "储存"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-203"
+  },
+  {
+    "word": "treasure",
+    "pos": "vt.",
+    "senses": [
+      "珍视"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-204"
+  },
+  {
+    "word": "value",
+    "pos": "vt.",
+    "senses": [
+      "重视"
+    ],
+    "levelRaw": "（中等）",
+    "level": "中等",
+    "id": "QL-205"
+  },
+  {
+    "word": "bachelor",
+    "pos": "n.",
+    "senses": [
+      "单身汉"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-206"
+  },
+  {
+    "word": "book",
+    "pos": "v.",
+    "senses": [
+      "预订"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-207"
+  },
+  {
+    "word": "change",
+    "pos": "n.",
+    "senses": [
+      "零钱"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-208"
+  },
+  {
+    "word": "degree",
+    "pos": "n.",
+    "senses": [
+      "学位"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-209"
+  },
+  {
+    "word": "film",
+    "pos": "v.",
+    "senses": [
+      "拍摄"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-210"
+  },
+  {
+    "word": "general",
+    "pos": "n.",
+    "senses": [
+      "将军"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-211"
+  },
+  {
+    "word": "last",
+    "pos": "vi.",
+    "senses": [
+      "持续"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-212"
+  },
+  {
+    "word": "park",
+    "pos": "v.",
+    "senses": [
+      "停放"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-213"
+  },
+  {
+    "word": "uniform",
+    "pos": "n.",
+    "senses": [
+      "制服"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-214"
+  },
+  {
+    "word": "wound",
+    "pos": "vt.",
+    "senses": [
+      "使受伤"
+    ],
+    "levelRaw": "（较易）",
+    "level": "较易",
+    "id": "QL-215"
+  }
+]

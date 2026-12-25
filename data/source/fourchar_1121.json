@@ -1,0 +1,562 @@
+[
+  {
+    "no": 1,
+    "title": "无与伦比/视听感受",
+    "promptZh": "这场演唱会的舞台设计以创新和高科技元素而闻名，给观众带来无与伦比的视听感受。",
+    "cues": [
+      "experience"
+    ],
+    "stemEn": "The stage design of the concert is known for its innovation and high-tech elements, bringing the audience ______.",
+    "answersRaw": "an unparalleled audio-visual experience"
+  },
+  {
+    "no": 2,
+    "title": "挣脱樊笼",
+    "promptZh": "如果你感到孤独、迷茫，请务必翻开这本书，它会给你勇气，助你挣脱生活的樊笼， 寻到内心的光芒与自由。",
+    "cues": [
+      "cage / break"
+    ],
+    "stemEn": "If you feel lonely and lost, be sure to open this book, which will bring you courage, helping you ______ of life and find your inner light and freedom.",
+    "answersRaw": "break free from the cage"
+  },
+  {
+    "no": 3,
+    "title": "集思广益/推陈出新",
+    "promptZh": "智慧城市的智能管理不仅需要大数据分析，更依赖城市规划师、工程师和数据科学家的集思广益与推陈出新。",
+    "cues": [
+      "wisdom / innovation"
+    ],
+    "stemEn": "Smart management of intelligent cities requires not only big data analysis but also ______ and ______ among urban planners, engineers, and data scientists.",
+    "answersRaw": "collective wisdom; continuous innovation"
+  },
+  {
+    "no": 4,
+    "title": "一票难求",
+    "promptZh": "目前，这部国内很火的电影在海外的上映计划覆盖了澳大利亚、新西兰等国，预售火爆，一票难求。",
+    "cues": [
+      "ticket / hard"
+    ],
+    "stemEn": "Currently, the overseas release plan of the highly popular film has covered such countries as Australia and New Zealand, and its pre-sales have been so hot that even ______.",
+    "answersRaw": "a single ticket is hard to come by"
+  },
+  {
+    "no": 5,
+    "title": "回归正轨/无家可归",
+    "promptZh": "随着人们的生活回归正轨，工作节奏加快，一些宠物被迫无家可归。",
+    "cues": [
+      "normal / homeless"
+    ],
+    "stemEn": "As people's lives ______ and the pace of work sped up, some pets were left ______.",
+    "answersRaw": "returned to normal; homeless"
+  },
+  {
+    "no": 6,
+    "title": "博采众长",
+    "promptZh": "老一辈艺术家们纷纷呼吁传统戏曲要博采众长，使之惠及更多年轻观众。",
+    "cues": [
+      "strengths / absorb"
+    ],
+    "stemEn": "The older generation of artists urged the traditional operas to ______, making them more accessible to a wider audience of young people.",
+    "answersRaw": "absorb strengths from others"
+  },
+  {
+    "no": 7,
+    "title": "激发热情",
+    "promptZh": "最近热播的电视剧激发了不少人学习上海话的热情。",
+    "cues": [
+      "enthusiasm"
+    ],
+    "stemEn": "The recent popular TV series ______ for learning Shanghai dialect.",
+    "answersRaw": "aroused many people's enthusiasm"
+  },
+  {
+    "no": 8,
+    "title": "毫不沾边",
+    "promptZh": "“乏味”这个词和他最新的漫画毫不沾边。",
+    "cues": [
+      "apply"
+    ],
+    "stemEn": "The word \"boring\" ______ to his latest cartoons.",
+    "answersRaw": "never applies"
+  },
+  {
+    "no": 9,
+    "title": "拔苗助长",
+    "promptZh": "在涉及孩童成长方面，专家建议切勿拔苗助长，应遵循客观规律。",
+    "cues": [
+      "push"
+    ],
+    "stemEn": "Where children's growth is concerned, experts suggest not ______, and following the objective rhythm.",
+    "answersRaw": "pushing children too hard"
+  },
+  {
+    "no": 10,
+    "title": "防患未然",
+    "promptZh": "他每月从生活费中留出一笔钱，以防患于未然。",
+    "cues": [
+      "case"
+    ],
+    "stemEn": "He set aside a sum of money from his living expenses each month ______.",
+    "answersRaw": "in case of emergency"
+  },
+  {
+    "no": 11,
+    "title": "锦上添花",
+    "promptZh": "小区里的咖啡店定于年底开张，这真是锦上添花的美事。",
+    "cues": [
+      "cake"
+    ],
+    "stemEn": "The coffee shop in the community is scheduled to open at the end of the year, which is really ______.",
+    "answersRaw": "the icing on the cake"
+  },
+  {
+    "no": 12,
+    "title": "一举夺冠",
+    "promptZh": "我们都没有想到，那个曾经腼腆的男孩竟然能在演讲比赛中一举夺冠。",
+    "cues": [
+      "win"
+    ],
+    "stemEn": "It never occurred to us that the boy who used to be shy would ______ in the speech contest.",
+    "answersRaw": "win the first prize"
+  },
+  {
+    "no": 13,
+    "title": "走时不准",
+    "promptZh": "这个挂钟是我好些年前旅行时买的纪念品，可惜现在走时不准了。",
+    "cues": [
+      "time"
+    ],
+    "stemEn": "I bought the wall clock as a souvenir while travelling years ago, but it is a pity that it doesn't ______ any longer.",
+    "answersRaw": "tell the correct time"
+  },
+  {
+    "no": 14,
+    "title": "色香味全",
+    "promptZh": "中国饮食享有色香味全且花样繁多的盛誉，吸引了世界各地的食客。",
+    "cues": [
+      "color"
+    ],
+    "stemEn": "Chinese cuisine enjoys the good reputation for its ______ and wide variety, which attracts people around the world.",
+    "answersRaw": "color, aroma and taste"
+  },
+  {
+    "no": 15,
+    "title": "不忘过往/不负当下/不畏将来",
+    "promptZh": "世上没有后悔药，你应该学会的是不忘过往，不负当下，不畏将来。",
+    "cues": [
+      "past / moment / future"
+    ],
+    "stemEn": "It's no use regretting, and what you should learn is to ______, ______, and ______.",
+    "answersRaw": "forget the past; live in the moment; embrace the future"
+  },
+  {
+    "no": 16,
+    "title": "重拾信心",
+    "promptZh": "非盈利机构是我们社会的重要组成部分，为有需要的人提供服务，帮助他们重拾生活的信心。",
+    "cues": [
+      "confidence / restore"
+    ],
+    "stemEn": "The non-profit institution is an important part of our society, providing services for those in need and helping them ______.",
+    "answersRaw": "restore their confidence"
+  },
+  {
+    "no": 17,
+    "title": "开创先河",
+    "promptZh": "这家酒店不但避免使用一次性塑料，而且还采用节能照明系统，开创了当地生态旅游的先河。",
+    "cues": [
+      "pioneer"
+    ],
+    "stemEn": "The hotel not only avoids using disposable plastics but also adopts an energy-efficient lighting system, ______ in the local ecotourism.",
+    "answersRaw": "becoming a pioneer"
+  },
+  {
+    "no": 18,
+    "title": "踏上旅程/一波三折",
+    "promptZh": "经历了一波三折之后，他如愿以偿地踏上了深造之旅。",
+    "cues": [
+      "twists"
+    ],
+    "stemEn": "After ______, he finally ______ of further study as he wished.",
+    "answersRaw": "twists and turns; embarked on the journey"
+  },
+  {
+    "no": 19,
+    "title": "符合战略",
+    "promptZh": "加大数字社会建设的投资力度，加速大数据产业发展是必然趋势，符合建设现代化强国的战略。",
+    "cues": [
+      "strategy"
+    ],
+    "stemEn": "Increasing investment in the construction of the digital society and accelerating the development of the big data industry is an inevitable trend that is ______ of building a modern and powerful country.",
+    "answersRaw": "consistent with the strategy"
+  },
+  {
+    "no": 20,
+    "title": "拍微视频",
+    "promptZh": "许多经验丰富的摄影师都建议从离家近的当地景点开始拍微视频。",
+    "cues": [
+      "video"
+    ],
+    "stemEn": "What many experienced photographers recommend is starting ______ from the local attractions close to home.",
+    "answersRaw": "filming travel micro videos"
+  },
+  {
+    "no": 21,
+    "title": "费尽口舌",
+    "promptZh": "如果你不是真的对那个比赛感兴趣，何必费尽口舌打听呢？",
+    "cues": [
+      "ask / bother"
+    ],
+    "stemEn": "Why ______ if you are not really interested in the competition?",
+    "answersRaw": "bother asking"
+  },
+  {
+    "no": 22,
+    "title": "事关长远",
+    "promptZh": "我们党带领人民攻克了许多长期没有解决的难题，办成了许多事关长远的大事。",
+    "cues": [
+      "significance"
+    ],
+    "stemEn": "Our party has led the people to overcome many long-standing unsolved problems and accomplish many important issues that ______.",
+    "answersRaw": "hold future significance"
+  },
+  {
+    "no": 23,
+    "title": "远离喧嚣",
+    "promptZh": "在偏远山区，空气很纯净，庄稼也不受污染，人们远离城市的喧嚣，过着简单而闲适的生活。",
+    "cues": [
+      "hustle"
+    ],
+    "stemEn": "In remote mountainous areas, where the air is pure and the crops are free of pollution, people live a simple and relaxing life, ______ of city life.",
+    "answersRaw": "away from the hustle and bustle"
+  },
+  {
+    "no": 24,
+    "title": "为所欲为",
+    "promptZh": "你昨天不该听任你的孩子在餐厅里为所欲为的，那肯定打扰到了其他顾客。",
+    "cues": [
+      "whatever / want"
+    ],
+    "stemEn": "You shouldn't have had your children ______ in the restaurant yesterday, which must have disturbed the other customers.",
+    "answersRaw": "doing whatever they wanted"
+  },
+  {
+    "no": 25,
+    "title": "如释重负",
+    "promptZh": "听到他安然无恙的消息，我们都如释重负。",
+    "cues": [
+      "relief"
+    ],
+    "stemEn": "Hearing the news that he was safe and sound, we ______.",
+    "answersRaw": "breathed a sigh of relief"
+  },
+  {
+    "no": 26,
+    "title": "解思乡愁",
+    "promptZh": "他猛然想到这款手机应用上能够点到家乡菜，于是毫不犹豫地下了单，以解思乡愁。",
+    "cues": [
+      "relieve"
+    ],
+    "stemEn": "It occurred to him that he could order hometown dishes on the cellphone app and he placed an order without hesitation to ______.",
+    "answersRaw": "relieve the feeling of missing home"
+  },
+  {
+    "no": 27,
+    "title": "提振热爱",
+    "promptZh": "我们终将赢得胜利，并且这胜利必将提振大众对生命的热爱。",
+    "cues": [
+      "love"
+    ],
+    "stemEn": "We will win in the end, and this victory will definitely ______ of life.",
+    "answersRaw": "activate the public's love"
+  },
+  {
+    "no": 28,
+    "title": "少走弯路",
+    "promptZh": "这是一部适合家长和孩子共同阅读的书籍，不仅能促进亲子关系更加和谐，还能让孩子在以后的成长和学习的道路上少走弯路。",
+    "cues": [
+      "detour"
+    ],
+    "stemEn": "This is such a suitable book for parents and children to read together that it can not only promote a more harmonious parent-child relationship, but also help children ______ on their way to growth and learning in the future.",
+    "answersRaw": "avoid making a detour"
+  },
+  {
+    "no": 29,
+    "title": "追求卓越/寄予厚望",
+    "promptZh": "这位刚毕业的年轻老师特别热爱这份工作，不断地追求卓越，所以同事们都很寄予他厚望。",
+    "cues": [
+      "excellence / hopes"
+    ],
+    "stemEn": "The young teacher who is fresh out of school loves the job very much and keeps ______, so his colleagues ______ on him.",
+    "answersRaw": "pursuing excellence; place high hopes"
+  },
+  {
+    "no": 30,
+    "title": "手动点赞",
+    "promptZh": "在这波流行性感冒尚未完全控制的情况下，当地政府出台的人性化管理措施获得了众多网友的手动点赞。",
+    "cues": [
+      "thumbs-up"
+    ],
+    "stemEn": "With the influenza not completely under control, many netizens are ______ to the humanized management of the local government.",
+    "answersRaw": "giving a thumbs-up"
+  },
+  {
+    "no": 31,
+    "title": "引发热议",
+    "promptZh": "该应用程序一上市就引发了热议。",
+    "cues": [
+      "discussion / arouse"
+    ],
+    "stemEn": "As soon as this application was launched, ______.",
+    "answersRaw": "a heated discussion was aroused"
+  },
+  {
+    "no": 32,
+    "title": "修身养性",
+    "promptZh": "园艺使人们得以侍弄花草，通过与大自然的接触得到美的享受，能修身养性。",
+    "cues": [
+      "well- being"
+    ],
+    "stemEn": "Gardening allows people to take care of flowers and plants and appreciate the beauty through contact with nature, which promotes ______.",
+    "answersRaw": "physical and mental well-being"
+  },
+  {
+    "no": 33,
+    "title": "达成共识",
+    "promptZh": "各国应基于大会上所达成的共识，加强全球合作，共同应对人类面临的挑战。",
+    "cues": [
+      "consensus"
+    ],
+    "stemEn": "All the countries should strengthen global cooperation to jointly address the challenges facing mankind, based on ______ at the conference.",
+    "answersRaw": "the consensus reached"
+  },
+  {
+    "no": 34,
+    "title": "不厌其烦",
+    "promptZh": "长辈们常不厌其烦地叮嘱我们要趁年轻多学本领，勤读书。",
+    "cues": [
+      "trouble"
+    ],
+    "stemEn": "The elders often ______ to tell us to obtain more skills and study diligently while we are young.",
+    "answersRaw": "take the trouble"
+  },
+  {
+    "no": 35,
+    "title": "时不我待",
+    "promptZh": "时不我待，时间和历史都属于奋进者。",
+    "cues": [
+      "tide / wait"
+    ],
+    "stemEn": "______, as time and history are both on the side of strivers.",
+    "answersRaw": "Time and tide wait for no man"
+  },
+  {
+    "no": 36,
+    "title": "弘扬美德",
+    "promptZh": "弘扬中华民族的美德，并不意味着我们不需要与时俱进。",
+    "cues": [
+      "virtues"
+    ],
+    "stemEn": "______ of the Chinese nation doesn't mean we needn't keep pace with the times.",
+    "answersRaw": "Promoting the virtues"
+  },
+  {
+    "no": 37,
+    "title": "增强体质/磨炼意志",
+    "promptZh": "每周六早晨，我们都雷打不动地去郊区远足，以增强体质，磨炼意志。",
+    "cues": [
+      "bodies"
+    ],
+    "stemEn": "We make it a rule to go hiking in the suburbs every Saturday morning in order to ______ and ______.",
+    "answersRaw": "build up our bodies; exercise willpower"
+  },
+  {
+    "no": 38,
+    "title": "面面俱到",
+    "promptZh": "做自我介绍时，不必面面俱到，而要突出你的与众不同之处。",
+    "cues": [
+      "cover"
+    ],
+    "stemEn": "When making self-introductions, you don't need to ______; instead, you should highlight what distinguishes you from others.",
+    "answersRaw": "cover all the aspects about yourself"
+  },
+  {
+    "no": 39,
+    "title": "安于现状",
+    "promptZh": "年轻人要有雄心壮志，不应安于现状。",
+    "cues": [
+      "status quo"
+    ],
+    "stemEn": "Young people should be ambitious and not ______.",
+    "answersRaw": "be satisfied with the status quo"
+  },
+  {
+    "no": 40,
+    "title": "造福人类",
+    "promptZh": "只有发展好、运用好、治理好互联网，才能使其更好地造福人类。",
+    "cues": [
+      "mankind / benefit"
+    ],
+    "stemEn": "Only by developing, using and governing the internet well can it better ______.",
+    "answersRaw": "benefit mankind"
+  },
+  {
+    "no": 41,
+    "title": "濒临灭绝",
+    "promptZh": "全球气候变暖使得一些稀有动物濒临灭绝。",
+    "cues": [
+      "extinction"
+    ],
+    "stemEn": "The global warming has left some rare species of animals ______.",
+    "answersRaw": "on the verge of extinction"
+  },
+  {
+    "no": 42,
+    "title": "充满热情",
+    "promptZh": "如果你的演讲有良好的规划和充满热情的演绎，肯定会打动听众的。",
+    "cues": [
+      "passionately"
+    ],
+    "stemEn": "If your presentation is well-planned and ______, it's sure to inspire the audience.",
+    "answersRaw": "passionately given"
+  },
+  {
+    "no": 43,
+    "title": "取长补短",
+    "promptZh": "让教练倍感欣慰的是，队员们并没有因为球迷的吹毛求疵而垂头丧气，而是取长补短， 更加努力地训练。",
+    "cues": [
+      "strengths"
+    ],
+    "stemEn": "Much to the coach's relief, the players did not lose heart because the fans were critical of them, but ______ to make up for their own weaknesses and trained harder.",
+    "answersRaw": "learned from others' strengths"
+  },
+  {
+    "no": 44,
+    "title": "开阔眼界",
+    "promptZh": "当前有一个非常令人费解的现象：一些年轻父母们宁愿把很多钱投资在早教上，也不愿意带娃旅行开阔眼界。",
+    "cues": [
+      "horizons"
+    ],
+    "stemEn": "There is a confusing phenomenon that many young parents would rather invest much money in early education than travel with kids to ______.",
+    "answersRaw": "broaden their horizons"
+  },
+  {
+    "no": 45,
+    "title": "事实证明",
+    "promptZh": "事实证明，保持快乐的心态会降低得心脏病的风险。",
+    "cues": [
+      "proved"
+    ],
+    "stemEn": "______ that keeping a positive mindset reduces the risk of heart diseases.",
+    "answersRaw": "It is proved (或 There is evidence)"
+  },
+  {
+    "no": 46,
+    "title": "词不达意",
+    "promptZh": "学生在英语写作中词不达意的现象值得每位英语教师关注。",
+    "cues": [
+      "express"
+    ],
+    "stemEn": "The phenomenon that students ______ in English composition is worth paying attention to by every English teacher.",
+    "answersRaw": "fail to express their ideas"
+  },
+  {
+    "no": 47,
+    "title": "无济于事",
+    "promptZh": "抱怨太多作业无济于事，你不如学学如何合理管理时间。",
+    "cues": [
+      "use"
+    ],
+    "stemEn": "______ about too much homework, so you may as well learn how to manage your time properly.",
+    "answersRaw": "It's no use complaining"
+  },
+  {
+    "no": 48,
+    "title": "不容小觑",
+    "promptZh": "智能手机给人们生活带来了许多便捷，但其负面影响不容小觑。",
+    "cues": [
+      "overlook"
+    ],
+    "stemEn": "Despite the great convenience smart phones have brought to people's life, its side effects ______.",
+    "answersRaw": "cannot be overlooked lightly"
+  },
+  {
+    "no": 49,
+    "title": "不忘初心/牢记使命",
+    "promptZh": "各行各业的人民群众对“不忘初心，牢记使命”这句话都有自己深刻的理解。",
+    "cues": [
+      "aspiration"
+    ],
+    "stemEn": "People from all walks of life all have their own deep understanding of the saying, \"______, and ______.\"",
+    "answersRaw": "Remain true to our original aspiration; keep our mission firmly in mind"
+  },
+  {
+    "no": 50,
+    "title": "博览群书",
+    "promptZh": "这位年轻的科学家把获得的众多突出成就归功于从高中时期开始就博览群书、做事持之以恒、不甘落后。",
+    "cues": [
+      "extensive"
+    ],
+    "stemEn": "The young scientist owed the many outstanding achievements he had made to his ______, persistence and unwillingness to lag behind since high school.",
+    "answersRaw": "extensive reading"
+  },
+  {
+    "no": 51,
+    "title": "煞费苦心",
+    "promptZh": "孩子报考哪所大学，很多父母煞费苦心地做仔细调查，咨询专家。",
+    "cues": [
+      "pains"
+    ],
+    "stemEn": "A lot of parents ______ to make a careful investigation and consult many experts about which university their children should apply for.",
+    "answersRaw": "take great pains"
+  },
+  {
+    "no": 52,
+    "title": "映入眼帘",
+    "promptZh": "进入丛林不远，只见一条清澈的小溪映入了我们的眼帘。",
+    "cues": [
+      "view"
+    ],
+    "stemEn": "A clear stream ______ before we had traveled far into the woods.",
+    "answersRaw": "came into view"
+  },
+  {
+    "no": 53,
+    "title": "各抒己见",
+    "promptZh": "希望人人都能各抒己见，因为没有沟通就会产生误解。",
+    "cues": [
+      "opinions"
+    ],
+    "stemEn": "Everyone is expected to ______, as lack of communication may lead to misunderstandings.",
+    "answersRaw": "voice his own opinions"
+  },
+  {
+    "no": 54,
+    "title": "坚守岗位",
+    "promptZh": "尽管空气污染严重，警察仍在高峰时段坚守岗位，严格执法，确保交通畅通。",
+    "cues": [
+      "stick"
+    ],
+    "stemEn": "Despite the air pollution, policemen still ______ in the rush hours and strictly enforce the law to ensure the smooth traffic.",
+    "answersRaw": "stick to their posts"
+  },
+  {
+    "no": 55,
+    "title": "产生共鸣",
+    "promptZh": "这部电视连续剧深受年轻父母欢迎的原因是他们很容易与剧中的人物产生共鸣。",
+    "cues": [
+      "identify"
+    ],
+    "stemEn": "The reason why this TV series is popular among young parents is that it's very easy for them to ______ in the play.",
+    "answersRaw": "identify with the characters"
+  },
+  {
+    "no": 56,
+    "title": "学术争鸣",
+    "promptZh": "要想发展科学，必须营造一种鼓励创新的环境，要允许自由探索，提倡学术争鸣。",
+    "cues": [
+      "debate"
+    ],
+    "stemEn": "To develop science, we must create an environment which encourages innovation, and we must allow free exploration and advocate ______.",
+    "answersRaw": "academic debate"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "items": 55,
+  "answers": 55,
+  "missingAnswers": [],
+  "noEnglishStem": [],
+  "noPlaceholder": [],
+  "cuesMissing": [
+    3,
+    5,
+    16,
+    17,
+    18
+  ]
+}

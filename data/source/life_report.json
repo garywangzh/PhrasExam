@@ -1,0 +1,299 @@
+{
+  "questions": 949,
+  "answers": 950,
+  "pairs": 915,
+  "skipped": [
+    {
+      "group": 7,
+      "number": 4,
+      "answer": "suck",
+      "topic": "Foodstuff(饮食）"
+    },
+    {
+      "group": 24,
+      "number": 11,
+      "answer": "take-off",
+      "topic": "Transportation（交通运输）"
+    },
+    {
+      "group": 24,
+      "number": 13,
+      "answer": "cancel",
+      "topic": "Transportation（交通运输）"
+    },
+    {
+      "group": 24,
+      "number": 11,
+      "answer": "gas station",
+      "topic": "Transportation（交通运输）"
+    },
+    {
+      "group": 24,
+      "number": 2,
+      "answer": "path",
+      "topic": "Transportation（交通运输）"
+    },
+    {
+      "group": 25,
+      "number": 14,
+      "answer": "road sign",
+      "topic": "Transportation（交通运输）"
+    },
+    {
+      "group": 26,
+      "number": 6,
+      "answer": "on sale",
+      "topic": "Entertainment（娱乐）"
+    },
+    {
+      "group": 30,
+      "number": 16,
+      "answer": "out",
+      "topic": "Entertainment（娱乐）"
+    },
+    {
+      "group": 33,
+      "number": 5,
+      "answer": "expert/specialist",
+      "topic": "Jobs&Work（职业与工作）"
+    },
+    {
+      "group": 33,
+      "number": 2,
+      "answer": "belly",
+      "topic": "People&Family（人与家庭[I])"
+    },
+    {
+      "group": 34,
+      "number": 8,
+      "answer": "sour",
+      "topic": "People&Family（人与家庭[I])"
+    },
+    {
+      "group": 38,
+      "number": 17,
+      "answer": "curly/wavy",
+      "topic": "People&Family（人与家庭[I])"
+    },
+    {
+      "group": 38,
+      "number": 18,
+      "answer": "straight",
+      "topic": "People&Family（人与家庭[I])"
+    },
+    {
+      "group": 39,
+      "number": 6,
+      "answer": "cooperative",
+      "topic": "People& Family（人与家庭[Ⅱ])"
+    },
+    {
+      "group": 41,
+      "number": 5,
+      "answer": "confused",
+      "topic": "People& Family（人与家庭[Ⅱ])"
+    },
+    {
+      "group": 41,
+      "number": 15,
+      "answer": "ignored",
+      "topic": "People& Family（人与家庭[Ⅱ])"
+    },
+    {
+      "group": 42,
+      "number": 7,
+      "answer": "sickness",
+      "topic": "Diseases&Treatment（疾病与治疗)"
+    },
+    {
+      "group": 42,
+      "number": 2,
+      "answer": "dizziness",
+      "topic": "Diseases&Treatment（疾病与治疗)"
+    },
+    {
+      "group": 46,
+      "number": 2,
+      "answer": "root",
+      "topic": "Creatures&Plants（动物与植物）"
+    },
+    {
+      "group": 47,
+      "number": 5,
+      "answer": "dig",
+      "topic": "Creatures&Plants（动物与植物）"
+    },
+    {
+      "group": 54,
+      "number": 10,
+      "answer": "destroy",
+      "topic": "Nature &Geography(自然与地理[Ⅱ])"
+    },
+    {
+      "group": 58,
+      "number": 11,
+      "answer": "conflict",
+      "topic": "Literature&Arts（文学与艺术）"
+    },
+    {
+      "group": 59,
+      "number": 17,
+      "answer": "portray/describe",
+      "topic": "Literature&Arts（文学与艺术）"
+    },
+    {
+      "group": 61,
+      "number": 2,
+      "answer": "oil painting",
+      "topic": "Literature&Arts（文学与艺术）"
+    },
+    {
+      "group": 63,
+      "number": 14,
+      "answer": "official announce-",
+      "topic": "MassMedia（大众传媒）"
+    },
+    {
+      "group": 63,
+      "number": 3,
+      "answer": "line is busy",
+      "topic": "MassMedia（大众传媒）"
+    },
+    {
+      "group": 66,
+      "number": 3,
+      "answer": "database",
+      "topic": "MassMedia（大众传媒）"
+    },
+    {
+      "group": 66,
+      "number": 15,
+      "answer": "user-friendly",
+      "topic": "MassMedia（大众传媒）"
+    },
+    {
+      "group": 66,
+      "number": 19,
+      "answer": "access",
+      "topic": "MassMedia（大众传媒）"
+    },
+    {
+      "group": 68,
+      "number": 2,
+      "answer": "catalogue",
+      "topic": "Education&Teaching（教育与教学)"
+    },
+    {
+      "group": 70,
+      "number": 2,
+      "answer": "Bachelor's/bachelor's",
+      "topic": "Education&Teaching（教育与教学)"
+    },
+    {
+      "group": 78,
+      "number": 5,
+      "answer": "conversation",
+      "topic": "Education&Teaching（教育与教学)"
+    },
+    {
+      "group": 78,
+      "number": 2,
+      "answer": "idiom",
+      "topic": "Education&Teaching（教育与教学)"
+    },
+    {
+      "group": 85,
+      "number": 6,
+      "answer": "in cash",
+      "topic": "Politics&Economics(政治与经济）"
+    },
+    {
+      "group": 87,
+      "number": 5,
+      "answer": "fund",
+      "topic": "Politics&Economics(政治与经济）"
+    }
+  ],
+  "groups": [
+    [
+      "Clothing & Fashion · 服饰与时尚",
+      18
+    ],
+    [
+      "Foodstuff · 饮食",
+      35
+    ],
+    [
+      "Building & Housing · 建筑与住宅 Ⅰ",
+      56
+    ],
+    [
+      "Building & Housing · 建筑与住宅 Ⅱ",
+      46
+    ],
+    [
+      "Transportation · 交通运输",
+      55
+    ],
+    [
+      "Entertainment · 娱乐",
+      58
+    ],
+    [
+      "Jobs & Work · 职业与工作",
+      36
+    ],
+    [
+      "People & Family · 人与家庭 Ⅰ",
+      58
+    ],
+    [
+      "People & Family · 人与家庭 Ⅱ",
+      65
+    ],
+    [
+      "Diseases & Treatment · 疾病与治疗",
+      30
+    ],
+    [
+      "Creatures & Plants · 动物与植物",
+      24
+    ],
+    [
+      "Nature & Geography · 自然与地理 Ⅰ",
+      58
+    ],
+    [
+      "Nature & Geography · 自然与地理 Ⅱ",
+      24
+    ],
+    [
+      "Culture & Religion · 文化与宗教",
+      20
+    ],
+    [
+      "Literature & Arts · 文学与艺术",
+      57
+    ],
+    [
+      "MassMedia · 大众传媒",
+      54
+    ],
+    [
+      "Education & Teaching · 教育与教学",
+      112
+    ],
+    [
+      "Politics & Economics · 政治与经济",
+      60
+    ],
+    [
+      "Military · 军事",
+      21
+    ],
+    [
+      "Crimes & Law · 罪行与法律",
+      28
+    ]
+  ]
+}

@@ -1,0 +1,1136 @@
+[
+  {
+    "name": "动词",
+    "items": [
+      {
+        "no": 1,
+        "word": "fare",
+        "body": "进展，进行。例：How did you fare in the exam? (你考试考得怎么样？)",
+        "senses": [
+          "进展，进行"
+        ],
+        "examplesRaw": "How did you fare in the exam? (你考试考得怎么样？)",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 2,
+        "word": "monitor",
+        "body": "监控，监测。例：The air monitor the pollution level. (空气监测器监测污染水平。)",
+        "senses": [
+          "监控，监测"
+        ],
+        "examplesRaw": "The air monitor the pollution level. (空气监测器监测污染水平。)",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 3,
+        "word": "nail",
+        "body": "将…钉牢。例：He nailed the loose board back in place.",
+        "senses": [
+          "将…钉牢"
+        ],
+        "examplesRaw": "He nailed the loose board back in place.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 4,
+        "word": "narrow",
+        "body": "变窄；使缩小。例：The road narrows ahead. / We need to narrow the gap.",
+        "senses": [
+          "变窄",
+          "使缩小"
+        ],
+        "examplesRaw": "The road narrows ahead. / We need to narrow the gap.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 5,
+        "word": "note",
+        "body": "记下；注意。例：Please note the time of arrival. / Note that the deadline is this Friday.",
+        "senses": [
+          "记下",
+          "注意"
+        ],
+        "examplesRaw": "Please note the time of arrival. / Note that the deadline is this Friday.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 6,
+        "word": "object",
+        "body": "反对 (to)。例：Many local residents objected to the new construction plan.",
+        "senses": [
+          "反对 (to)"
+        ],
+        "examplesRaw": "Many local residents objected to the new construction plan.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 7,
+        "word": "operate",
+        "body": "操作；（机器）工作，运转。例：He operates the machine with ease. / The engine isn't operating properly.",
+        "senses": [
+          "操作",
+          "（机器）工作，运转"
+        ],
+        "examplesRaw": "He operates the machine with ease. / The engine isn't operating properly.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 8,
+        "word": "order",
+        "body": "定购，预定；点（菜）。例：We need to order more supplies. / Are you ready to order your meal?",
+        "senses": [
+          "定购，预定",
+          "点（菜）"
+        ],
+        "examplesRaw": "We need to order more supplies. / Are you ready to order your meal?",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 9,
+        "word": "owe",
+        "body": "感激，感恩；归功于；欠（债/情）。例：We owe our parents everything. / He owes his success to hard work.",
+        "senses": [
+          "感激，感恩",
+          "归功于",
+          "欠（债/情）"
+        ],
+        "examplesRaw": "We owe our parents everything. / He owes his success to hard work.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 10,
+        "word": "park",
+        "body": "停放（车辆）。例：No parking is allowed in this area.",
+        "senses": [
+          "停放（车辆）"
+        ],
+        "examplesRaw": "No parking is allowed in this area.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 11,
+        "word": "perform",
+        "body": "履行，执行；表现。例：He performed his duties responsibly. / The young actor performed well.",
+        "senses": [
+          "履行，执行",
+          "表现"
+        ],
+        "examplesRaw": "He performed his duties responsibly. / The young actor performed well.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 12,
+        "word": "picture",
+        "body": "想象；描绘。例：Can you picture yourself living in a foreign country? / The author pictured the scenery vividly.",
+        "senses": [
+          "想象",
+          "描绘"
+        ],
+        "examplesRaw": "Can you picture yourself living in a foreign country? / The author pictured the scenery vividly.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 13,
+        "word": "post",
+        "body": "贴出，张贴 (up)。例：The exam results were posted on the notice board.",
+        "senses": [
+          "贴出，张贴 (up)"
+        ],
+        "examplesRaw": "The exam results were posted on the notice board.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 14,
+        "word": "produce",
+        "body": "提出，拿出，出示；导致，引起。例：He produced his passport at customs. / The new policy produced unexpected results.",
+        "senses": [
+          "提出，拿出，出示",
+          "导致，引起"
+        ],
+        "examplesRaw": "He produced his passport at customs. / The new policy produced unexpected results.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 15,
+        "word": "promise",
+        "body": "预示，预兆。例：Dark clouds promise a storm.",
+        "senses": [
+          "预示，预兆"
+        ],
+        "examplesRaw": "Dark clouds promise a storm.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 16,
+        "word": "pronounce",
+        "body": "宣称，宣告；宣判。例：The judge pronounced the final verdict. / The court pronounced him guilty.",
+        "senses": [
+          "宣称，宣告",
+          "宣判"
+        ],
+        "examplesRaw": "The judge pronounced the final verdict. / The court pronounced him guilty.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 17,
+        "word": "raise",
+        "body": "筹集；提出；种植，饲养；抚育；引起。例：The charity raised a lot of money. / He raised a question. / They raise corn on the farm. / She raised three children. / His joke raised a big laugh.",
+        "senses": [
+          "筹集",
+          "提出",
+          "种植，饲养",
+          "抚育",
+          "引起"
+        ],
+        "examplesRaw": "The charity raised a lot of money. / He raised a question. / They raise corn on the farm. / She raised three children. / His joke raised a big laugh.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 18,
+        "word": "reach",
+        "body": "联系（打电话）；够得着；达成；延伸。例：I've been trying to reach him all day. / The medicine is out of the children's reach. / The two sides reached an agreement. / The garden reaches down to the river.",
+        "senses": [
+          "联系（打电话）",
+          "够得着",
+          "达成",
+          "延伸"
+        ],
+        "examplesRaw": "I've been trying to reach him all day. / The medicine is out of the children's reach. / The two sides reached an agreement. / The garden reaches down to the river.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 19,
+        "word": "read",
+        "body": "理解，看懂；读作，显示。例：I can't read his handwriting. / The thermometer reads 35 degrees.",
+        "senses": [
+          "理解，看懂",
+          "读作，显示"
+        ],
+        "examplesRaw": "I can't read his handwriting. / The thermometer reads 35 degrees.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 20,
+        "word": "realize",
+        "body": "实现。例：She finally realized her dream of becoming a doctor.",
+        "senses": [
+          "实现"
+        ],
+        "examplesRaw": "She finally realized her dream of becoming a doctor.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 21,
+        "word": "recognize",
+        "body": "承认，认可。例：The government recognized the new country as independent. / He recognized that he had made a mistake.",
+        "senses": [
+          "承认，认可"
+        ],
+        "examplesRaw": "The government recognized the new country as independent. / He recognized that he had made a mistake.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 22,
+        "word": "reduce",
+        "body": "使处于某种状态，使变成；迫使，沦落。例：He was reduced to tears by the sad story. / The poor woman was reduced to begging.",
+        "senses": [
+          "使处于某种状态，使变成",
+          "迫使，沦落"
+        ],
+        "examplesRaw": "He was reduced to tears by the sad story. / The poor woman was reduced to begging.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 23,
+        "word": "refer",
+        "body": "提交，委托；向…打听，查询。例：The case was referred to a higher court. / I referred to a specialist for advice.",
+        "senses": [
+          "提交，委托",
+          "向…打听，查询"
+        ],
+        "examplesRaw": "The case was referred to a higher court. / I referred to a specialist for advice.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 24,
+        "word": "regard",
+        "body": "尊重，尊敬。例：He is highly regarded by his colleagues.",
+        "senses": [
+          "尊重，尊敬"
+        ],
+        "examplesRaw": "He is highly regarded by his colleagues.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 25,
+        "word": "remain",
+        "body": "停留，留下；剩余，余留。例：How long will you remain in the city? / Only a few old photos remain.",
+        "senses": [
+          "停留，留下",
+          "剩余，余留"
+        ],
+        "examplesRaw": "How long will you remain in the city? / Only a few old photos remain.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 26,
+        "word": "roll",
+        "body": "卷起；隆隆作响。例：Please roll up the carpet. / The thunder rolled in the distance.",
+        "senses": [
+          "卷起",
+          "隆隆作响"
+        ],
+        "examplesRaw": "Please roll up the carpet. / The thunder rolled in the distance.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 27,
+        "word": "rush",
+        "body": "仓促，匆忙冒失地做；催促。例：Don't rush into making a decision. / Don't rush me; I need time to think.",
+        "senses": [
+          "仓促，匆忙冒失地做",
+          "催促"
+        ],
+        "examplesRaw": "Don't rush into making a decision. / Don't rush me; I need time to think.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 28,
+        "word": "save",
+        "body": "免去，使避免；节省。例：This tool will save you a lot of effort. / She saves money carefully for her future.",
+        "senses": [
+          "免去，使避免",
+          "节省"
+        ],
+        "examplesRaw": "This tool will save you a lot of effort. / She saves money carefully for her future.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 29,
+        "word": "seat",
+        "body": "容纳；引导就座。例：The auditorium can seat 1,000 people. / The usher seated the guests in the front row.",
+        "senses": [
+          "容纳",
+          "引导就座"
+        ],
+        "examplesRaw": "The auditorium can seat 1,000 people. / The usher seated the guests in the front row.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 30,
+        "word": "seek",
+        "body": "企图，试图；图谋获得。例：He sought to solve the problem through negotiation. / She is seeking advice from a legal expert.",
+        "senses": [
+          "企图，试图",
+          "图谋获得"
+        ],
+        "examplesRaw": "He sought to solve the problem through negotiation. / She is seeking advice from a legal expert.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 31,
+        "word": "serve",
+        "body": "提供（饭菜）；担任职务；服刑；活该 (It serves sb. right)。例：Dinner is served at 7 pm. / She serves as the team captain. / He is serving a life sentence. / It serves you right for being lazy.",
+        "senses": [
+          "提供（饭菜）",
+          "担任职务",
+          "服刑",
+          "活该 (It serves sb. right)"
+        ],
+        "examplesRaw": "Dinner is served at 7 pm. / She serves as the team captain. / He is serving a life sentence. / It serves you right for being lazy.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 32,
+        "word": "settle",
+        "body": "使平静，使镇定；停留，停息。例：Settle yourself down and focus on the task. / A butterfly settled on the flower.",
+        "senses": [
+          "使平静，使镇定",
+          "停留，停息"
+        ],
+        "examplesRaw": "Settle yourself down and focus on the task. / A butterfly settled on the flower.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 33,
+        "word": "shoulder",
+        "body": "肩负，承担；用肩膀推挤。例：He shouldered the responsibility for the whole team. / He shouldered his way through the crowd.",
+        "senses": [
+          "肩负，承担",
+          "用肩膀推挤"
+        ],
+        "examplesRaw": "He shouldered the responsibility for the whole team. / He shouldered his way through the crowd.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 34,
+        "word": "sort",
+        "body": "分类，拣选，整理。例：Please sort the documents by date.",
+        "senses": [
+          "分类，拣选，整理"
+        ],
+        "examplesRaw": "Please sort the documents by date.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 35,
+        "word": "sound",
+        "body": "使发声/响。例：Sound the horn to warn the pedestrians.",
+        "senses": [
+          "使发声/响"
+        ],
+        "examplesRaw": "Sound the horn to warn the pedestrians.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 36,
+        "word": "spare",
+        "body": "节约，吝惜；放过，饶恕；免除，使省去；抽出，勾出。例：Spare no effort to achieve your goal. / The king decided to spare the prisoner's life. / The detailed guide spared us a lot of trouble. / Can you spare a few minutes to chat?",
+        "senses": [
+          "节约，吝惜",
+          "放过，饶恕",
+          "免除，使省去",
+          "抽出，勾出"
+        ],
+        "examplesRaw": "Spare no effort to achieve your goal. / The king decided to spare the prisoner's life. / The detailed guide spared us a lot of trouble. / Can you spare a few minutes to chat?",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 37,
+        "word": "spring",
+        "body": "跳跃，跳起。例：He sprang up from his seat in excitement.",
+        "senses": [
+          "跳跃，跳起"
+        ],
+        "examplesRaw": "He sprang up from his seat in excitement.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 38,
+        "word": "stand",
+        "body": "忍受，经受；处于某种状态；身高为，高度为。例：I can't stand the heat in this room. / The house stands empty for months. / He stands six feet two inches.",
+        "senses": [
+          "忍受，经受",
+          "处于某种状态",
+          "身高为，高度为"
+        ],
+        "examplesRaw": "I can't stand the heat in this room. / The house stands empty for months. / He stands six feet two inches.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 39,
+        "word": "state",
+        "body": "声明，陈述；规定，指定。例：The witness stated the facts clearly. / Please arrive at the stated time.",
+        "senses": [
+          "声明，陈述",
+          "规定，指定"
+        ],
+        "examplesRaw": "The witness stated the facts clearly. / Please arrive at the stated time.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 40,
+        "word": "stick",
+        "body": "粘住，粘贴；刺，戳；伸出；卡住，困住。例：The stamp won't stick to the envelope. / She stuck the needle into the cloth. / Don't stick your head out of the window. / I was stuck in traffic for an hour.",
+        "senses": [
+          "粘住，粘贴",
+          "刺，戳",
+          "伸出",
+          "卡住，困住"
+        ],
+        "examplesRaw": "The stamp won't stick to the envelope. / She stuck the needle into the cloth. / Don't stick your head out of the window. / I was stuck in traffic for an hour.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 41,
+        "word": "store",
+        "body": "贮藏，储备；容纳。例：We need to store some food for the winter. / The warehouse can store 500 tons of goods.",
+        "senses": [
+          "贮藏，储备",
+          "容纳"
+        ],
+        "examplesRaw": "We need to store some food for the winter. / The warehouse can store 500 tons of goods.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 42,
+        "word": "strike",
+        "body": "划燃；突然想到；侵袭，袭击；（钟）敲响。例：She struck a match. / An idea suddenly struck me. / The earthquake struck the city at dawn. / The clock struck twelve.",
+        "senses": [
+          "划燃",
+          "突然想到",
+          "侵袭，袭击",
+          "（钟）敲响"
+        ],
+        "examplesRaw": "She struck a match. / An idea suddenly struck me. / The earthquake struck the city at dawn. / The clock struck twelve.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 43,
+        "word": "subject",
+        "body": "使服从 (be subjected to)。例：No one should be subjected to unfair treatment.",
+        "senses": [
+          "使服从 (be subjected to)"
+        ],
+        "examplesRaw": "No one should be subjected to unfair treatment.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 44,
+        "word": "succeed",
+        "body": "继承；接着，接着发生。例：He succeeded his father as the manager. / Day succeeds day.",
+        "senses": [
+          "继承",
+          "接着，接着发生"
+        ],
+        "examplesRaw": "He succeeded his father as the manager. / Day succeeds day.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 45,
+        "word": "tense",
+        "body": "拉紧；紧张。例：He tensed his muscles before the heavy lift. / She tensed up when she heard the strange noise.",
+        "senses": [
+          "拉紧",
+          "紧张"
+        ],
+        "examplesRaw": "He tensed his muscles before the heavy lift. / She tensed up when she heard the strange noise.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 46,
+        "word": "term",
+        "body": "称为。例：This situation can be termed a crisis.",
+        "senses": [
+          "称为"
+        ],
+        "examplesRaw": "This situation can be termed a crisis.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 47,
+        "word": "track",
+        "body": "跟踪，追踪。例：The hunter tracked the deer through the forest.",
+        "senses": [
+          "跟踪，追踪"
+        ],
+        "examplesRaw": "The hunter tracked the deer through the forest.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 48,
+        "word": "trade",
+        "body": "以…换取。例：He traded his old car for a new one.",
+        "senses": [
+          "以…换取"
+        ],
+        "examplesRaw": "He traded his old car for a new one.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 49,
+        "word": "treasure",
+        "body": "珍爱，珍惜。例：I treasure the watch my grandmother gave me. / She treasures the time spent with her family.",
+        "senses": [
+          "珍爱，珍惜"
+        ],
+        "examplesRaw": "I treasure the watch my grandmother gave me. / She treasures the time spent with her family.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 50,
+        "word": "treat",
+        "body": "治疗；处置，使用；宴请，款待。例：The doctor treated the patient's infection. / This fragile item must be treated with care. / He treated his colleagues to dinner.",
+        "senses": [
+          "治疗",
+          "处置，使用",
+          "宴请，款待"
+        ],
+        "examplesRaw": "The doctor treated the patient's infection. / This fragile item must be treated with care. / He treated his colleagues to dinner.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 51,
+        "word": "type",
+        "body": "打字。例：She can type 80 words per minute.",
+        "senses": [
+          "打字"
+        ],
+        "examplesRaw": "She can type 80 words per minute.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 52,
+        "word": "value",
+        "body": "估价；重视，重视。例：The painting is valued at over a million dollars. / I value your opinion very much.",
+        "senses": [
+          "估价",
+          "重视，重视"
+        ],
+        "examplesRaw": "The painting is valued at over a million dollars. / I value your opinion very much.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 53,
+        "word": "voice",
+        "body": "表达，吐露。例：He voiced his concerns at the meeting.",
+        "senses": [
+          "表达，吐露"
+        ],
+        "examplesRaw": "He voiced his concerns at the meeting.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 54,
+        "word": "wave",
+        "body": "挥手（致意）；卷（头发）。例：She waved to us from the balcony. / Her hair waves naturally.",
+        "senses": [
+          "挥手（致意）",
+          "卷（头发）"
+        ],
+        "examplesRaw": "She waved to us from the balcony. / Her hair waves naturally.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 55,
+        "word": "weather",
+        "body": "度过（暴风雨、困难等），经受住。例：Our company weathered the financial crisis well.",
+        "senses": [
+          "度过（暴风雨、困难等），经受住"
+        ],
+        "examplesRaw": "Our company weathered the financial crisis well.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 56,
+        "word": "weigh",
+        "body": "起（锚）；考虑，斟酌。例：The ship weighed anchor and sailed away. / We need to weigh the pros and cons.",
+        "senses": [
+          "起（锚）",
+          "考虑，斟酌"
+        ],
+        "examplesRaw": "The ship weighed anchor and sailed away. / We need to weigh the pros and cons.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 57,
+        "word": "wind",
+        "body": "蜿蜒；上紧发条；解开。例：The path winds through the valley. / Please wind the clock every day. / Wind the rope off the reel.",
+        "senses": [
+          "蜿蜒",
+          "上紧发条",
+          "解开"
+        ],
+        "examplesRaw": "The path winds through the valley. / Please wind the clock every day. / Wind the rope off the reel.",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 58,
+        "word": "work",
+        "body": "有效，起作用。例：Does this medicine work?",
+        "senses": [
+          "有效，起作用"
+        ],
+        "examplesRaw": "Does this medicine work?",
+        "pos": "v.",
+        "group": "动词"
+      },
+      {
+        "no": 59,
+        "word": "yield",
+        "body": "生产，产出；屈服，让步。例：This field yields a good harvest every year. / We should never yield to difficulties.",
+        "senses": [
+          "生产，产出",
+          "屈服，让步"
+        ],
+        "examplesRaw": "This field yields a good harvest every year. / We should never yield to difficulties.",
+        "pos": "v.",
+        "group": "动词"
+      }
+    ]
+  },
+  {
+    "name": "名词",
+    "items": [
+      {
+        "no": 1,
+        "word": "measure",
+        "body": "措施，办法；韵律，权柄；量，有…长/宽。例：The government took measures to control inflation. / He measured his words carefully before speaking. / The room measures six meters across.",
+        "senses": [
+          "措施，办法",
+          "韵律，权柄",
+          "量，有…长/宽"
+        ],
+        "examplesRaw": "The government took measures to control inflation. / He measured his words carefully before speaking. / The room measures six meters across.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 2,
+        "word": "monitor",
+        "body": "监控器，监听器；班长。例：The air monitor shows the pollution level. / The teacher monitored the exam carefully.",
+        "senses": [
+          "监控器，监听器",
+          "班长"
+        ],
+        "examplesRaw": "The air monitor shows the pollution level. / The teacher monitored the exam carefully.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 3,
+        "word": "must",
+        "body": "必需的东西，必须做的事。例：Warm clothes are a must for the winter trip. / Patience is a must in this profession.",
+        "senses": [
+          "必需的东西，必须做的事"
+        ],
+        "examplesRaw": "Warm clothes are a must for the winter trip. / Patience is a must in this profession.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 4,
+        "word": "nature",
+        "body": "本性，天性。例：Good nature is one of her best qualities. / Human nature is complex and unpredictable.",
+        "senses": [
+          "本性，天性"
+        ],
+        "examplesRaw": "Good nature is one of her best qualities. / Human nature is complex and unpredictable.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 5,
+        "word": "note",
+        "body": "名望，显要。例：He is a person of note in the academic world.",
+        "senses": [
+          "名望，显要"
+        ],
+        "examplesRaw": "He is a person of note in the academic world.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 6,
+        "word": "order",
+        "body": "正常状态。例：The equipment is out of order.",
+        "senses": [
+          "正常状态"
+        ],
+        "examplesRaw": "The equipment is out of order.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 7,
+        "word": "park",
+        "body": "停车场；工业区。例：We left the car in the car park. / The factory is located in an industrial park.",
+        "senses": [
+          "停车场",
+          "工业区"
+        ],
+        "examplesRaw": "We left the car in the car park. / The factory is located in an industrial park.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 8,
+        "word": "passage",
+        "body": "（文章的）段落；走廊，通道；（时间的）流逝。例：Read the passage and answer the questions. / Wait in the passage outside the office. / The passage of time heals all wounds.",
+        "senses": [
+          "（文章的）段落",
+          "走廊，通道",
+          "（时间的）流逝"
+        ],
+        "examplesRaw": "Read the passage and answer the questions. / Wait in the passage outside the office. / The passage of time heals all wounds.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 9,
+        "word": "picnic",
+        "body": "野餐。例：Let's have a picnic in the park.",
+        "senses": [
+          "野餐"
+        ],
+        "examplesRaw": "Let's have a picnic in the park.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 10,
+        "word": "plant",
+        "body": "工厂。例：His father works at a chemical plant. / The power plant supplies electricity to the whole city.",
+        "senses": [
+          "工厂"
+        ],
+        "examplesRaw": "His father works at a chemical plant. / The power plant supplies electricity to the whole city.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 11,
+        "word": "post",
+        "body": "柱子，桩子；岗位，职务。例：He tied the horse to a fence post. / She was assigned to a diplomatic post.",
+        "senses": [
+          "柱子，桩子",
+          "岗位，职务"
+        ],
+        "examplesRaw": "He tied the horse to a fence post. / She was assigned to a diplomatic post.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 12,
+        "word": "practice",
+        "body": "惯例，习惯做法；习惯。例：It's common practice to tip the waiter. / She makes a practice of jogging every morning.",
+        "senses": [
+          "惯例，习惯做法",
+          "习惯"
+        ],
+        "examplesRaw": "It's common practice to tip the waiter. / She makes a practice of jogging every morning.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 13,
+        "word": "produce",
+        "body": "产品，农产品。例：The shop sells fresh local produce.",
+        "senses": [
+          "产品，农产品"
+        ],
+        "examplesRaw": "The shop sells fresh local produce.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 14,
+        "word": "promise",
+        "body": "有希望，有前途。例：She is a singer of great promise.",
+        "senses": [
+          "有希望，有前途"
+        ],
+        "examplesRaw": "She is a singer of great promise.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 15,
+        "word": "reach",
+        "body": "（江河的）河段。例：The upper reaches of the river are clean.",
+        "senses": [
+          "（江河的）河段"
+        ],
+        "examplesRaw": "The upper reaches of the river are clean.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 16,
+        "word": "regard",
+        "body": "问候，致意 (pl.)。例：Please give my regards to your family.",
+        "senses": [
+          "问候，致意 (pl.)"
+        ],
+        "examplesRaw": "Please give my regards to your family.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 17,
+        "word": "relation",
+        "body": "亲戚，亲属。例：Some of my relations live abroad. / She is a close relation of mine.",
+        "senses": [
+          "亲戚，亲属"
+        ],
+        "examplesRaw": "Some of my relations live abroad. / She is a close relation of mine.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 18,
+        "word": "respect",
+        "body": "敬意，问候 (pl.)；着眼点，方面；重视，关心。例：Please send my respects to your parents. / The plan is perfect in all respects. / We must pay respect to public opinion.",
+        "senses": [
+          "敬意，问候 (pl.)",
+          "着眼点，方面",
+          "重视，关心"
+        ],
+        "examplesRaw": "Please send my respects to your parents. / The plan is perfect in all respects. / We must pay respect to public opinion.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 19,
+        "word": "roll",
+        "body": "卷状物；名单，名册。例：I need a roll of film for the camera. / The teacher called the roll every morning.",
+        "senses": [
+          "卷状物",
+          "名单，名册"
+        ],
+        "examplesRaw": "I need a roll of film for the camera. / The teacher called the roll every morning.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 20,
+        "word": "rush",
+        "body": "抢购热潮；繁忙，忙碌。例：There was a gold rush in the 19th century. / I hate the rush of modern life.",
+        "senses": [
+          "抢购热潮",
+          "繁忙，忙碌"
+        ],
+        "examplesRaw": "There was a gold rush in the 19th century. / I hate the rush of modern life.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 21,
+        "word": "service",
+        "body": "公职部门，服务机构；仪式，宗教仪式；公共设施，服务行业。例：He works in the diplomatic service. / We attended the morning service at church. / The train service here is excellent.",
+        "senses": [
+          "公职部门，服务机构",
+          "仪式，宗教仪式",
+          "公共设施，服务行业"
+        ],
+        "examplesRaw": "He works in the diplomatic service. / We attended the morning service at church. / The train service here is excellent.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 22,
+        "word": "sign",
+        "body": "手势，姿势，信号。例：He made a sign for us to follow.",
+        "senses": [
+          "手势，姿势，信号"
+        ],
+        "examplesRaw": "He made a sign for us to follow.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 23,
+        "word": "stage",
+        "body": "发展的进程，阶段；演员生涯。例：We are at an early stage of the project. / She went on the stage at age 18.",
+        "senses": [
+          "发展的进程，阶段",
+          "演员生涯"
+        ],
+        "examplesRaw": "We are at an early stage of the project. / She went on the stage at age 18.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 24,
+        "word": "stand",
+        "body": "立场，主张；架，台，摊。例：She took a clear stand on the issue. / He bought a newspaper at the station stand.",
+        "senses": [
+          "立场，主张",
+          "架，台，摊"
+        ],
+        "examplesRaw": "She took a clear stand on the issue. / He bought a newspaper at the station stand.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 25,
+        "word": "store",
+        "body": "大量，许多。例：He has a store of interesting stories.",
+        "senses": [
+          "大量，许多"
+        ],
+        "examplesRaw": "He has a store of interesting stories.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 26,
+        "word": "strength",
+        "body": "浓度，强度；强项，长处。例：The alcoholic strength of this wine is high. / Her greatest strength is her patience.",
+        "senses": [
+          "浓度，强度",
+          "强项，长处"
+        ],
+        "examplesRaw": "The alcoholic strength of this wine is high. / Her greatest strength is her patience.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 27,
+        "word": "subject",
+        "body": "受实验者。例：The subjects in the study were all volunteers.",
+        "senses": [
+          "受实验者"
+        ],
+        "examplesRaw": "The subjects in the study were all volunteers.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 28,
+        "word": "term",
+        "body": "任期；期限；术语；条件 (pl.)；关系 (on...terms)。例：The president's term of office is four years. / He was sentenced to a term of five years in prison. / This is a technical term used in medicine. / We need to agree on the terms of the contract. / We are on good terms with our neighbors.",
+        "senses": [
+          "任期",
+          "期限",
+          "术语",
+          "条件 (pl.)",
+          "关系 (on...terms)"
+        ],
+        "examplesRaw": "The president's term of office is four years. / He was sentenced to a term of five years in prison. / This is a technical term used in medicine. / We need to agree on the terms of the contract. / We are on good terms with our neighbors.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 29,
+        "word": "track",
+        "body": "足迹，轨迹。例：The police followed the suspect's tracks.",
+        "senses": [
+          "足迹，轨迹"
+        ],
+        "examplesRaw": "The police followed the suspect's tracks.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 30,
+        "word": "trade",
+        "body": "交易，贸易。例：Our country trades with many nations.",
+        "senses": [
+          "交易，贸易"
+        ],
+        "examplesRaw": "Our country trades with many nations.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 31,
+        "word": "treat",
+        "body": "请客。例：This meal is my treat.",
+        "senses": [
+          "请客"
+        ],
+        "examplesRaw": "This meal is my treat.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 32,
+        "word": "voice",
+        "body": "发言权。例：Citizens have a voice in government decisions.",
+        "senses": [
+          "发言权"
+        ],
+        "examplesRaw": "Citizens have a voice in government decisions.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 33,
+        "word": "word",
+        "body": "消息，信息；通知。例：Word came that the project was approved. / Send me word of your arrival.",
+        "senses": [
+          "消息，信息",
+          "通知"
+        ],
+        "examplesRaw": "Word came that the project was approved. / Send me word of your arrival.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 34,
+        "word": "work",
+        "body": "著作，作品；工程，工事；工厂 (works)。例：Shakespeare's works are world-famous. / The defence works were built along the border. / The gas works supplies the city.",
+        "senses": [
+          "著作，作品",
+          "工程，工事",
+          "工厂 (works)"
+        ],
+        "examplesRaw": "Shakespeare's works are world-famous. / The defence works were built along the border. / The gas works supplies the city.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 35,
+        "word": "worth",
+        "body": "价值。例：He bought ten dollars' worth of fruit.",
+        "senses": [
+          "价值"
+        ],
+        "examplesRaw": "He bought ten dollars' worth of fruit.",
+        "pos": "n.",
+        "group": "名词"
+      },
+      {
+        "no": 36,
+        "word": "balance",
+        "body": "平衡；余额。例：Keep your balance while riding the bicycle. / The bank balance shows a positive figure.",
+        "senses": [
+          "平衡",
+          "余额"
+        ],
+        "examplesRaw": "Keep your balance while riding the bicycle. / The bank balance shows a positive figure.",
+        "pos": "n.",
+        "group": "名词"
+      }
+    ]
+  }
+]

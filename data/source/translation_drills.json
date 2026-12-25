@@ -1,0 +1,977 @@
+[
+  {
+    "no": 1,
+    "prompt": "该是我们进行教室大扫除的时候了。",
+    "cues": [
+      "time"
+    ],
+    "answer": "It is time for us to give our classroom a thorough cleaning. It is time that we gave our classroom a thorough cleaning. It is time that we should give our classroom a thorough cleaning.",
+    "raw": "It is time for us to give our classroom a thorough cleaning.\nIt is time that we gave our classroom a thorough cleaning.\nIt is time that we should give our classroom a thorough cleaning.",
+    "section": "时态",
+    "id": "TR-001"
+  },
+  {
+    "no": 2,
+    "prompt": "多年以后，他才被证明是无辜的。",
+    "cues": [
+      "It, prove"
+    ],
+    "answer": "It was many years before he proved to be innocent.",
+    "raw": "It was many years before he proved to be innocent.\nprove:\n(1) prove sth.      eg. prove his innocence\n(2) prove+that 从 句 ， eg. If you want to prove that Jerry is more intelligent than Tom, you need to offer some\nevidence.\n(3) prove 做系动词，             eg. prove to be true/innocent",
+    "section": "时态",
+    "id": "TR-002"
+  },
+  {
+    "no": 3,
+    "prompt": "我迟到的原因是因为没想到道路结冰。",
+    "cues": [
+      "expect"
+    ],
+    "answer": "The reason why I was late/for my arriving late was that I hadn’t expected the road to be so icy.",
+    "raw": "The reason why I was late/for my arriving late was that I hadn’t expected the road to be so icy.\nexpect：\n(1) 预计，预料            expect (sb.) to do sth.     expect to lose his job/expect the house price to rise sharply\n(2) 期待       expect sth.   expect letters from my friend\n(3) 要求，认为应当得到，指望                        expect sb. to do sth.",
+    "section": "时态",
+    "id": "TR-003"
+  },
+  {
+    "no": 4,
+    "prompt": "此任务已万事俱备，你们准备开始了吗？",
+    "cues": [
+      "complete"
+    ],
+    "answer": "All the preparations for the task have been completed, and are you ready to start?",
+    "raw": "All the preparations for the task have been completed, and are you ready to start?",
+    "section": "时态",
+    "id": "TR-004"
+  },
+  {
+    "no": 5,
+    "prompt": "在过去的几年里，这家工厂通过用人工智能代替传统劳动力，提升了生产力。",
+    "cues": [
+      "improve"
+    ],
+    "answer": "In the past few years, this factory has improved its productivity by replacing traditional labor with artificial intelligence. / has substituted artificial intelligence for traditional labor, improving its productivity.",
+    "raw": "In the past few years, this factory has improved its productivity by replacing traditional labor with artificial intelligence.\n/ has substituted artificial intelligence for traditional labor, improving its productivity.",
+    "section": "时态",
+    "id": "TR-005"
+  },
+  {
+    "no": 6,
+    "prompt": "自从他获取得教师资格证，已长达半个世纪了。",
+    "cues": [
+      "qualify"
+    ],
+    "answer": "It has been as long as half a century since he qualified as a teacher.",
+    "raw": "It has been as long as half a century since he qualified as a teacher.\nqualify:\n(1) vt. 使有资格，使胜任                 Sth. qualify sb. for/to do/as... 使某人有资格做……\neg. This training course will qualify you for a better job./ to manage your time better./ as a teacher.\n(2) vi. 取得资格            Sb. qualifies as ...\neg. She qualified as a doctor this year.\nqualified:\nadj. 有资格的，胜任的                 Sb be qualified for/to do/as...\neg. The job is so demanding that few people are qualified to complete it./are qualified for it./are fit for it.",
+    "section": "时态",
+    "id": "TR-006"
+  },
+  {
+    "no": 7,
+    "prompt": "她一看到电脑无故关机，就跑出书房，寻求帮助。",
+    "cues": [
+      "Hardly"
+    ],
+    "answer": "Hardly had she seen the computer turned off for no reason when she rushed out of the study to ask for help./, looking for help.",
+    "raw": "Hardly had she seen the computer turned off for no reason when she rushed out of the study to ask for help./, looking\nfor help.",
+    "section": "时态",
+    "id": "TR-007"
+  },
+  {
+    "no": 8,
+    "prompt": "上完本堂课后，希望学生能理解大陆并非一直都在它们当前所在的位置。",
+    "cues": [
+      "By"
+    ],
+    "answer": "By the end of this class, students are expected to understand that the continents weren’t always where they are now.",
+    "raw": "By the end of this class, students are expected to understand that the continents weren’t always where they are now.\n（表语从句）",
+    "section": "时态",
+    "id": "TR-008"
+  },
+  {
+    "no": 9,
+    "prompt": "这是她第一次踏上这片神奇的土地，她心情无比激动。",
+    "cues": [
+      "set foot on"
+    ],
+    "answer": "This is the first time that she has set foot on this mysterious land and she is very/extremely excited. / and her excitement is beyond words/description.",
+    "raw": "This is the first time that she has set foot on this mysterious land and she is very/extremely excited. / and her\nexcitement is beyond words/description.",
+    "section": "时态",
+    "id": "TR-009"
+  },
+  {
+    "no": 10,
+    "prompt": "价格下降了，但我不敢肯定还会这样持续下去。",
+    "cues": [
+      "doubt"
+    ],
+    "answer": "The price has gone down, but I doubt whether it will remain so.",
+    "raw": "The price has gone down, but I doubt whether it will remain so.",
+    "section": "时态",
+    "id": "TR-010"
+  },
+  {
+    "no": 11,
+    "prompt": "到我们高中毕业时，我们将已掌握 5000 英语词汇量。",
+    "cues": [
+      "acquire"
+    ],
+    "answer": "By the time we graduate from senior high school, we will have acquired an English vocabulary of 5000.",
+    "raw": "By the time we graduate from senior high school, we will have acquired an English vocabulary of 5000.",
+    "section": "时态",
+    "id": "TR-011"
+  },
+  {
+    "no": 12,
+    "prompt": "不久后，我们就要参加成人仪式了。",
+    "cues": [
+      "before"
+    ],
+    "answer": "It won’t be long before we attend the adulthood ceremony.",
+    "raw": "It won’t be long before we attend the adulthood ceremony.",
+    "section": "时态",
+    "id": "TR-012"
+  },
+  {
+    "no": 13,
+    "prompt": "他正要上床睡觉时，突然门被推开了。",
+    "cues": [
+      "when"
+    ],
+    "answer": "He was about o go to bed when the door was pushed open.",
+    "raw": "He was about o go to bed when the door was pushed open.",
+    "section": "时态",
+    "id": "TR-013"
+  },
+  {
+    "no": 14,
+    "prompt": "听到广播中正在播报的天气预报，班主任预测，雪一停，孩子们就将冲到操场打雪仗。",
+    "cues": [
+      "the moment, predict"
+    ],
+    "answer": "When he heard the weather forecast being broadcasting on the radio, the head teacher predicted that the moment it stopped snowing, children would rush to the playground and have a snowball fight.",
+    "raw": "When he heard the weather forecast being broadcasting on the radio, the head teacher predicted that the moment it\nstopped snowing, children would rush to the playground and have a snowball fight.",
+    "section": "时态",
+    "id": "TR-014"
+  },
+  {
+    "no": 15,
+    "prompt": "务必带好借书卡以防图书馆的电子系统崩溃。",
+    "cues": [
+      "in case"
+    ],
+    "answer": "Make sure that you bring the library card in case the library electronic system shuts down.",
+    "raw": "Make sure that you bring the library card in case the library electronic system shuts down.",
+    "section": "时态",
+    "id": "TR-015"
+  },
+  {
+    "no": 1,
+    "prompt": "任何情况下，你都不应该恶意评论他人。",
+    "cues": [
+      "Under"
+    ],
+    "answer": "Under no circumstances should you make ill/evil/bad comments on others.",
+    "raw": "Under no circumstances should you make ill/evil/bad comments on others.",
+    "section": "倒装",
+    "id": "TR-016"
+  },
+  {
+    "no": 2,
+    "prompt": "我刚交卷就意识到少回答了一个问题。",
+    "cues": [
+      "Hardly"
+    ],
+    "answer": "Hardly had I handed in the test paper when I realized I missed a question.",
+    "raw": "Hardly had I handed in the test paper when I realized I missed a question.",
+    "section": "倒装",
+    "id": "TR-017"
+  },
+  {
+    "no": 3,
+    "prompt": "铃声一响，孩子们就冲出来了。",
+    "cues": [
+      "Out"
+    ],
+    "answer": "Out rushed the children as soon as the bell rang.",
+    "raw": "Out rushed the children as soon as the bell rang.",
+    "section": "倒装",
+    "id": "TR-018"
+  },
+  {
+    "no": 4,
+    "prompt": "共享单车不仅解决了最后一里路的问题，而且还有助于改善空气质量。",
+    "cues": [
+      "Not only"
+    ],
+    "answer": "Not only do shared bicycles solve the last-mile problem but they also help improve air quality.",
+    "raw": "Not only do shared bicycles solve the last-mile problem but they also help improve air quality.",
+    "section": "倒装",
+    "id": "TR-019"
+  },
+  {
+    "no": 5,
+    "prompt": "当球迷们向篮球队员献花时，队员们激动得热泪盈眶。",
+    "cues": [
+      "So"
+    ],
+    "answer": "So moved were the crew from the basketball team that their eyes were filled with tears when the fans showed them the flowers.",
+    "raw": "So moved were the crew from the basketball team that their eyes were filled with tears when the fans showed them the\nflowers.",
+    "section": "倒装",
+    "id": "TR-020"
+  },
+  {
+    "no": 6,
+    "prompt": "与诗歌欣赏有关的电视节目倍受欢迎，以致于越来越多的人开始关注中国古典文学。",
+    "cues": [
+      "So"
+    ],
+    "answer": "So popular/well received are the TV programs about poetry appreciation that more and more people are beginning to pay attention to Chinese classic literature.",
+    "raw": "So popular/well received are the TV programs about poetry appreciation that more and more people are beginning to pay\nattention to Chinese classic literature.",
+    "section": "倒装",
+    "id": "TR-021"
+  },
+  {
+    "no": 1,
+    "prompt": "抄袭他人作业是没用的。",
+    "cues": [
+      "use"
+    ],
+    "answer": "It is no use copying others’ homework.",
+    "raw": "It is no use copying others’ homework.",
+    "section": "it 的用法",
+    "id": "TR-022"
+  },
+  {
+    "no": 2,
+    "prompt": "碰巧我的想法和你的很相似。",
+    "cues": [
+      "happen"
+    ],
+    "answer": "It happens that my idea is similar to yours.",
+    "raw": "It happens that my idea is similar to yours.",
+    "section": "it 的用法",
+    "id": "TR-023"
+  },
+  {
+    "no": 3,
+    "prompt": "大量砍伐树木肯定会破坏生态平衡。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is certain that cutting down trees in large numbers will destroy the balance of the nature.",
+    "raw": "It is certain that cutting down trees in large numbers will destroy the balance of the nature.",
+    "section": "it 的用法",
+    "id": "TR-024"
+  },
+  {
+    "no": 4,
+    "prompt": "完成这项任务要花好几个月的时间。",
+    "cues": [
+      "take"
+    ],
+    "answer": "It will take several months to finish the task.",
+    "raw": "It will take several months to finish the task.",
+    "section": "it 的用法",
+    "id": "TR-025"
+  },
+  {
+    "no": 5,
+    "prompt": "据说，中国人比西方人更早使用纸币。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is said that Chinese started to use notes/paper money earlier than westerners.",
+    "raw": "It is said that Chinese started to use notes/paper money earlier than westerners.",
+    "section": "it 的用法",
+    "id": "TR-026"
+  },
+  {
+    "no": 6,
+    "prompt": "很显然，他与昨天发生的事毫无关系。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is obvious that he has nothing to do with what happened yesterday.",
+    "raw": "It is obvious that he has nothing to do with what happened yesterday.",
+    "section": "it 的用法",
+    "id": "TR-027"
+  },
+  {
+    "no": 7,
+    "prompt": "你今晚能来参加我的生日聚会吗？",
+    "cues": [
+      "possible"
+    ],
+    "answer": "Is it possible for you to attend my birthday party this evening?",
+    "raw": "Is it possible for you to attend my birthday party this evening?",
+    "section": "it 的用法",
+    "id": "TR-028"
+  },
+  {
+    "no": 8,
+    "prompt": "据报道这种野生植物含有丰富的维生素。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is reported that the wild plant is rich in / contains / has a lot of vitamins.",
+    "raw": "It is reported that the wild plant is rich in / contains / has a lot of vitamins.",
+    "section": "it 的用法",
+    "id": "TR-029"
+  },
+  {
+    "no": 9,
+    "prompt": "似乎年轻父母更注重孩子的语言学习。",
+    "cues": [
+      "seem"
+    ],
+    "answer": "It seems that young parents pay more attention to children learning languages .",
+    "raw": "It seems that young parents pay more attention to children learning languages .",
+    "section": "it 的用法",
+    "id": "TR-030"
+  },
+  {
+    "no": 10,
+    "prompt": "他可能把办公室的钥匙忘在图书馆了。",
+    "cues": [
+      "likely"
+    ],
+    "answer": "He is likely to have left the official key in the library.",
+    "raw": "He is likely to have left the official key in the library.",
+    "section": "it 的用法",
+    "id": "TR-031"
+  },
+  {
+    "no": 11,
+    "prompt": "在我学习时你把收音机关小你真得很体谅人。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is very considerate of you to turn down the radio when I am studying.",
+    "raw": "It is very considerate of you to turn down the radio when I am studying.",
+    "section": "it 的用法",
+    "id": "TR-032"
+  },
+  {
+    "no": 12,
+    "prompt": "在禁止吸烟的公共场所抽烟是不良行为。",
+    "cues": [
+      "manners"
+    ],
+    "answer": "It is bad manners to smoke in non-smoking public places.",
+    "raw": "It is bad manners to smoke in non-smoking public places.",
+    "section": "it 的用法",
+    "id": "TR-033"
+  },
+  {
+    "no": 13,
+    "prompt": "我发现很难与那些一贯固执己见的人合作。",
+    "cues": [
+      "...it..."
+    ],
+    "answer": "I find it (is) hard to cooperate with those who always stick to their own opinions.",
+    "raw": "I find it (is) hard to cooperate with those who always stick to their own opinions.",
+    "section": "it 的用法",
+    "id": "TR-034"
+  },
+  {
+    "no": 14,
+    "prompt": "很难相信有些年轻人在结婚只有一个月后就离婚。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is hard to believe that some young people divorce after they get married only one month.",
+    "raw": "It is hard to believe that some young people divorce after they get married only one month.",
+    "section": "it 的用法",
+    "id": "TR-035"
+  },
+  {
+    "no": 15,
+    "prompt": "事实证明，父母的言行对孩子有很深的影响。",
+    "cues": [
+      "influence"
+    ],
+    "answer": "It has been proved that parents’ behaviors and words have a great influence on children.",
+    "raw": "It has been proved that parents’ behaviors and words have a great influence on children.",
+    "section": "it 的用法",
+    "id": "TR-036"
+  },
+  {
+    "no": 16,
+    "prompt": "那些未曾去过那个小村庄的人很难描绘出它的美丽。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It’s very hard for those who haven’t been to the small village to describe its beauty.",
+    "raw": "It’s very hard for those who haven’t been to the small village to describe its beauty.",
+    "section": "it 的用法",
+    "id": "TR-037"
+  },
+  {
+    "no": 17,
+    "prompt": "我从未想到过会在机场遇到多年未曾谋面的老朋友。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It never occurred to me that I met with my old friend who I hadn’t seen for many years.",
+    "raw": "It never occurred to me that I met with my old friend who I hadn’t seen for many years.",
+    "section": "it 的用法",
+    "id": "TR-038"
+  },
+  {
+    "no": 18,
+    "prompt": "你把时间浪费在抱怨过去的失败上是没有必要的。",
+    "cues": [
+      "need"
+    ],
+    "answer": "There is no need for you to complain about the past failure.",
+    "raw": "There is no need for you to complain about the past failure.",
+    "section": "it 的用法",
+    "id": "TR-039"
+  },
+  {
+    "no": 19,
+    "prompt": "众所周知，均衡的饮食和充足的锻炼是保持健康的关键。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is known to all that well-balanced diet and adequate exercises are the key to keeping fit.",
+    "raw": "It is known to all that well-balanced diet and adequate exercises are the key to keeping fit.",
+    "section": "it 的用法",
+    "id": "TR-040"
+  },
+  {
+    "no": 20,
+    "prompt": "据估计今年将有百分之三十的大学毕业生存在就业困难。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is estimated that there will be about 30% graduates who have difficulty in job hunting this year.",
+    "raw": "It is estimated that there will be about 30% graduates who have difficulty in job hunting this year.",
+    "section": "it 的用法",
+    "id": "TR-041"
+  },
+  {
+    "no": 21,
+    "prompt": "能否抵御网络游戏的诱惑是摆在中学生面前的一道难题。",
+    "cues": [
+      "It"
+    ],
+    "answer": "It is a difficult problem for high school students whether they can resist the temptation of online games.",
+    "raw": "It is a difficult problem for high school students whether they can resist the temptation of online games.",
+    "section": "it 的用法",
+    "id": "TR-042"
+  },
+  {
+    "no": 22,
+    "prompt": "这款新药对感染了这种病毒的病人是否有效尚不知晓。",
+    "cues": [
+      "remain"
+    ],
+    "answer": "It remains unknown whether this kind of new medicine has an effect on the patients who are infected with this virus.",
+    "raw": "It remains unknown whether this kind of new medicine has an effect on the patients who are infected with this virus.",
+    "section": "it 的用法",
+    "id": "TR-043"
+  },
+  {
+    "no": 23,
+    "prompt": "不要想当然地认为所有的问题通过一次讨论就能解决。",
+    "cues": [
+      "grant"
+    ],
+    "answer": "Don’t take it for granted that all problems can be solved by discussing only once.",
+    "raw": "Don’t take it for granted that all problems can be solved by discussing only once.",
+    "section": "it 的用法",
+    "id": "TR-044"
+  },
+  {
+    "no": 24,
+    "prompt": "各种各样的媒体使我们有可能及时地获得许多有价值的信息。",
+    "cues": [
+      "it"
+    ],
+    "answer": "Various media make it possible for us to obtain much valuable information.",
+    "raw": "Various media make it possible for us to obtain much valuable information.",
+    "section": "it 的用法",
+    "id": "TR-045"
+  },
+  {
+    "no": 25,
+    "prompt": "在西方，超过 18 岁的年轻人独立生活被认为是理所当然。",
+    "cues": [
+      "grant"
+    ],
+    "answer": "In western countries it is taken for granted that the young people who are more than 18 years old live independently.",
+    "raw": "In western countries it is taken for granted that the young people who are more than 18 years old live independently.",
+    "section": "it 的用法",
+    "id": "TR-046"
+  },
+  {
+    "no": 26,
+    "prompt": "这本书不仅有插图，还配有光盘，难怪孩子们如此喜欢。",
+    "cues": [
+      "no wonder"
+    ],
+    "answer": "No wonder children like this book very much because it has not only illustrations but also CDs.",
+    "raw": "No wonder children like this book very much because it has not only illustrations but also CDs.",
+    "section": "it 的用法",
+    "id": "TR-047"
+  },
+  {
+    "no": 27,
+    "prompt": "既然他已下定决心出国深造，劝说他回心转意还有意义吗？",
+    "cues": [
+      "point"
+    ],
+    "answer": "Since he is determined to go abroad for further study, is there any point in persuading him to change his view?",
+    "raw": "Since he is determined to go abroad for further study, is there any point in persuading him to change his view?",
+    "section": "it 的用法",
+    "id": "TR-048"
+  },
+  {
+    "prompt": "我发现他演讲中缺少的是幽默感。",
+    "cues": [
+      "what"
+    ],
+    "no": 1,
+    "answer": "I find what he lacks in his speech is sense of humor",
+    "raw": "I find what he lacks in his speech is sense of humor",
+    "section": "名词性从句",
+    "id": "TR-049"
+  },
+  {
+    "prompt": "一本书是否畅销取决于诸多因素。",
+    "cues": [
+      "Whether…"
+    ],
+    "no": 2,
+    "answer": "Whether a book sells well depends on many/various factors.",
+    "raw": "Whether a book sells well depends on many/various factors.",
+    "section": "名词性从句",
+    "id": "TR-050"
+  },
+  {
+    "prompt": "无论谁违法，他或她将受到法律的惩罚。",
+    "cues": [
+      "Whoever"
+    ],
+    "no": 3,
+    "answer": "Whoever breaks the law will be punished by the law.",
+    "raw": "Whoever breaks the law will be punished by the law.",
+    "section": "名词性从句",
+    "id": "TR-051"
+  },
+  {
+    "prompt": "公司在意的不是员工的长相, 而是他们的工作表现。",
+    "cues": [
+      "care"
+    ],
+    "no": 4,
+    "answer": "What the company cares about is not the employees’ appearances but their job performances.",
+    "raw": "What the company cares about is not the employees’ appearances but their job performances.",
+    "section": "名词性从句",
+    "id": "TR-052"
+  },
+  {
+    "prompt": "无论人们在梦中说了什么都是他们潜意识的反映。",
+    "cues": [
+      "Whatever"
+    ],
+    "no": 5,
+    "answer": "Whatever people said in their dream is the reflection of their subconsciousness.",
+    "raw": "Whatever people said in their dream is the reflection of their subconsciousness.",
+    "section": "名词性从句",
+    "id": "TR-053"
+  },
+  {
+    "prompt": "令同学们高兴的是他们在假期中也能使用学校图书馆。",
+    "cues": [
+      "What; access"
+    ],
+    "no": 6,
+    "answer": "What delights students is that they have access to the school library during the holiday.",
+    "raw": "What delights students is that they have access to the school library during the holiday.",
+    "section": "名词性从句",
+    "id": "TR-054"
+  },
+  {
+    "prompt": "给我印象最深的是我的学生最近几个月在英语上取得很大进步。",
+    "cues": [
+      "What"
+    ],
+    "no": 7,
+    "answer": "What impresses me most is that my students have made great progress in English in recent months.",
+    "raw": "What impresses me most is that my students have made great progress in English in recent months.",
+    "section": "名词性从句",
+    "id": "TR-055"
+  },
+  {
+    "prompt": "因为缺少实践，他没有通过驾驶考试。",
+    "cues": [
+      "reason"
+    ],
+    "no": 8,
+    "answer": "The reason why he didn't pass the driving test was that he lacked practice.",
+    "raw": "The reason why he didn't pass the driving test was that he lacked practice.",
+    "section": "名词性从句",
+    "id": "TR-056"
+  },
+  {
+    "prompt": "无法忍受没有被提升为部门经理这一事实。",
+    "cues": [
+      "put"
+    ],
+    "no": 9,
+    "answer": "He couldn’t put up with the fact that he was not promoted to department manager.",
+    "raw": "He couldn’t put up with the fact that he was not promoted to department manager.",
+    "section": "名词性从句",
+    "id": "TR-057"
+  },
+  {
+    "prompt": "有消息传来，不久那个地区可能还有一次危险的地震发生。",
+    "cues": [
+      "Word"
+    ],
+    "no": 10,
+    "answer": "Word comes that it won’t be long before a dangerous earthquake occurs in that area.",
+    "raw": "Word comes that it won’t be long before a dangerous earthquake occurs in that area.",
+    "section": "名词性从句",
+    "id": "TR-058"
+  },
+  {
+    "prompt": "缺乏实践经验的大学毕业生不太可能马上找到高薪的工作。",
+    "cues": [
+      "little chance"
+    ],
+    "no": 11,
+    "answer": "There is little chance that the graduates who lack practice experience will find a well-paid job at once.",
+    "raw": "There is little chance that the graduates who lack practice experience will find a well-paid job at once.",
+    "section": "名词性从句",
+    "id": "TR-059"
+  },
+  {
+    "prompt": "听到 2008 年在北京举办奥运会的消息时，人们欣喜若狂。",
+    "cues": [
+      "news that"
+    ],
+    "no": 12,
+    "answer": "Hearing the news that Beijing will host the Olympics in 2008, people are wild with joy.",
+    "raw": "Hearing the news that Beijing will host the Olympics in 2008, people are wild with joy.",
+    "section": "名词性从句",
+    "id": "TR-060"
+  },
+  {
+    "prompt": "同众人一样,你很快就会得出下个结论：最便宜、最可靠的交通方式就是你的双腿。",
+    "cues": [
+      "conclusion"
+    ],
+    "no": 13,
+    "answer": "Like others, you will draw a conclusion soon that the cheapest and the most reliable means of transportation is your legs.",
+    "raw": "Like others, you will draw a conclusion soon that the cheapest and the most reliable means of transportation is your legs.",
+    "section": "名词性从句",
+    "id": "TR-061"
+  },
+  {
+    "no": 1,
+    "prompt": "演出还没有结束，孩子们就睡着了。",
+    "cues": [
+      "before"
+    ],
+    "answer": "The children had fallen asleep/gone to sleep before the performance ended/was over.",
+    "raw": "The children had fallen asleep/gone to sleep before the performance ended/was over.",
+    "section": "状语从句",
+    "id": "TR-062"
+  },
+  {
+    "no": 2,
+    "prompt": "要不了多久，我们就会知道考试结果。",
+    "cues": [
+      "before"
+    ],
+    "answer": "It won’t be long before we know the result of the exam.",
+    "raw": "It won’t be long before we know the result of the exam.",
+    "section": "状语从句",
+    "id": "TR-063"
+  },
+  {
+    "no": 3,
+    "prompt": "这是我一周内第三次提醒你不要迟到。",
+    "cues": [
+      "the third time"
+    ],
+    "answer": "It is the third time that I have reminded you not to be late during a week.",
+    "raw": "It is the third time that I have reminded you not to be late during a week.",
+    "section": "状语从句",
+    "id": "TR-064"
+  },
+  {
+    "no": 4,
+    "prompt": "到今年大学毕业，他学习英语将有十五年了。",
+    "cues": [
+      "by the time"
+    ],
+    "answer": "By the time he graduates from the university this year, he will have learned English for 15 years.",
+    "raw": "By the time he graduates from the university this year, he will have learned English for 15 years.",
+    "section": "状语从句",
+    "id": "TR-065"
+  },
+  {
+    "no": 5,
+    "prompt": "我刚要关掉电视，这时一档新闻节目引起了我的兴趣。",
+    "cues": [
+      "when"
+    ],
+    "answer": "I was about to turn off TV when a news show aroused my interest.",
+    "raw": "I was about to turn off TV when a news show aroused my interest.",
+    "section": "状语从句",
+    "id": "TR-066"
+  },
+  {
+    "no": 6,
+    "prompt": "没过多久，我就发现他不是一个容易打交道的同事。",
+    "cues": [
+      "before"
+    ],
+    "answer": "It was not long before I found he was not an colleague who was easy to get along well with",
+    "raw": "It was not long before I found he was not an colleague who was easy to get along well with",
+    "section": "状语从句",
+    "id": "TR-067"
+  },
+  {
+    "no": 7,
+    "prompt": "从踏上陌生国土的那一刻起，李华就意识到入乡随俗至关重要。",
+    "cues": [
+      "the moment"
+    ],
+    "answer": "The moment he stepped on the foreign land, Li Hua realized that it was important to follow the local customs.",
+    "raw": "The moment he stepped on the foreign land, Li Hua realized that it was important to follow the local customs.",
+    "section": "状语从句",
+    "id": "TR-068"
+  },
+  {
+    "no": 8,
+    "prompt": "第一次看 Gangnam Style 的时候，其生动的节奏、富有创意的舞蹈给我留下了深刻的印象。",
+    "cues": [
+      "The first time"
+    ],
+    "answer": "The first time I watched Gangnam Style, its lively rhythm and creative dance left a deep impression on me",
+    "raw": "The first time I watched Gangnam Style, its lively rhythm and creative dance left a deep impression on me\n1. 面对困难你越是镇定自若，就越有可能克服它们。(likely)\nThe calmer you are when you are faced with difficulties, the more likely you will be to overcome them.\n2. 无论风多大、雨多急，警察一直坚守在岗位上。(no matter…)\nNo matter how hard the rain falls and the wind blows, the police keep to their posts.\n3. 务必通知他在飞机起飞前半小时到达机场以免误了飞机。(in case)\nDo inform him to arrive at the airport half an hour before the aircraft takes off in case he misses the flight.\n4. 这些十八世纪的油画保存得这样好，使参观者大为惊叹。(so…that)\nThese eighteenth-century oil paintings have been/are preserved so well that the visitors are greatly amazed/ impressed.\n5. 经过多年的建设，这个小镇现在和地震前一样充满了活力。(as ... as)\nAfter years of / years’ construction, the little town is now as lively as it was before the earthquake / it used to be before the\nearthquake.\n6. 尽管山高密林，医护队员还是迅速地赶到了出事地点，实施救援。(despite)\nDespite the high mountains and thick forests, the doctors and nurses rushed to the scene of the accident for the rescue/to\ncarry out the rescue.\n7. 如果队员之间不加强配合，我校篮球队就不可能在决赛中战胜对手。（unless）\nOur school basketball team will not beat the opponents in the final match/final(s) unless the team members strengthen their\ncooperation / cooperate well with each other.\n8. 有时候，家长对他们的孩子期望越多，他们的失望就越大。(the more… the more)\nThe more their parents expect of their children, the more disappointed they are.",
+    "section": "状语从句",
+    "id": "TR-069"
+  },
+  {
+    "prompt": "这个游戏的规则太复杂，三言两语解释不清。",
+    "cues": [
+      "too … to"
+    ],
+    "no": 1,
+    "answer": "The rules of the game are too complicated to explain/be explained in a few words.",
+    "raw": "The rules of the game are too complicated to explain/be explained in a few words.",
+    "section": "非谓语",
+    "id": "TR-070"
+  },
+  {
+    "prompt": "商店经理总是告诫他的店员们：“我们再怎么对顾客有礼貌都不为过。”",
+    "cues": [],
+    "no": 2,
+    "answer": "The shop manager always warn his employees that we can not be too polite.",
+    "raw": "The shop manager always warn his employees that we can not be too polite.",
+    "section": "非谓语",
+    "id": "TR-071"
+  },
+  {
+    "prompt": "他喜欢嘲笑别人, 结果发现自己被比别人嘲笑。",
+    "cues": [
+      "only to"
+    ],
+    "no": 3,
+    "answer": "He likes laughing at others, only to find that he is laughed by others.",
+    "raw": "He likes laughing at others, only to find that he is laughed by others.",
+    "section": "非谓语",
+    "id": "TR-072"
+  },
+  {
+    "prompt": "毫无疑问，老师挑你作业里的毛病是为了帮助你取得更大的进步。",
+    "cues": [
+      "fault"
+    ],
+    "no": 4,
+    "answer": "There is no doubt that the teacher find fault with your homework in order to help you make greater progress.",
+    "raw": "There is no doubt that the teacher find fault with your homework in order to help you make greater progress.",
+    "section": "非谓语",
+    "id": "TR-073"
+  },
+  {
+    "prompt": "只喝一杯咖啡就会使我整晚睡不着。",
+    "cues": [
+      "keep"
+    ],
+    "no": 5,
+    "answer": "Drinking only a cup of coffee will keep me awake all night.",
+    "raw": "Drinking only a cup of coffee will keep me awake all night.",
+    "section": "非谓语",
+    "id": "TR-074"
+  },
+  {
+    "prompt": "每天摄入太多的盐和糖会对人体的健康造成严重的损害。",
+    "cues": [
+      "take in"
+    ],
+    "no": 6,
+    "answer": "Taking in too much salt and sugar every day will cause serious damage to people's health.",
+    "raw": "Taking in too much salt and sugar every day will cause serious damage to people's health.",
+    "section": "非谓语",
+    "id": "TR-075"
+  },
+  {
+    "prompt": "我们盼望能参加下星期举行的艺术节开幕式。",
+    "cues": [
+      "look forward to"
+    ],
+    "no": 7,
+    "answer": "I am looking forward to take part in the art festival to be held next week.",
+    "raw": "I am looking forward to take part in the art festival to be held next week.",
+    "section": "非谓语",
+    "id": "TR-076"
+  },
+  {
+    "prompt": "他总是全心全意帮助那些向他求助的人。",
+    "cues": [
+      "devote"
+    ],
+    "no": 8,
+    "answer": "He is always devoted to helping those who turn to him for help.",
+    "raw": "He is always devoted to helping those who turn to him for help.",
+    "section": "非谓语",
+    "id": "TR-077"
+  },
+  {
+    "prompt": "我习惯睡前听点轻音乐。",
+    "cues": [
+      "accustomed"
+    ],
+    "no": 9,
+    "answer": "I'm accustomed to listening to some light music before sleep.",
+    "raw": "I'm accustomed to listening to some light music before sleep.",
+    "section": "非谓语",
+    "id": "TR-078"
+  },
+  {
+    "prompt": "诚实和勤奋助于成功和幸福。",
+    "cues": [
+      "contribute"
+    ],
+    "no": 10,
+    "answer": "Honesty and diligence contribute to success and happiness.",
+    "raw": "Honesty and diligence contribute to success and happiness.",
+    "section": "非谓语",
+    "id": "TR-079"
+  },
+  {
+    "prompt": "他很后悔失去了获得奖学金的机会。",
+    "cues": [
+      "regret"
+    ],
+    "no": 11,
+    "answer": "He regrets losing the opportunity to obtain the scholarship.",
+    "raw": "He regrets losing the opportunity to obtain the scholarship.",
+    "section": "非谓语",
+    "id": "TR-080"
+  },
+  {
+    "prompt": "安全系统不会允许你进入大楼，除非你有正确的密码。",
+    "cues": [
+      "allow"
+    ],
+    "no": 12,
+    "answer": "The security system will not permit/allow you to enter the building unless you have the correct password.",
+    "raw": "The security system will not permit/allow you to enter the building unless you have the correct password.",
+    "section": "非谓语",
+    "id": "TR-081"
+  },
+  {
+    "prompt": "看到奶奶有些睡意，他拉上窗帘并把电视的音量调低了。",
+    "cues": [
+      "turn"
+    ],
+    "no": 13,
+    "answer": "Seeing Grandma a little sleepy, he drew the curtains and turned the TV down",
+    "raw": "Seeing Grandma a little sleepy, he drew the curtains and turned the TV down",
+    "section": "非谓语",
+    "id": "TR-082"
+  },
+  {
+    "prompt": "年龄 6 至 10 岁的男孩通常很顽皮。(range v. 分词作定语)",
+    "cues": [],
+    "no": 14,
+    "answer": "Boys raging from 6 years old to 10 years old are usually naughty",
+    "raw": "Boys raging from 6 years old to 10 years old are usually naughty",
+    "section": "非谓语",
+    "id": "TR-083"
+  },
+  {
+    "prompt": "昨晚有许多人等在剧院前想一睹那位歌星的风采.",
+    "cues": [
+      "there be"
+    ],
+    "no": 15,
+    "answer": "There were a lot of people waiting in front of the theatre yesterday evening to have a glance at the star singer.",
+    "raw": "There were a lot of people waiting in front of the theatre yesterday evening to have a glance at the star singer.",
+    "section": "非谓语",
+    "id": "TR-084"
+  },
+  {
+    "prompt": "整个上午他都在忙于写那篇故事，只是偶尔停下来喝杯茶。",
+    "cues": [
+      "break off"
+    ],
+    "no": 16,
+    "answer": "He was busy writing the story all the morning, only breaking off occasionally to have a cup of tea.",
+    "raw": "He was busy writing the story all the morning, only breaking off occasionally to have a cup of tea.",
+    "section": "非谓语",
+    "id": "TR-085"
+  },
+  {
+    "prompt": "一般来说，老年人可以每天服一些维生素片来弥补营养的缺乏。",
+    "cues": [
+      "make up"
+    ],
+    "no": 17,
+    "answer": "In general the old can make up for the lack of nutrition by taking vitamin tablets on a daily basis",
+    "raw": "In general the old can make up for the lack of nutrition by taking vitamin tablets on a daily basis",
+    "section": "非谓语",
+    "id": "TR-086"
+  },
+  {
+    "prompt": "说到那家公司的福利和工作条件，所有的员工都闭口不谈。",
+    "cues": [
+      "speak of"
+    ],
+    "no": 18,
+    "answer": "All the employees halted to silence when they were asked about the welfare and the work condition of the company.",
+    "raw": "All the employees halted to silence when they were asked about the welfare and the work condition of the company.",
+    "section": "非谓语",
+    "id": "TR-087"
+  },
+  {
+    "prompt": "从他的言行来看，他不是一个目光短浅的人。",
+    "cues": [
+      "judge"
+    ],
+    "no": 19,
+    "answer": "Judging from his words and deeds,he is not a short-sighted man.",
+    "raw": "Judging from his words and deeds,he is not a short-sighted man.",
+    "section": "非谓语",
+    "id": "TR-088"
+  },
+  {
+    "prompt": "同其他学生相比，那个女孩有更强的英语听、说能力。",
+    "cues": [
+      "compare"
+    ],
+    "no": 20,
+    "answer": "Compared with other students,the girl has better listening and speaking abilities in English.",
+    "raw": "Compared with other students,the girl has better listening and speaking abilities in English.",
+    "section": "非谓语",
+    "id": "TR-089"
+  }
+]

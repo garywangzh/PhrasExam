@@ -1,0 +1,597 @@
+[
+  {
+    "no": 1,
+    "title": "对症下药",
+    "promptZh": "只有研究透市场需求，才能对产品开发对症下药。",
+    "cues": [
+      "动词：meet"
+    ],
+    "stemEn": "Only by thoroughly understanding market demand can we tailor product development to ______.",
+    "rawZh": "只有研究透市场需求，才能对产品开发对症下药。（动词：meet）",
+    "answersRaw": "meet specific needs"
+  },
+  {
+    "no": 2,
+    "title": "井井有条",
+    "promptZh": "出乎意料的是收纳盒可以这么方便地使东西变得井井有条。",
+    "cues": [
+      "动词：keep"
+    ],
+    "stemEn": "Out of my expectation, storage boxes make it so easy to ______.",
+    "rawZh": "出乎意料的是收纳盒可以这么方便地使东西变得井井有条。（动词：keep）",
+    "answersRaw": "keep things organized"
+  },
+  {
+    "no": 3,
+    "title": "变幻莫测",
+    "promptZh": "养成每天看天气预报的习惯，这样你就能应付上海变幻莫测的天气了。",
+    "cues": [],
+    "stemEn": "Make it a habit of watching weather forecast every day so that you can cope with the ______ weather in Shanghai.",
+    "rawZh": "养成每天看天气预报的习惯，这样你就能应付上海变幻莫测的天气了。",
+    "answersRaw": "unpredictable and changeable"
+  },
+  {
+    "no": 4,
+    "title": "志趣相投 / 莫逆之交",
+    "promptZh": "在这部电影中，两位主人公虽然家境不同，但是志趣相投，共同创业，最终成了莫逆之交。",
+    "cues": [
+      "名词：common / friend"
+    ],
+    "stemEn": "In the film, the two protagonists were born with different backgrounds, but they ______, started a business together and became ______ at last.",
+    "rawZh": "在这部电影中，两位主人公虽然家境不同，但是志趣相投，共同创业，最终成了莫逆之交。 （名词：common / friend）",
+    "answersRaw": "had a lot in common; close friends"
+  },
+  {
+    "no": 5,
+    "title": "栩栩如生",
+    "promptZh": "相比其栩栩如生的外表，机器人看家护院的功能是一个更大的卖点。",
+    "cues": [],
+    "stemEn": "Compared to its ______, the robot's function of guarding the house is a bigger sell.",
+    "rawZh": "相比其栩栩如生的外表，机器人看家护院的功能是一个更大的卖点。",
+    "answersRaw": "lifelike appearance"
+  },
+  {
+    "no": 6,
+    "title": "望而生畏",
+    "promptZh": "考上心仪的大学需要花大力气，这可能会让一些学生望而生畏，然而，对成功的渴望将最终使他们拥有足够的动力。",
+    "cues": [
+      "动词：forbid"
+    ],
+    "stemEn": "Although being admitted to the university one loves requires a lot of efforts, which might ______ for some students, the desire for success will finally get them motivated enough.",
+    "rawZh": "考上心仪的大学需要花大力气，这可能会让一些学生望而生畏，然而，对成功的渴望将最终使他们拥有足够的动力。（动词：forbid）",
+    "answersRaw": "be forbidding / make them flinch"
+  },
+  {
+    "no": 7,
+    "title": "银发经济 / 核心关切",
+    "promptZh": "面对日益严重的老龄化问题，“银发经济”旨在回应老年人核心关切，提升老年人幸福感，并为经济注入新的驱动力。",
+    "cues": [
+      "名词：silver / concern"
+    ],
+    "stemEn": "In the face of an increasingly serious aging issue, the \"______\" is intended to respond to ______ of the elderly, strengthen their sense of happiness, and introduce new driving force into the economy.",
+    "rawZh": "面对日益严重的老龄化问题，“银发经济”旨在回应老年人核心关切，提升老年人幸福感，并为经济注入新的驱动力。（名词：silver / concern）",
+    "answersRaw": "silver economy; the core concerns"
+  },
+  {
+    "no": 8,
+    "title": "直播带货 / 伪劣商品",
+    "promptZh": "直播带货虽然很火，但其带来的诸如伪劣商品和售后服务等问题也不容小觑。",
+    "cues": [
+      "名词： marketing / fake"
+    ],
+    "stemEn": "Despite the tremendous popularity of ______, the problems brought by it such as ______ and inferior products and after-sales services cannot be overlooked lightly.",
+    "rawZh": "直播带货虽然很火，但其带来的诸如伪劣商品和售后服务等问题也不容小觑。（名词： marketing / fake）",
+    "answersRaw": "livestreaming marketing; fake and inferior products"
+  },
+  {
+    "no": 9,
+    "title": "深深依恋",
+    "promptZh": "这部电影制作成本低，既无大牌明星出镜，也无复杂的故事情节，但主人公对故乡深深的依恋之情令观众动容。",
+    "cues": [
+      "名词：attachment"
+    ],
+    "stemEn": "Although this was a low-budget film, with neither famous stars nor complicated storylines, the audience was greatly moved by the main character's ______ to his hometown.",
+    "rawZh": "这部电影制作成本低，既无大牌明星出镜，也无复杂的故事情节，但主人公对故乡深深的依恋之情令观众动容。（名词：attachment）",
+    "answersRaw": "deep sentimental attachment"
+  },
+  {
+    "no": 10,
+    "title": "眼前一亮 / 慕名而来",
+    "promptZh": "这位裁缝从不盲目跟风，他的设计总能让人眼前一亮，虽然他的店铺远离市中心，依然有很多人慕名而来。",
+    "cues": [
+      "动词：catch / draw"
+    ],
+    "stemEn": "The tailor never follows others' steps and the clothes he designs always ______, so many people ______ to his shop though it is far from the downtown.",
+    "rawZh": "这位裁缝从不盲目跟风，他的设计总能让人眼前一亮，虽然他的店铺远离市中心，依然有很多人慕名而来。（动词：catch / draw）",
+    "answersRaw": "catch people's eyes; are drawn"
+  },
+  {
+    "no": 11,
+    "title": "感慨万千",
+    "promptZh": "获得粉丝大量点赞后他感慨万千，回想起创业之初经历的种种磨难，他不禁失声痛哭。",
+    "cues": [
+      "名词：feeling"
+    ],
+    "stemEn": "After receiving a lot of praise from his fans, he was filled with ______ and couldn't help crying when recalling all the hardships he suffered at the beginning of his business startup.",
+    "rawZh": "获得粉丝大量点赞后他感慨万千，回想起创业之初经历的种种磨难，他不禁失声痛哭。（名词：feeling）",
+    "answersRaw": "bitter feelings"
+  },
+  {
+    "no": 12,
+    "title": "指日可待",
+    "promptZh": "这位摄影师工作孜孜不倦，技术又精湛，人们预测他的成名指日可待。",
+    "cues": [
+      "名词：corner"
+    ],
+    "stemEn": "The photographer works so tirelessly and his skills are so good that people predict his fame is ______.",
+    "rawZh": "这位摄影师工作孜孜不倦，技术又精湛，人们预测他的成名指日可待。（名词：corner）",
+    "answersRaw": "just around the corner"
+  },
+  {
+    "no": 13,
+    "title": "受灾地区 / 头等大事",
+    "promptZh": "毫无疑问，我们现在的头等大事就是为受灾地区输送食物及药品物资。",
+    "cues": [
+      "名词：priority / disaster"
+    ],
+    "stemEn": "There is no doubt that our ______ right now is to send food and medical supplies to the ______.",
+    "rawZh": "毫无疑问，我们现在的头等大事就是为受灾地区输送食物及药品物资。（名词：priority / disaster）",
+    "answersRaw": "top priority; disaster-hit area"
+  },
+  {
+    "no": 14,
+    "title": "创新之道 / 历史舞台",
+    "promptZh": "面对网络时代的冲击，实体商店必须寻求创新之道，才能在激烈的竞争中生存，否则将不可避免地退出历史舞台。",
+    "cues": [
+      "名词：way / stage"
+    ],
+    "stemEn": "Faced with the impact of the Internet era, physical stores must seek ______ to survive the intense competition, or they will inevitably withdraw from ______.",
+    "rawZh": "面对网络时代的冲击，实体商店必须寻求创新之道，才能在激烈的竞争中生存，否则将不可避免地退出历史舞台。（名词：way / stage）",
+    "answersRaw": "innovative ways; the historical stage"
+  },
+  {
+    "no": 15,
+    "title": "欣喜若狂",
+    "promptZh": "听到两位宇航员安然无恙返回地球的消息，人们欣喜若狂。",
+    "cues": [
+      "名词：joy"
+    ],
+    "stemEn": "Hearing the news that the astronauts returned to the earth safe and sound, people were ______.",
+    "rawZh": "听到两位宇航员安然无恙返回地球的消息，人们欣喜若狂。（名词：joy）",
+    "answersRaw": "wild with joy"
+  },
+  {
+    "no": 16,
+    "title": "对答如流",
+    "promptZh": "出乎所有人的意料，这个年仅 8 岁的小男孩在竞赛中对答如流，赢得了所有在场观众如雷般的掌声。",
+    "cues": [],
+    "stemEn": "Out of all the people's expectations, the eight-year-old boy answered all the questions ______ in the competition, which won the thunderous applause from all the audience present.",
+    "rawZh": "出乎所有人的意料，这个年仅 8 岁的小男孩在竞赛中对答如流，赢得了所有在场观众如雷般的掌声。",
+    "answersRaw": "with fluency (或 fluently and correctly)"
+  },
+  {
+    "no": 17,
+    "title": "垂涎三尺",
+    "promptZh": "北京烤鸭烤好时，香味让所有外国食客都垂涎三尺了。",
+    "cues": [],
+    "stemEn": "By the time the Peking duck was ready, the smell had made all the foreign diners' ______.",
+    "rawZh": "北京烤鸭烤好时，香味让所有外国食客都垂涎三尺了。",
+    "answersRaw": "mouths water"
+  },
+  {
+    "no": 18,
+    "title": "惊叹不已 / 流连忘返",
+    "promptZh": "外国游客对山顶寺庙中的中国古代艺术作品惊叹不已，流连忘返。",
+    "cues": [],
+    "stemEn": "Foreign tourists ______ at the ancient Chinese art works in the temple at the peak of the mountain, and ______.",
+    "rawZh": "外国游客对山顶寺庙中的中国古代艺术作品惊叹不已，流连忘返。",
+    "answersRaw": "marveled; were reluctant to leave"
+  },
+  {
+    "no": 19,
+    "title": "心无旁骛",
+    "promptZh": "做事业，不是仅仅赚几个钱的问题。要实实在在、心无旁骛地做一个主业。",
+    "cues": [
+      "动词：concentrate"
+    ],
+    "stemEn": "It is not just a matter of making money when we do business. We must ______ doing a major job.",
+    "rawZh": "做事业，不是仅仅赚几个钱的问题。要实实在在、心无旁骛地做一个主业。 （动词：concentrate）",
+    "answersRaw": "concentrate on / focus on"
+  },
+  {
+    "no": 20,
+    "title": "记忆犹新",
+    "promptZh": "我养成了习惯，趁记忆犹新，就把难忘的经历写下来。",
+    "cues": [
+      "动词：remain"
+    ],
+    "stemEn": "I have formed a habit of writing down the unforgettable experiences while they still ______ in my mind.",
+    "rawZh": "我养成了习惯，趁记忆犹新，就把难忘的经历写下来。（动词：remain）",
+    "answersRaw": "remain fresh / stay fresh"
+  },
+  {
+    "no": 21,
+    "title": "人生沉浮",
+    "promptZh": "人生沉浮是人生中遇到的正常阶段，只要我们正确对待这些变化就能顺利渡过。",
+    "cues": [
+      "名词：ups"
+    ],
+    "stemEn": "The ______ of life are a normal stage in our lifetime, and only if we can correctly deal with these changes will we get through them smoothly.",
+    "rawZh": "人生沉浮是人生中遇到的正常阶段，只要我们正确对待这些变化就能顺利渡过。 （名词：ups）",
+    "answersRaw": "ups and downs"
+  },
+  {
+    "no": 22,
+    "title": "广受好评",
+    "promptZh": "这部纪录片自播出第一集后就广受好评。",
+    "cues": [
+      "动词：praise"
+    ],
+    "stemEn": "The documentary ______ since its first episode.",
+    "rawZh": "这部纪录片自播出第一集后就广受好评。（动词：praise）",
+    "answersRaw": "has been widely praised / has received high praise"
+  },
+  {
+    "no": 23,
+    "title": "脚踏实地",
+    "promptZh": "很多医生表情严肃说着难懂的术语，但张医生是个例外。他做事脚踏实地，话语浅显幽默，赢得了公众的认可。",
+    "cues": [
+      "名词：earth"
+    ],
+    "stemEn": "Many doctors speak complicated medical terms with a serious expression, but doctor Zhang is an exception, whose ______ approach and plain and humorous speech have won the public recognition.",
+    "rawZh": "很多医生表情严肃说着难懂的术语，但张医生是个例外。他做事脚踏实地，话语浅显幽默，赢得了公众的认可。（名词：earth）",
+    "answersRaw": "down-to-earth"
+  },
+  {
+    "no": 24,
+    "title": "频频出镜",
+    "promptZh": "这条街乍一看不起眼，但由于在一部叫好的电影中频频出镜，现在已成了游客青睐的景点。",
+    "cues": [
+      "动词：appear"
+    ],
+    "stemEn": "At first glance, the street is nothing special, but it has become a popular tourist attraction thanks to ______ in a well-received movie.",
+    "rawZh": "这条街乍一看不起眼，但由于在一部叫好的电影中频频出镜，现在已成了游客青睐的景点。 （动词：appear）",
+    "answersRaw": "its frequent appearances"
+  },
+  {
+    "no": 25,
+    "title": "格格不入",
+    "promptZh": "如果沉溺于虚拟世界，疏于人际交流，你会感觉与周围的一切格格不入。",
+    "cues": [
+      "名词：place"
+    ],
+    "stemEn": "If you addict yourself to the virtual world and neglect interpersonal communication, you will feel ______ in everything around you.",
+    "rawZh": "如果沉溺于虚拟世界，疏于人际交流，你会感觉与周围的一切格格不入。（名词：place）",
+    "answersRaw": "out of place"
+  },
+  {
+    "no": 26,
+    "title": "即时理解",
+    "promptZh": "配备了高水平的智能系统，这款最新一代的机器人可以即时理解人类意图，并对人类互动做出反应。",
+    "cues": [
+      "动词：understand"
+    ],
+    "stemEn": "Equipped with a high level of intelligent systems, this latest generation of robot can ______ human intentions and react to human interactions.",
+    "rawZh": "配备了高水平的智能系统，这款最新一代的机器人可以即时理解人类意图，并对人类互动做出反应。（动词：understand）",
+    "answersRaw": "instantly understand"
+  },
+  {
+    "no": 27,
+    "title": "历历在目",
+    "promptZh": "看着这些老物件，这个接连失去亲人的老人感觉往事历历在目，不禁潸然泪下。",
+    "cues": [
+      "动词：come"
+    ],
+    "stemEn": "Looking at the old objects, the old man who had lost relatives one after another felt the old memories ______ and couldn't help weeping.",
+    "rawZh": "看着这些老物件，这个接连失去亲人的老人感觉往事历历在目，不禁潸然泪下。 （动词：come）",
+    "answersRaw": "come back"
+  },
+  {
+    "no": 28,
+    "title": "不虚此行",
+    "promptZh": "那座古镇里所有的传统建筑都保存得很好，我觉得不虚此行。",
+    "cues": [
+      "动词：be"
+    ],
+    "stemEn": "I think ______ to visit that ancient town, where all the traditional buildings are well preserved.",
+    "rawZh": "那座古镇里所有的传统建筑都保存得很好，我觉得不虚此行。（动词：be）",
+    "answersRaw": "it is worthwhile / worth the trip"
+  },
+  {
+    "no": 29,
+    "title": "海外代购",
+    "promptZh": "正是因为一些年轻人追求独一无二，所以他们会求助于海外代购来满足个性化的消费需求。",
+    "cues": [
+      "名词：purchase"
+    ],
+    "stemEn": "It is because some young people pursue uniqueness that they turn to ______ agents to satisfy their personalized consumption needs.",
+    "rawZh": "正是因为一些年轻人追求独一无二，所以他们会求助于海外代购来满足个性化的消费需求。 （名词：purchase）",
+    "answersRaw": "overseas purchasing"
+  },
+  {
+    "no": 30,
+    "title": "和谐共生",
+    "promptZh": "池塘边石柱上的精美雕刻体现了人与自然和谐共生的理念。",
+    "cues": [
+      "动词：coexist"
+    ],
+    "stemEn": "The exquisite carvings on the stone posts beside the pond reflect the belief of the ______ of humans and nature.",
+    "rawZh": "池塘边石柱上的精美雕刻体现了人与自然和谐共生的理念。（动词：coexist）",
+    "answersRaw": "harmonious coexistence"
+  },
+  {
+    "no": 31,
+    "title": "大相径庭",
+    "promptZh": "他的所做和他的所说大相径庭。",
+    "cues": [
+      "名词：difference"
+    ],
+    "stemEn": "There are ______ between what he said and what he did.",
+    "rawZh": "他的所做和他的所说大相径庭。（名词：difference）",
+    "answersRaw": "considerable differences"
+  },
+  {
+    "no": 32,
+    "title": "终身学习",
+    "promptZh": "终身学习指的是一种自我驱动的能力提升方式，这种学习关注个人的成长且往往发生在教室之外。",
+    "cues": [
+      "动词：learn"
+    ],
+    "stemEn": "______ refers to a self-initiated form of ability enhancement, which focuses on personal development and tends to occur outside the classroom.",
+    "rawZh": "终身学习指的是一种自我驱动的能力提升方式，这种学习关注个人的成长且往往发生在教室之外。（动词：learn）",
+    "answersRaw": "Lifelong learning"
+  },
+  {
+    "no": 33,
+    "title": "掌声雷动",
+    "promptZh": "比赛结束时，观众席上掌声雷动。",
+    "cues": [
+      "名词：applause"
+    ],
+    "stemEn": "The audience burst into ______ at the end of the competition.",
+    "rawZh": "比赛结束时，观众席上掌声雷动。（名词：applause）",
+    "answersRaw": "thunderous applause"
+  },
+  {
+    "no": 34,
+    "title": "另行通知",
+    "promptZh": "请所有飞往西班牙的乘客继续等候，何时出发另行通知。",
+    "cues": [
+      "名词：notice"
+    ],
+    "stemEn": "All passengers flying to Spain are requested to continue to wait for ______.",
+    "rawZh": "请所有飞往西班牙的乘客继续等候，何时出发另行通知。（名词：notice）",
+    "answersRaw": "further notice"
+  },
+  {
+    "no": 35,
+    "title": "垃圾分类",
+    "promptZh": "我国政府从未对垃圾分类问题那么重视过，相信通过大家齐心协力，我们的居住环境会变得更好。",
+    "cues": [
+      "动词：sort"
+    ],
+    "stemEn": "Never before has the government in our country put such great value on ______, so we believe that our living environment will become better with joint efforts.",
+    "rawZh": "中文：我国政府从未对垃圾分类问题那么重视过，相信通过大家齐心协力，我们的居住环境会变得更好。（动词：sort）",
+    "answersRaw": "waste sorting"
+  },
+  {
+    "no": 36,
+    "title": "购房新军",
+    "promptZh": "让我印象最深的是，单身女性已成购房新军。",
+    "cues": [
+      "动词：buy"
+    ],
+    "stemEn": "What impresses me most is that single women have emerged as ______ for house property.",
+    "rawZh": "中文：让我印象最深的是，单身女性已成购房新军。（动词：buy）",
+    "answersRaw": "new buyers"
+  },
+  {
+    "no": 37,
+    "title": "无人问津",
+    "promptZh": "这款电子产品存在严重的质量问题，几乎无消费者问津。",
+    "cues": [
+      "名词：interest"
+    ],
+    "stemEn": "Serious quality problems exist in the electronic products and few customers show ______ in them.",
+    "rawZh": "中文：这款电子产品存在严重的质量问题，几乎无消费者问津。（名词：interest）",
+    "answersRaw": "interest in them"
+  },
+  {
+    "no": 38,
+    "title": "居家必备",
+    "promptZh": "在室内养一些心仪的绿植既有助于人们放松心情，缓解压力，又能净化空气，可谓居家必备。",
+    "cues": [
+      "名词：must"
+    ],
+    "stemEn": "Keeping some admired green plants indoors can not only help people relax and relieve pressure, but can purify the air, which is said to be ______ at home.",
+    "rawZh": "中文：在室内养一些心仪的绿植既有助于人们放松心情，缓解压力，又能净化空气，可谓居家必备。（名词：must）",
+    "answersRaw": "a must at home"
+  },
+  {
+    "no": 39,
+    "title": "公益活动",
+    "promptZh": "他现在退休已经七、八年了，可他总是闲不住，还在积极参加社会公益活动。",
+    "cues": [
+      "名词： welfare"
+    ],
+    "stemEn": "It has been seven or eight years since he retired, but he is still actively participating in ______.",
+    "rawZh": "中文：他现在退休已经七、八年了，可他总是闲不住，还在积极参加社会公益活动。（名词： welfare）",
+    "answersRaw": "social welfare activities"
+  },
+  {
+    "no": 40,
+    "title": "边陲小镇",
+    "promptZh": "这个被晨雾、悦耳的鸟鸣声和隐约的狗吠声包围的边陲小镇，慢慢地从酣睡中苏醒了。",
+    "cues": [
+      "名词：town"
+    ],
+    "stemEn": "The ______, enveloped in early morning mist, tuneful bird calls and distant barking of dogs, is slowly waking up from a sound sleep.",
+    "rawZh": "中文：这个被晨雾、悦耳的鸟鸣声和隐约的狗吠声包围的边陲小镇，慢慢地从酣睡中苏醒了。 （名词：town）",
+    "answersRaw": "frontier town"
+  },
+  {
+    "no": 41,
+    "title": "工作间隙",
+    "promptZh": "有了这些高科技的休息舱，各国记者们才有机会在工作间隙打个盹。",
+    "cues": [
+      "名词：break"
+    ],
+    "stemEn": "Thanks to the high-tech cabins, journalists from different countries had the chance to take a nap ______.",
+    "rawZh": "中文：有了这些高科技的休息舱，各国记者们才有机会在工作间隙打个盹。（名词：break）",
+    "answersRaw": "during work breaks"
+  },
+  {
+    "no": 42,
+    "title": "课外辅导",
+    "promptZh": "近年来减少中小学生过重的学业负担和课外辅导是公众主要关注的问题。",
+    "cues": [
+      "动词：tutor"
+    ],
+    "stemEn": "In recent years, reducing excessive academic work and ______ for primary and middle school students has been a major issue of public concern.",
+    "rawZh": "中文：近年来减少中小学生过重的学业负担和课外辅导是公众主要关注的问题。 （动词：tutor）",
+    "answersRaw": "off-campus tutoring classes / off-campus tutoring"
+  },
+  {
+    "no": 43,
+    "title": "享誉世界",
+    "promptZh": "传统的苗族服饰，装饰有多彩图案，以其高质量的工艺和独特的设计享誉世界。",
+    "cues": [
+      "名词：world"
+    ],
+    "stemEn": "Traditional Miao clothing, decorated with colorful patterns, is recognized ______ for its high-quality craft and unique design.",
+    "rawZh": "中文：传统的苗族服饰，装饰有多彩图案，以其高质量的工艺和独特的设计享誉世界。（名词：world）",
+    "answersRaw": "all over the world / worldwide"
+  },
+  {
+    "no": 44,
+    "title": "充分发挥",
+    "promptZh": "研究表明，人们极有可能因为自己没有充分发挥出全部潜能而懊悔莫及。",
+    "cues": [
+      "动词： realize"
+    ],
+    "stemEn": "Research shows that people are very likely to feel regretful because they have not ______ their full potential.",
+    "rawZh": "中文：研究表明，人们极有可能因为自己没有充分发挥出全部潜能而懊悔莫及。（动词： realize）",
+    "answersRaw": "fully realized"
+  },
+  {
+    "no": 45,
+    "title": "收获满满",
+    "promptZh": "做任何事情只要坚持不懈，最终定会收获满满。",
+    "cues": [
+      "名词：harvest"
+    ],
+    "stemEn": "As long as we persevere in whatever we do, we are sure to get ______ in the end.",
+    "rawZh": "中文：做任何事情只要坚持不懈，最终定会收获满满。（名词：harvest）",
+    "answersRaw": "a good harvest"
+  },
+  {
+    "no": 46,
+    "title": "信念灯塔",
+    "promptZh": "回到祖国母亲怀抱，她抑制不住内心的激动，说道：“有五星红旗的地方，就有信念的灯塔……”",
+    "cues": [
+      "名词：beacon"
+    ],
+    "stemEn": "Back in the arms of the motherland, she could not contain her excitement and said, \"Where there is a five-star red flag, there is ______.\"",
+    "rawZh": "中文：回到祖国母亲怀抱，她抑制不住内心的激动，说道：“有五星红旗的地方，就有信念的灯塔……”（名词：beacon）",
+    "answersRaw": "a beacon of faith"
+  },
+  {
+    "no": 47,
+    "title": "私人领域 / 精神家园",
+    "promptZh": "那位作家把书房看作私人领域和精神家园，在那里，他可以坐拥书籍之乐。",
+    "cues": [
+      "名词： privacy / spirit"
+    ],
+    "stemEn": "The writer regards his study as his ______ and ______, where he can enjoy the company of books.",
+    "rawZh": "中文：那位作家把书房看作私人领域和精神家园，在那里，他可以坐拥书籍之乐。（名词： privacy / spirit）",
+    "answersRaw": "private territory; spiritual home"
+  },
+  {
+    "no": 48,
+    "title": "文化素质",
+    "promptZh": "采访发现，83%的人认为教师是提高全民文化素质的重要因素，值得尊敬。",
+    "cues": [
+      "名词： quality"
+    ],
+    "stemEn": "The interview found that 83% of the people think that teachers are an important factor to improve ______ of the whole people.",
+    "rawZh": "中文：采访发现，83%的人认为教师是提高全民文化素质的重要因素，值得尊敬。（名词： quality）",
+    "answersRaw": "the cultural quality"
+  },
+  {
+    "no": 49,
+    "title": "家国情怀",
+    "promptZh": "何先生买下这座铜像并捐赠给了国家，不仅彰显其令人钦佩的家国情怀，而且提升了大众保护文物的意识。",
+    "cues": [
+      "动词：devote"
+    ],
+    "stemEn": "Mr. He bought the bronze statue and donated it to the country, which not only demonstrated ______ to family and country but also promoted public consciousness.",
+    "rawZh": "中文：何先生买下这座铜像并捐赠给了国家，不仅彰显其令人钦佩的家国情怀，而且提升了大众保护文物的意识。（动词：devote）",
+    "answersRaw": "his admirable devotion"
+  },
+  {
+    "no": 50,
+    "title": "人生轨迹",
+    "promptZh": "这部新上映的电影刻画的是生活中最微不足道的小事会如何影响我们的人生轨迹。",
+    "cues": [
+      "名词：course"
+    ],
+    "stemEn": "This newly-released movie features how the tiniest incidents in our life can have an impact on ______.",
+    "rawZh": "中文：这部新上映的电影刻画的是生活中最微不足道的小事会如何影响我们的人生轨迹。 （名词：course）",
+    "answersRaw": "the course of our life"
+  },
+  {
+    "no": 51,
+    "title": "一目了然",
+    "promptZh": "我妹妹的课堂笔记一向一目了然，值得学习。",
+    "cues": [
+      "名词：example"
+    ],
+    "stemEn": "My sister's class notes are always clear enough ______.",
+    "rawZh": "中文：我妹妹的课堂笔记一向一目了然，值得学习。（名词：example）",
+    "answersRaw": "to follow as an example"
+  },
+  {
+    "no": 52,
+    "title": "一睹为快",
+    "promptZh": "这部关于四代学生追寻爱情、志趣和梦想的电影如此感人，老老少少都想一睹为快。",
+    "cues": [
+      "动词：expect"
+    ],
+    "stemEn": "So moving is the film about how four generations of students pursue their love, interest and dreams that people of all ages ______.",
+    "rawZh": "中文：这部关于四代学生追寻爱情、志趣和梦想的电影如此感人，老老少少都想一睹为快。 （动词：expect）",
+    "answersRaw": "expect to see it / are eager to see it"
+  },
+  {
+    "no": 53,
+    "title": "单行街道",
+    "promptZh": "交警示意他停车，因为他忽视了单行街道标志。",
+    "cues": [
+      "名词：street"
+    ],
+    "stemEn": "The traffic policeman signaled to him to pull over, because he ignored the ______ sign.",
+    "rawZh": "中文：交警示意他停车，因为他忽视了单行街道标志。（名词：street）",
+    "answersRaw": "one-way street"
+  },
+  {
+    "no": 54,
+    "title": "主题鲜明",
+    "promptZh": "这部电影制作精良，主题鲜明，剧情真挚动人，被人们奉为永久的经典。",
+    "cues": [
+      "动词： distinguish"
+    ],
+    "stemEn": "The well-made film, whose theme is ______, and plot is sincere and moving, is praised as an undying classic.",
+    "rawZh": "中文：这部电影制作精良，主题鲜明，剧情真挚动人，被人们奉为永久的经典。（动词： distinguish）",
+    "answersRaw": "distinct and clear"
+  },
+  {
+    "no": 55,
+    "title": "医疗体系 / 疫情爆发",
+    "promptZh": "从长远角度看，各国间需要加强沟通，完善全球医疗体系，防止类似疫情爆发。",
+    "cues": [
+      "名词：health / break"
+    ],
+    "stemEn": "From a long-term perspective, countries need to strengthen communication, improve ______, and prevent ______ of similar epidemics.",
+    "rawZh": "中文：从长远角度看，各国间需要加强沟通，完善全球医疗体系，防止类似疫情爆发。（名词：health / break）",
+    "answersRaw": "the global healthcare system; the outbreak of similar epidemics"
+  }
+]

@@ -1,0 +1,3782 @@
+[
+  {
+    "id": "life-01",
+    "title": "Clothing & Fashion · 服饰与时尚",
+    "items": [
+      {
+        "zh": "短裤",
+        "en": "shorts"
+      },
+      {
+        "zh": "晚礼服",
+        "en": "evening dress"
+      },
+      {
+        "zh": "女衬衫",
+        "en": "blouse"
+      },
+      {
+        "zh": "制服",
+        "en": "uniform"
+      },
+      {
+        "zh": "纽扣",
+        "en": "button"
+      },
+      {
+        "zh": "牛仔裤",
+        "en": "jeans"
+      },
+      {
+        "zh": "衣领",
+        "en": "collar"
+      },
+      {
+        "zh": "男装",
+        "en": "men's wear"
+      },
+      {
+        "zh": "腰带",
+        "en": "belt"
+      },
+      {
+        "zh": "戒指",
+        "en": "ring"
+      },
+      {
+        "zh": "蝴蝶结",
+        "en": "bow"
+      },
+      {
+        "zh": "长袜",
+        "en": "stocking"
+      },
+      {
+        "zh": "手套",
+        "en": "glove"
+      },
+      {
+        "zh": "领带",
+        "en": "tie"
+      },
+      {
+        "zh": "棉",
+        "en": "cotton"
+      },
+      {
+        "zh": "人造皮革",
+        "en": "man-made/artificial"
+      },
+      {
+        "zh": "羊毛",
+        "en": "wool"
+      },
+      {
+        "zh": "丝绸",
+        "en": "silk"
+      }
+    ]
+  },
+  {
+    "id": "life-02",
+    "title": "Foodstuff · 饮食",
+    "items": [
+      {
+        "zh": "含酒精饮料",
+        "en": "alcoholic drinks"
+      },
+      {
+        "zh": "瓶装水",
+        "en": "bottled water"
+      },
+      {
+        "zh": "热饮",
+        "en": "hot drinks"
+      },
+      {
+        "zh": "绿茶",
+        "en": "green tea"
+      },
+      {
+        "zh": "软饮料",
+        "en": "soft drinks"
+      },
+      {
+        "zh": "红酒",
+        "en": "red wine"
+      },
+      {
+        "zh": "矿泉水",
+        "en": "mineral water"
+      },
+      {
+        "zh": "马铃薯片",
+        "en": "potato chip"
+      },
+      {
+        "zh": "香肠",
+        "en": "sausage"
+      },
+      {
+        "zh": "火鸡",
+        "en": "turkey"
+      },
+      {
+        "zh": "奶油",
+        "en": "cream"
+      },
+      {
+        "zh": "酸奶",
+        "en": "yogurt"
+      },
+      {
+        "zh": "面粉",
+        "en": "flour"
+      },
+      {
+        "zh": "酱汁",
+        "en": "sauce"
+      },
+      {
+        "zh": "胡椒粉",
+        "en": "pepper"
+      },
+      {
+        "zh": "烹饪油",
+        "en": "cooking oil"
+      },
+      {
+        "zh": "咬",
+        "en": "bite"
+      },
+      {
+        "zh": "咀嚼",
+        "en": "chew"
+      },
+      {
+        "zh": "品尝",
+        "en": "taste"
+      },
+      {
+        "zh": "消化",
+        "en": "digest"
+      },
+      {
+        "zh": "吞",
+        "en": "swallow"
+      },
+      {
+        "zh": "纤维",
+        "en": "fiber"
+      },
+      {
+        "zh": "不含脂肪的",
+        "en": "fat-free"
+      },
+      {
+        "zh": "矿物质",
+        "en": "mineral"
+      },
+      {
+        "zh": "蛋白质",
+        "en": "protein"
+      },
+      {
+        "zh": "富含维他命A",
+        "en": "rich in vitamin A"
+      },
+      {
+        "zh": "均衡的膳食",
+        "en": "a well-balanced diet"
+      },
+      {
+        "zh": "顾客",
+        "en": "customer"
+      },
+      {
+        "zh": "主菜",
+        "en": "main course"
+      },
+      {
+        "zh": "开胃菜",
+        "en": "appetiser"
+      },
+      {
+        "zh": "外出用餐",
+        "en": "dine out"
+      },
+      {
+        "zh": "账单",
+        "en": "bill/check"
+      },
+      {
+        "zh": "点餐",
+        "en": "order"
+      },
+      {
+        "zh": "甜点",
+        "en": "dessert"
+      },
+      {
+        "zh": "预留",
+        "en": "reserve (a table)"
+      }
+    ]
+  },
+  {
+    "id": "life-03",
+    "title": "Building & Housing · 建筑与住宅 Ⅰ",
+    "items": [
+      {
+        "zh": "美术馆；画廊",
+        "en": "art gallery"
+      },
+      {
+        "zh": "城堡",
+        "en": "castle"
+      },
+      {
+        "zh": "喷泉",
+        "en": "fountain"
+      },
+      {
+        "zh": "金字塔",
+        "en": "pyramid"
+      },
+      {
+        "zh": "钟楼，钟塔",
+        "en": "clock tower"
+      },
+      {
+        "zh": "体育场",
+        "en": "stadium"
+      },
+      {
+        "zh": "入口处",
+        "en": "entrance"
+      },
+      {
+        "zh": "校园",
+        "en": "campus"
+      },
+      {
+        "zh": "竹子",
+        "en": "bamboo"
+      },
+      {
+        "zh": "混凝土",
+        "en": "concrete"
+      },
+      {
+        "zh": "砖头",
+        "en": "brick"
+      },
+      {
+        "zh": "钢",
+        "en": "steel"
+      },
+      {
+        "zh": "小木屋",
+        "en": "cabin"
+      },
+      {
+        "zh": "阳台",
+        "en": "balcony"
+      },
+      {
+        "zh": "客栈",
+        "en": "inn"
+      },
+      {
+        "zh": "电灯泡",
+        "en": "bulb"
+      },
+      {
+        "zh": "永久住所",
+        "en": "permanent residence"
+      },
+      {
+        "zh": "走廊",
+        "en": "corridor"
+      },
+      {
+        "zh": "宫殿",
+        "en": "palace"
+      },
+      {
+        "zh": "草坪",
+        "en": "lawn"
+      },
+      {
+        "zh": "车库",
+        "en": "garage"
+      },
+      {
+        "zh": "电梯",
+        "en": "lift/elevator"
+      },
+      {
+        "zh": "洗衣房",
+        "en": "laundry room"
+      },
+      {
+        "zh": "小区",
+        "en": "neighbourhood"
+      },
+      {
+        "zh": "储藏室",
+        "en": "storeroom"
+      },
+      {
+        "zh": "插座",
+        "en": "socket"
+      },
+      {
+        "zh": "合约",
+        "en": "contract"
+      },
+      {
+        "zh": "配家具房屋",
+        "en": "furnished room"
+      },
+      {
+        "zh": "朝南",
+        "en": "face south"
+      },
+      {
+        "zh": "出租的房屋",
+        "en": "house for rent/house"
+      },
+      {
+        "zh": "加租",
+        "en": "increase the rent"
+      },
+      {
+        "zh": "变卖财产",
+        "en": "sell off one's property"
+      },
+      {
+        "zh": "空调",
+        "en": "air conditioner"
+      },
+      {
+        "zh": "长沙发",
+        "en": "couch"
+      },
+      {
+        "zh": "地毯",
+        "en": "carpet"
+      },
+      {
+        "zh": "壁炉",
+        "en": "fireplace"
+      },
+      {
+        "zh": "茶几；咖啡桌",
+        "en": "coffee table"
+      },
+      {
+        "zh": "遥控器",
+        "en": "remote control"
+      },
+      {
+        "zh": "闹钟",
+        "en": "alarm clock"
+      },
+      {
+        "zh": "枕头",
+        "en": "pillow"
+      },
+      {
+        "zh": "毯子",
+        "en": "blanket"
+      },
+      {
+        "zh": "被子",
+        "en": "quilt"
+      },
+      {
+        "zh": "首饰盒",
+        "en": "jewellery box"
+      },
+      {
+        "zh": "被单",
+        "en": "sheet"
+      },
+      {
+        "zh": "开瓶器",
+        "en": "bottle opener"
+      },
+      {
+        "zh": "煎锅",
+        "en": "frying pan"
+      },
+      {
+        "zh": "咖啡机",
+        "en": "coffee maker"
+      },
+      {
+        "zh": "煤气灶",
+        "en": "gas cooker"
+      },
+      {
+        "zh": "砧板",
+        "en": "cutting board"
+      },
+      {
+        "zh": "微波炉",
+        "en": "microwave oven"
+      },
+      {
+        "zh": "洗碗机",
+        "en": "dish washer"
+      },
+      {
+        "zh": "水槽",
+        "en": "sink"
+      },
+      {
+        "zh": "排气扇",
+        "en": "exhaust fan"
+      },
+      {
+        "zh": "烧水壶",
+        "en": "teakettle"
+      },
+      {
+        "zh": "冰箱",
+        "en": "fridge/freezer"
+      },
+      {
+        "zh": "烤面包机",
+        "en": "toaster"
+      }
+    ]
+  },
+  {
+    "id": "life-04",
+    "title": "Building & Housing · 建筑与住宅 Ⅱ",
+    "items": [
+      {
+        "zh": "碗",
+        "en": "bowl"
+      },
+      {
+        "zh": "叉子",
+        "en": "fork"
+      },
+      {
+        "zh": "筷子",
+        "en": "chopstick"
+      },
+      {
+        "zh": "勺子",
+        "en": "spoon"
+      },
+      {
+        "zh": "烘焙",
+        "en": "bake"
+      },
+      {
+        "zh": "蒸",
+        "en": "steam"
+      },
+      {
+        "zh": "（煮）沸",
+        "en": "boil"
+      },
+      {
+        "zh": "切片",
+        "en": "slice"
+      },
+      {
+        "zh": "油炸",
+        "en": "fry"
+      },
+      {
+        "zh": "切块",
+        "en": "chop"
+      },
+      {
+        "zh": "烘烤",
+        "en": "roast"
+      },
+      {
+        "zh": "搅拌",
+        "en": "stir"
+      },
+      {
+        "zh": "水池；盆",
+        "en": "basin"
+      },
+      {
+        "zh": "卫生纸；厕纸",
+        "en": "toilet paper"
+      },
+      {
+        "zh": "下水道",
+        "en": "drain"
+      },
+      {
+        "zh": "牙刷",
+        "en": "toothbrush"
+      },
+      {
+        "zh": "水龙头",
+        "en": "tap"
+      },
+      {
+        "zh": "护发素",
+        "en": "hair conditioner"
+      },
+      {
+        "zh": "擦手巾",
+        "en": "hand towel"
+      },
+      {
+        "zh": "吹风机",
+        "en": "hair dryer"
+      },
+      {
+        "zh": "镜子",
+        "en": "mirror"
+      },
+      {
+        "zh": "浴帘",
+        "en": "shower curtain"
+      },
+      {
+        "zh": "水管",
+        "en": "pipe"
+      },
+      {
+        "zh": "香皂",
+        "en": "soap"
+      },
+      {
+        "zh": "换床单",
+        "en": "change the sheets"
+      },
+      {
+        "zh": "铺床",
+        "en": "make the bed"
+      },
+      {
+        "zh": "洗衣服",
+        "en": "do laundry"
+      },
+      {
+        "zh": "擦鞋子",
+        "en": "polish/shine shoes"
+      },
+      {
+        "zh": "给宠物喂食",
+        "en": "feed pets"
+      },
+      {
+        "zh": "扫地",
+        "en": "sweep the floor"
+      },
+      {
+        "zh": "修理家用电器",
+        "en": "fix/repair the broken"
+      },
+      {
+        "zh": "把垃圾拿出去",
+        "en": "take out rubbish"
+      },
+      {
+        "zh": "整理房间",
+        "en": "tidy up the room"
+      },
+      {
+        "zh": "叠衣服",
+        "en": "fold the clothes"
+      },
+      {
+        "zh": "晾衣服",
+        "en": "hang the clothes"
+      },
+      {
+        "zh": "摆放餐具",
+        "en": "lay/set the table"
+      },
+      {
+        "zh": "给植物浇水",
+        "en": "water the plants"
+      },
+      {
+        "zh": "用吸尘器清洁地毯",
+        "en": "vacuum the carpet"
+      },
+      {
+        "zh": "数码照相机",
+        "en": "digital camera"
+      },
+      {
+        "zh": "电子计时器",
+        "en": "electronic timer"
+      },
+      {
+        "zh": "绳子",
+        "en": "rope"
+      },
+      {
+        "zh": "钉子",
+        "en": "nail"
+      },
+      {
+        "zh": "锤子",
+        "en": "hammer"
+      },
+      {
+        "zh": "剪刀",
+        "en": "scissors"
+      },
+      {
+        "zh": "梯子",
+        "en": "ladder"
+      },
+      {
+        "zh": "工具箱",
+        "en": "toolbox"
+      }
+    ]
+  },
+  {
+    "id": "life-05",
+    "title": "Transportation · 交通运输",
+    "items": [
+      {
+        "zh": "救护车",
+        "en": "ambulance"
+      },
+      {
+        "zh": "大卡车",
+        "en": "truck/lorry"
+      },
+      {
+        "zh": "消防车",
+        "en": "fire truck/engine"
+      },
+      {
+        "zh": "渡船",
+        "en": "ferry"
+      },
+      {
+        "zh": "垃圾车",
+        "en": "garbage truck"
+      },
+      {
+        "zh": "跑车",
+        "en": "racing/sports car"
+      },
+      {
+        "zh": "客车",
+        "en": "passenger train"
+      },
+      {
+        "zh": "驾驶执照",
+        "en": "driving licence"
+      },
+      {
+        "zh": "轻轨",
+        "en": "elevated train"
+      },
+      {
+        "zh": "公共交通",
+        "en": "public transportation"
+      },
+      {
+        "zh": "摩托车",
+        "en": "motorbike"
+      },
+      {
+        "zh": "步行",
+        "en": "on foot"
+      },
+      {
+        "zh": "直升机",
+        "en": "helicopter"
+      },
+      {
+        "zh": "骑自行车",
+        "en": "ride a bike"
+      },
+      {
+        "zh": "热气球",
+        "en": "hot balloon"
+      },
+      {
+        "zh": "乘地铁",
+        "en": "take the underground"
+      },
+      {
+        "zh": "车前座",
+        "en": "front seat"
+      },
+      {
+        "zh": "换轮胎",
+        "en": "change a tyre"
+      },
+      {
+        "zh": "喇叭",
+        "en": "horn"
+      },
+      {
+        "zh": "系安全带",
+        "en": "fasten the seat belt"
+      },
+      {
+        "zh": "备用零件",
+        "en": "spare parts"
+      },
+      {
+        "zh": "保养汽车",
+        "en": "maintain a car"
+      },
+      {
+        "zh": "挡风窗",
+        "en": "windscreen"
+      },
+      {
+        "zh": "发动引擎",
+        "en": "start the engine"
+      },
+      {
+        "zh": "登机牌",
+        "en": "boarding pass"
+      },
+      {
+        "zh": "签证",
+        "en": "visa"
+      },
+      {
+        "zh": "经济舱",
+        "en": "economy class"
+      },
+      {
+        "zh": "到达",
+        "en": "arrival"
+      },
+      {
+        "zh": "值机柜台",
+        "en": "check-in counter"
+      },
+      {
+        "zh": "出发",
+        "en": "departure"
+      },
+      {
+        "zh": "国内航班",
+        "en": "domestic flight"
+      },
+      {
+        "zh": "行李申报取消",
+        "en": "luggage claim"
+      },
+      {
+        "zh": "机票",
+        "en": "plane ticket"
+      },
+      {
+        "zh": "延误",
+        "en": "delay"
+      },
+      {
+        "zh": "安检",
+        "en": "security check"
+      },
+      {
+        "zh": "降落",
+        "en": "land"
+      },
+      {
+        "zh": "航站楼",
+        "en": "terminal"
+      },
+      {
+        "zh": "转机",
+        "en": "transfer"
+      },
+      {
+        "zh": "林荫大道",
+        "en": "avenue"
+      },
+      {
+        "zh": "转角",
+        "en": "curve/bend/turn"
+      },
+      {
+        "zh": "公路",
+        "en": "highway"
+      },
+      {
+        "zh": "路障",
+        "en": "road barrier/block/"
+      },
+      {
+        "zh": "人行桥路标",
+        "en": "footbridge"
+      },
+      {
+        "zh": "人行道",
+        "en": "pavement"
+      },
+      {
+        "zh": "速度限制",
+        "en": "speed limit"
+      },
+      {
+        "zh": "人行横道",
+        "en": "zebra crossing"
+      },
+      {
+        "zh": "地下人行道",
+        "en": "underground walkway"
+      },
+      {
+        "zh": "交通管制",
+        "en": "traffic control"
+      },
+      {
+        "zh": "车道",
+        "en": "lane"
+      },
+      {
+        "zh": "交通流量",
+        "en": "traffic flow"
+      },
+      {
+        "zh": "高架",
+        "en": "elevated road"
+      },
+      {
+        "zh": "交通堵塞",
+        "en": "traffic jam"
+      },
+      {
+        "zh": "交通信号",
+        "en": "traffic signal"
+      },
+      {
+        "zh": "单行道",
+        "en": "one-way street"
+      },
+      {
+        "zh": "隧道",
+        "en": "tunnel"
+      }
+    ]
+  },
+  {
+    "id": "life-06",
+    "title": "Entertainment · 娱乐",
+    "items": [
+      {
+        "zh": "标签，商标",
+        "en": "label"
+      },
+      {
+        "zh": "价目表",
+        "en": "price list"
+      },
+      {
+        "zh": "讨价还价",
+        "en": "bargain (with)"
+      },
+      {
+        "zh": "收据",
+        "en": "receipt"
+      },
+      {
+        "zh": "橱窗浏览",
+        "en": "do some window-"
+      },
+      {
+        "zh": "购买",
+        "en": "purchase/buy/shop"
+      },
+      {
+        "zh": "提供打折优惠",
+        "en": "offer a discount"
+      },
+      {
+        "zh": "出售",
+        "en": "for sale"
+      },
+      {
+        "zh": "买到便宜货",
+        "en": "pick up a bargain"
+      },
+      {
+        "zh": "自助游",
+        "en": "independent travel"
+      },
+      {
+        "zh": "住宿",
+        "en": "accommodation"
+      },
+      {
+        "zh": "团队游",
+        "en": "package tour"
+      },
+      {
+        "zh": "旅游小册子",
+        "en": "tour brochure"
+      },
+      {
+        "zh": "观光游",
+        "en": "sightseeing tour"
+      },
+      {
+        "zh": "纪念品",
+        "en": "souvenir"
+      },
+      {
+        "zh": "观光胜地",
+        "en": "tourist attraction/"
+      },
+      {
+        "zh": "．入住旅馆",
+        "en": "check in at a hotel"
+      },
+      {
+        "zh": "打点(行装)",
+        "en": "pack up"
+      },
+      {
+        "zh": "历史古迹",
+        "en": "historical site"
+      },
+      {
+        "zh": "探索大自然",
+        "en": "explore the nature"
+      },
+      {
+        "zh": "自然风光",
+        "en": "natural scenery"
+      },
+      {
+        "zh": "跳远",
+        "en": "long jump"
+      },
+      {
+        "zh": "赛马",
+        "en": "horse racing"
+      },
+      {
+        "zh": "中程跑",
+        "en": "middle distance race"
+      },
+      {
+        "zh": "100米赛跑",
+        "en": "one-hundred-metre"
+      },
+      {
+        "zh": "登山/攀岩",
+        "en": "mountain/rock"
+      },
+      {
+        "zh": "跳伞运动",
+        "en": "skydiving"
+      },
+      {
+        "zh": "划船比赛",
+        "en": "boat/rowing race"
+      },
+      {
+        "zh": "举重",
+        "en": "weight-lifting"
+      },
+      {
+        "zh": "滑雪",
+        "en": "skiing"
+      },
+      {
+        "zh": "观鸟；野鸟观察",
+        "en": "bird watching"
+      },
+      {
+        "zh": "冲浪",
+        "en": "surfing"
+      },
+      {
+        "zh": "放风筝",
+        "en": "kite-flying"
+      },
+      {
+        "zh": "体操",
+        "en": "gymnastics"
+      },
+      {
+        "zh": "编织",
+        "en": "knitting/weaving"
+      },
+      {
+        "zh": "弯曲",
+        "en": "bend"
+      },
+      {
+        "zh": "传",
+        "en": "pass"
+      },
+      {
+        "zh": "慢跑",
+        "en": "jog"
+      },
+      {
+        "zh": "伸展",
+        "en": "stretch"
+      },
+      {
+        "zh": "抓",
+        "en": "catch"
+      },
+      {
+        "zh": "扔",
+        "en": "throw"
+      },
+      {
+        "zh": "淘汰赛",
+        "en": "elimination match"
+      },
+      {
+        "zh": "奖品",
+        "en": "award/prize"
+      },
+      {
+        "zh": "田赛/径赛",
+        "en": "field/track event"
+      },
+      {
+        "zh": "拉拉队队员出局",
+        "en": "cheerleader"
+      },
+      {
+        "zh": "锦标赛",
+        "en": "tournament"
+      },
+      {
+        "zh": "取消资格",
+        "en": "disqualification"
+      },
+      {
+        "zh": "东道主",
+        "en": "host country"
+      },
+      {
+        "zh": "银牌",
+        "en": "silver medal"
+      },
+      {
+        "zh": "开/闭幕式",
+        "en": "opening/closing"
+      },
+      {
+        "zh": "裁判",
+        "en": "judge/referee"
+      },
+      {
+        "zh": "比分",
+        "en": "score"
+      },
+      {
+        "zh": "选手",
+        "en": "contestant/player"
+      },
+      {
+        "zh": "（田径）运动员",
+        "en": "athlete"
+      },
+      {
+        "zh": "热身练习",
+        "en": "warm-up exercises/"
+      },
+      {
+        "zh": "比赛对手",
+        "en": "opponent"
+      },
+      {
+        "zh": "打破纪录者",
+        "en": "record-breaker"
+      },
+      {
+        "zh": "替补队员",
+        "en": "the bench/substitute"
+      }
+    ]
+  },
+  {
+    "id": "life-07",
+    "title": "Jobs & Work · 职业与工作",
+    "items": [
+      {
+        "zh": "会计人员",
+        "en": "accountant"
+      },
+      {
+        "zh": "就业指导",
+        "en": "career guidance"
+      },
+      {
+        "zh": "建筑师",
+        "en": "architect"
+      },
+      {
+        "zh": "就业率",
+        "en": "employment rate"
+      },
+      {
+        "zh": "职员；办事员",
+        "en": "clerk"
+      },
+      {
+        "zh": "推荐信",
+        "en": "letter of"
+      },
+      {
+        "zh": "评论家",
+        "en": "critic"
+      },
+      {
+        "zh": "咨询师",
+        "en": "consultant"
+      },
+      {
+        "zh": "职业经历",
+        "en": "professional histo-"
+      },
+      {
+        "zh": "送货员",
+        "en": "delivery man"
+      },
+      {
+        "zh": "侦探",
+        "en": "detective"
+      },
+      {
+        "zh": "空缺职位",
+        "en": "vacant post/position"
+      },
+      {
+        "zh": "编辑",
+        "en": "editor"
+      },
+      {
+        "zh": "申请工作",
+        "en": "apply for a job"
+      },
+      {
+        "zh": "电器工程师",
+        "en": "electrical engineer"
+      },
+      {
+        "zh": "被任命",
+        "en": "be appointed as"
+      },
+      {
+        "zh": "口译/翻译员",
+        "en": "i"
+      },
+      {
+        "zh": "律师",
+        "en": "lawyer"
+      },
+      {
+        "zh": "警官",
+        "en": "officer"
+      },
+      {
+        "zh": "记者/新闻工作者",
+        "en": "reporter/journalist"
+      },
+      {
+        "zh": "外科医生",
+        "en": "surgeon"
+      },
+      {
+        "zh": "辞职",
+        "en": "quit/resign (from)"
+      },
+      {
+        "zh": "退休",
+        "en": "retire(from)"
+      },
+      {
+        "zh": "同事",
+        "en": "colleague"
+      },
+      {
+        "zh": "同伴",
+        "en": "companion"
+      },
+      {
+        "zh": "同辈，伙伴",
+        "en": "peer"
+      },
+      {
+        "zh": "搭档，合伙者",
+        "en": "partner"
+      },
+      {
+        "zh": "下级",
+        "en": "inferior"
+      },
+      {
+        "zh": "上级",
+        "en": "superior"
+      },
+      {
+        "zh": "夫人;女士",
+        "en": "madam"
+      },
+      {
+        "zh": "先生",
+        "en": "sir"
+      },
+      {
+        "zh": "能手，大师",
+        "en": "master"
+      },
+      {
+        "zh": "老板",
+        "en": "boss"
+      },
+      {
+        "zh": "教授",
+        "en": "professor"
+      },
+      {
+        "zh": "冠军",
+        "en": "champion"
+      },
+      {
+        "zh": "学者",
+        "en": "scholar"
+      }
+    ]
+  },
+  {
+    "id": "life-08",
+    "title": "People & Family · 人与家庭 Ⅰ",
+    "items": [
+      {
+        "zh": "踝关节",
+        "en": "ankle"
+      },
+      {
+        "zh": "心脏",
+        "en": "heart"
+      },
+      {
+        "zh": "瞳孔",
+        "en": "pupil"
+      },
+      {
+        "zh": "小脚趾",
+        "en": "little toe"
+      },
+      {
+        "zh": "肺",
+        "en": "lung"
+      },
+      {
+        "zh": "手指甲",
+        "en": "finger nail"
+      },
+      {
+        "zh": "神经",
+        "en": "nerve"
+      },
+      {
+        "zh": "前额",
+        "en": "forehead"
+      },
+      {
+        "zh": "喉咙",
+        "en": "throat"
+      },
+      {
+        "zh": "手掌",
+        "en": "palm"
+      },
+      {
+        "zh": "大脑",
+        "en": "brain"
+      },
+      {
+        "zh": "腹部",
+        "en": "sense of touch"
+      },
+      {
+        "zh": "味觉",
+        "en": "sense of taste"
+      },
+      {
+        "zh": "辣的",
+        "en": "hot"
+      },
+      {
+        "zh": "视觉",
+        "en": "sense of sight"
+      },
+      {
+        "zh": "嫩的",
+        "en": "tender"
+      },
+      {
+        "zh": "温和的味道",
+        "en": "mild taste"
+      },
+      {
+        "zh": "摸上去像皮革",
+        "en": "feel like leather"
+      },
+      {
+        "zh": "香味",
+        "en": "fragrance"
+      },
+      {
+        "zh": "摸上去粗糙",
+        "en": "feel rough"
+      },
+      {
+        "zh": "淡雅的气味",
+        "en": "delicate smell"
+      },
+      {
+        "zh": "听着响亮",
+        "en": "sound loud"
+      },
+      {
+        "zh": "苦的",
+        "en": "bitter"
+      },
+      {
+        "zh": "注意到",
+        "en": "take notice of/"
+      },
+      {
+        "zh": "小家庭(核心家庭）",
+        "en": "nuclear family"
+      },
+      {
+        "zh": "名",
+        "en": "first/given name"
+      },
+      {
+        "zh": "数代同堂家庭",
+        "en": "extended family"
+      },
+      {
+        "zh": "姓",
+        "en": "last name"
+      },
+      {
+        "zh": "夫或妻的兄弟",
+        "en": "brother-in-law"
+      },
+      {
+        "zh": "离婚的",
+        "en": "divorced"
+      },
+      {
+        "zh": "侄子",
+        "en": "nephew"
+      },
+      {
+        "zh": "订婚的",
+        "en": "engaged"
+      },
+      {
+        "zh": "笔名",
+        "en": "pen name"
+      },
+      {
+        "zh": "已婚的",
+        "en": "married"
+      },
+      {
+        "zh": "全名",
+        "en": "full name"
+      },
+      {
+        "zh": "单身的",
+        "en": "single"
+      },
+      {
+        "zh": "幼儿",
+        "en": "infant"
+      },
+      {
+        "zh": "壮年",
+        "en": "prime"
+      },
+      {
+        "zh": "青少年",
+        "en": "teenager"
+      },
+      {
+        "zh": "较年长者",
+        "en": "senior"
+      },
+      {
+        "zh": "中年的",
+        "en": "middle-aged"
+      },
+      {
+        "zh": "超过十岁",
+        "en": "over the age of 10"
+      },
+      {
+        "zh": "时髦的",
+        "en": "stylish"
+      },
+      {
+        "zh": "一位40多岁的女士",
+        "en": "a lady in her 40s"
+      },
+      {
+        "zh": "扁鼻子",
+        "en": "flat nose"
+      },
+      {
+        "zh": "长相普通的",
+        "en": "ordinary-looking/"
+      },
+      {
+        "zh": "厚嘴唇",
+        "en": "thick lips"
+      },
+      {
+        "zh": "布满皱纹的脸",
+        "en": "wrinkled face"
+      },
+      {
+        "zh": "明亮的眼睛",
+        "en": "bright/shining eyes"
+      },
+      {
+        "zh": "发型",
+        "en": "hairstyle"
+      },
+      {
+        "zh": "中等身高的",
+        "en": "(of) average height"
+      },
+      {
+        "zh": "深陷的眼睛",
+        "en": "deep-set/sunken eyes"
+      },
+      {
+        "zh": "娇嫩的肌肤",
+        "en": "delicate skin"
+      },
+      {
+        "zh": "不整齐的牙齿",
+        "en": "uneven teeth"
+      },
+      {
+        "zh": "体格健美的",
+        "en": "well-built"
+      },
+      {
+        "zh": "头发浓密的",
+        "en": "thick-haired"
+      },
+      {
+        "zh": "衣着讲究的",
+        "en": "well-dressed"
+      },
+      {
+        "zh": "佩戴项链",
+        "en": "wear a necklace"
+      }
+    ]
+  },
+  {
+    "id": "life-09",
+    "title": "People & Family · 人与家庭 Ⅱ",
+    "items": [
+      {
+        "zh": "适应力强的",
+        "en": "adaptable"
+      },
+      {
+        "zh": "可靠的",
+        "en": "reliable"
+      },
+      {
+        "zh": "野心勃勃的",
+        "en": "ambitious"
+      },
+      {
+        "zh": "性情温和的",
+        "en": "sweet-tempered"
+      },
+      {
+        "zh": "好胜的",
+        "en": "competitive"
+      },
+      {
+        "zh": "容忍的",
+        "en": "tolerant"
+      },
+      {
+        "zh": "有能力的，能干的",
+        "en": "capable"
+      },
+      {
+        "zh": "值得信任的热心的",
+        "en": "trustworthy"
+      },
+      {
+        "zh": "谨慎的",
+        "en": "cautious"
+      },
+      {
+        "zh": "有合作精神的",
+        "en": "warm-hearted"
+      },
+      {
+        "zh": "聪明的",
+        "en": "witty"
+      },
+      {
+        "zh": "果断，坚定的",
+        "en": "decisive"
+      },
+      {
+        "zh": "坏脾气的",
+        "en": "bad-tempered"
+      },
+      {
+        "zh": "尽职的",
+        "en": "dutiful"
+      },
+      {
+        "zh": "贪婪的",
+        "en": "greedy"
+      },
+      {
+        "zh": "精力充沛的",
+        "en": "energetic"
+      },
+      {
+        "zh": "犹豫不决的",
+        "en": "hesitant"
+      },
+      {
+        "zh": "诚恳的",
+        "en": "genuine"
+      },
+      {
+        "zh": "无知的",
+        "en": "ignorant"
+      },
+      {
+        "zh": "追求物质的",
+        "en": "materialistic"
+      },
+      {
+        "zh": "吝啬的",
+        "en": "mean"
+      },
+      {
+        "zh": "乐观的",
+        "en": "optimistic"
+      },
+      {
+        "zh": "心胸狭隘的",
+        "en": "narrow-minded"
+      },
+      {
+        "zh": "锲而不舍的",
+        "en": "perseverant/perse-"
+      },
+      {
+        "zh": "顽固的",
+        "en": "stubborn"
+      },
+      {
+        "zh": "厚脸皮的，不知羞耻的",
+        "en": "thick-skinned"
+      },
+      {
+        "zh": "讲道理的",
+        "en": "reasonable"
+      },
+      {
+        "zh": "被逗乐的",
+        "en": "amused"
+      },
+      {
+        "zh": "感到受鼓舞的",
+        "en": "inspired"
+      },
+      {
+        "zh": "欣喜的",
+        "en": "delighted"
+      },
+      {
+        "zh": "如释重负的",
+        "en": "relieved"
+      },
+      {
+        "zh": "热情的",
+        "en": "enthusiastic"
+      },
+      {
+        "zh": "受尊敬的",
+        "en": "respected"
+      },
+      {
+        "zh": "恼怒的",
+        "en": "annoyed"
+      },
+      {
+        "zh": "无助的",
+        "en": "helpless"
+      },
+      {
+        "zh": "受惊吓的",
+        "en": "frightened"
+      },
+      {
+        "zh": "空虚的",
+        "en": "empty"
+      },
+      {
+        "zh": "惭愧的",
+        "en": "ashamed"
+      },
+      {
+        "zh": "感到内疚的",
+        "en": "guilty"
+      },
+      {
+        "zh": "后悔的",
+        "en": "regretful"
+      },
+      {
+        "zh": "孤立的",
+        "en": "isolated"
+      },
+      {
+        "zh": "自卑的",
+        "en": "inferior"
+      },
+      {
+        "zh": "紧张的",
+        "en": "nervous"
+      },
+      {
+        "zh": "痛苦的",
+        "en": "distressed"
+      },
+      {
+        "zh": "沮丧的",
+        "en": "depressed"
+      },
+      {
+        "zh": "孤独的困惑的被忽略的",
+        "en": "1lonely"
+      },
+      {
+        "zh": "恐慌的",
+        "en": "in panic"
+      },
+      {
+        "zh": "同情",
+        "en": "feel pity for"
+      },
+      {
+        "zh": "悲痛",
+        "en": "in sorrow"
+      },
+      {
+        "zh": "关心",
+        "en": "show concern for"
+      },
+      {
+        "zh": "发怒",
+        "en": "lose one's temper"
+      },
+      {
+        "zh": "凝视",
+        "en": "gaze"
+      },
+      {
+        "zh": "颤抖",
+        "en": "tremble"
+      },
+      {
+        "zh": "怒视",
+        "en": "glare"
+      },
+      {
+        "zh": "欢呼，喝彩",
+        "en": "cheer/applaud"
+      },
+      {
+        "zh": "扫视",
+        "en": "glance"
+      },
+      {
+        "zh": "尖叫",
+        "en": "scream"
+      },
+      {
+        "zh": "呜咽",
+        "en": "sob"
+      },
+      {
+        "zh": "争吵",
+        "en": "quarrel"
+      },
+      {
+        "zh": "悲叹、流泪",
+        "en": "weep"
+      },
+      {
+        "zh": "责骂",
+        "en": "scold"
+      },
+      {
+        "zh": "微笑",
+        "en": "smile"
+      },
+      {
+        "zh": "叹气",
+        "en": "sigh"
+      },
+      {
+        "zh": "取笑",
+        "en": "tease"
+      },
+      {
+        "zh": "挠头",
+        "en": "scratch one's head"
+      }
+    ]
+  },
+  {
+    "id": "life-10",
+    "title": "Diseases & Treatment · 疾病与治疗",
+    "items": [
+      {
+        "zh": "胃痛",
+        "en": "stomachache"
+      },
+      {
+        "zh": "喉咙疼",
+        "en": "sore throat"
+      },
+      {
+        "zh": "心跳过快",
+        "en": "fast heart beat"
+      },
+      {
+        "zh": "出血",
+        "en": "bleed"
+      },
+      {
+        "zh": "高血压",
+        "en": "high blood pressure"
+      },
+      {
+        "zh": "昏厥",
+        "en": "faint"
+      },
+      {
+        "zh": "高体温",
+        "en": "high temperature"
+      },
+      {
+        "zh": "打喷嚏",
+        "en": "sneeze"
+      },
+      {
+        "zh": "流鼻涕",
+        "en": "running/runny nose"
+      },
+      {
+        "zh": "出汗",
+        "en": "sweat"
+      },
+      {
+        "zh": "骨折",
+        "en": "broken bone"
+      },
+      {
+        "zh": "癌症",
+        "en": "cancer"
+      },
+      {
+        "zh": "烧伤",
+        "en": "burn"
+      },
+      {
+        "zh": "抑郁症",
+        "en": "depression"
+      },
+      {
+        "zh": "抓痕",
+        "en": "scratch"
+      },
+      {
+        "zh": "心脏病发作",
+        "en": "heart attack"
+      },
+      {
+        "zh": "细菌感染",
+        "en": "bacterial infection"
+      },
+      {
+        "zh": "肺功能衰竭",
+        "en": "lung failure"
+      },
+      {
+        "zh": "流感",
+        "en": "flu"
+      },
+      {
+        "zh": "精神紊乱",
+        "en": "mental disorder"
+      },
+      {
+        "zh": "急诊室",
+        "en": "emergency ward/"
+      },
+      {
+        "zh": "医疗护理",
+        "en": "medical care"
+      },
+      {
+        "zh": "手术室",
+        "en": "operation room"
+      },
+      {
+        "zh": "治疗；治愈",
+        "en": "cure/heal sb. of"
+      },
+      {
+        "zh": "药片",
+        "en": "tablet"
+      },
+      {
+        "zh": "动外科手术",
+        "en": "perform a surgery"
+      },
+      {
+        "zh": "民间疗法",
+        "en": "folk remedy"
+      },
+      {
+        "zh": "痊愈",
+        "en": "recover (from)"
+      },
+      {
+        "zh": "激光治疗",
+        "en": "laser treatment"
+      },
+      {
+        "zh": "存活下来",
+        "en": "survive"
+      }
+    ]
+  },
+  {
+    "id": "life-11",
+    "title": "Creatures & Plants · 动物与植物",
+    "items": [
+      {
+        "zh": "被捕食的动物",
+        "en": "prey"
+      },
+      {
+        "zh": "袋鼠",
+        "en": "kangaroo"
+      },
+      {
+        "zh": "鲸鱼",
+        "en": "whale"
+      },
+      {
+        "zh": "野兽",
+        "en": "beast"
+      },
+      {
+        "zh": "鹰",
+        "en": "eagle"
+      },
+      {
+        "zh": "月展开翅膀",
+        "en": "extend/spread wings"
+      },
+      {
+        "zh": "蝴蝶",
+        "en": "butterfly"
+      },
+      {
+        "zh": "织网",
+        "en": "weave webs"
+      },
+      {
+        "zh": "树枝",
+        "en": "branch"
+      },
+      {
+        "zh": "大蒜",
+        "en": "garlic"
+      },
+      {
+        "zh": "高产作物",
+        "en": "high-yielding crops"
+      },
+      {
+        "zh": "种子",
+        "en": "seed"
+      },
+      {
+        "zh": "谷物",
+        "en": "grain"
+      },
+      {
+        "zh": "果肉",
+        "en": "flesh"
+      },
+      {
+        "zh": "枝条",
+        "en": "stick"
+      },
+      {
+        "zh": "干，茎",
+        "en": "stem"
+      },
+      {
+        "zh": "成熟的水果",
+        "en": "ripe fruit"
+      },
+      {
+        "zh": "开花",
+        "en": "blossom/flower"
+      },
+      {
+        "zh": "凋谢",
+        "en": "fade"
+      },
+      {
+        "zh": "种植",
+        "en": "grow/plant"
+      },
+      {
+        "zh": "腐烂",
+        "en": "rot"
+      },
+      {
+        "zh": "收获",
+        "en": "harvest"
+      },
+      {
+        "zh": "耕作",
+        "en": "cultivate"
+      },
+      {
+        "zh": "采，摘",
+        "en": "pick"
+      }
+    ]
+  },
+  {
+    "id": "life-12",
+    "title": "Nature & Geography · 自然与地理 Ⅰ",
+    "items": [
+      {
+        "zh": "悬崖",
+        "en": "cliff"
+      },
+      {
+        "zh": "岛屿",
+        "en": "island"
+      },
+      {
+        "zh": "山峰",
+        "en": "summit"
+      },
+      {
+        "zh": "海岸",
+        "en": "shore"
+      },
+      {
+        "zh": "山脉",
+        "en": "mountain chain/range"
+      },
+      {
+        "zh": "泉水",
+        "en": "spring"
+      },
+      {
+        "zh": "海湾",
+        "en": "bay"
+      },
+      {
+        "zh": "溪流",
+        "en": "stream"
+      },
+      {
+        "zh": "海滩",
+        "en": "beach"
+      },
+      {
+        "zh": "潮汐",
+        "en": "tide"
+      },
+      {
+        "zh": "海峡",
+        "en": "channel"
+      },
+      {
+        "zh": "漂流",
+        "en": "drift"
+      },
+      {
+        "zh": "涌流，水流",
+        "en": "current"
+      },
+      {
+        "zh": "漂动",
+        "en": "float"
+      },
+      {
+        "zh": "地平线",
+        "en": "horizon"
+      },
+      {
+        "zh": "流动",
+        "en": "flow"
+      },
+      {
+        "zh": "盆地",
+        "en": "basin"
+      },
+      {
+        "zh": "山谷",
+        "en": "valley"
+      },
+      {
+        "zh": "洞穴",
+        "en": "cave"
+      },
+      {
+        "zh": "沙漠",
+        "en": "desert"
+      },
+      {
+        "zh": "丛林",
+        "en": "jungle"
+      },
+      {
+        "zh": "地震",
+        "en": "earthquake"
+      },
+      {
+        "zh": "平原",
+        "en": "plain"
+      },
+      {
+        "zh": "风",
+        "en": "hurricane"
+      },
+      {
+        "zh": "土壤",
+        "en": "soil"
+      },
+      {
+        "zh": "自然灾害",
+        "en": "natural disaster"
+      },
+      {
+        "zh": "行星",
+        "en": "planet"
+      },
+      {
+        "zh": "大气层",
+        "en": "atmosphere"
+      },
+      {
+        "zh": "流星",
+        "en": "shooting star"
+      },
+      {
+        "zh": "火箭",
+        "en": "rocket"
+      },
+      {
+        "zh": "卫星",
+        "en": "satellite"
+      },
+      {
+        "zh": "太空站",
+        "en": "space station"
+      },
+      {
+        "zh": "固体",
+        "en": "solid"
+      },
+      {
+        "zh": "碳",
+        "en": "carbon"
+      },
+      {
+        "zh": "液体",
+        "en": "liquid"
+      },
+      {
+        "zh": "铁",
+        "en": "iron"
+      },
+      {
+        "zh": "气体",
+        "en": "gas"
+      },
+      {
+        "zh": "燃料",
+        "en": "fuel"
+      },
+      {
+        "zh": "水蒸气",
+        "en": "steam/vapour"
+      },
+      {
+        "zh": "煤",
+        "en": "coal"
+      },
+      {
+        "zh": "元素",
+        "en": "element"
+      },
+      {
+        "zh": "汽油",
+        "en": "gas/petrol"
+      },
+      {
+        "zh": "黎明",
+        "en": "dawn"
+      },
+      {
+        "zh": "烈日",
+        "en": "burning sun"
+      },
+      {
+        "zh": "黄昏",
+        "en": "dusk"
+      },
+      {
+        "zh": "震耳的雷声",
+        "en": "deafening thunder"
+      },
+      {
+        "zh": "日出",
+        "en": "sunrise"
+      },
+      {
+        "zh": "闪耀的闪电",
+        "en": "flashing lightning"
+      },
+      {
+        "zh": "潮湿的",
+        "en": "damp/moist/wet"
+      },
+      {
+        "zh": "微风",
+        "en": "gentle breeze"
+      },
+      {
+        "zh": "结霜的，严寒的",
+        "en": "frosty"
+      },
+      {
+        "zh": "大雪",
+        "en": "heavy snow"
+      },
+      {
+        "zh": "阴天的",
+        "en": "overcast"
+      },
+      {
+        "zh": "温和的",
+        "en": "mild"
+      },
+      {
+        "zh": "强风",
+        "en": "strong wind"
+      },
+      {
+        "zh": "浓雾",
+        "en": "thick fog/mist"
+      },
+      {
+        "zh": "乌云",
+        "en": "black clouds"
+      },
+      {
+        "zh": "猛烈的暴风雨",
+        "en": "violent storm"
+      }
+    ]
+  },
+  {
+    "id": "life-13",
+    "title": "Nature & Geography · 自然与地理 Ⅱ",
+    "items": [
+      {
+        "zh": "可再生能源",
+        "en": "renewable energy"
+      },
+      {
+        "zh": "能源消耗",
+        "en": "energy consumption"
+      },
+      {
+        "zh": "回收利用",
+        "en": "recycle"
+      },
+      {
+        "zh": "核能",
+        "en": "atomic/nuclear energy"
+      },
+      {
+        "zh": "扔掉",
+        "en": "throw away"
+      },
+      {
+        "zh": "太阳能",
+        "en": "solar energy/power"
+      },
+      {
+        "zh": "用光",
+        "en": "use up"
+      },
+      {
+        "zh": "石油储备",
+        "en": "oil reserve"
+      },
+      {
+        "zh": "水质量",
+        "en": "water quality"
+      },
+      {
+        "zh": "工业废液",
+        "en": "industrial waste liquid"
+      },
+      {
+        "zh": "噪音污染",
+        "en": "noise pollution"
+      },
+      {
+        "zh": "污染物",
+        "en": "pollutant"
+      },
+      {
+        "zh": "砍伐",
+        "en": "cut down"
+      },
+      {
+        "zh": "受保护的热带雨林",
+        "en": "preserved rainforest"
+      },
+      {
+        "zh": "南极洲",
+        "en": "the Antarctic"
+      },
+      {
+        "zh": "大西洋",
+        "en": "the Atlantic Ocean"
+      },
+      {
+        "zh": "北美洲",
+        "en": "North America"
+      },
+      {
+        "zh": "太平洋",
+        "en": "the Pacific Ocean"
+      },
+      {
+        "zh": "澳大利亚",
+        "en": "Australia"
+      },
+      {
+        "zh": "意大利语",
+        "en": "Italian"
+      },
+      {
+        "zh": "加拿大",
+        "en": "Canada"
+      },
+      {
+        "zh": "俄语",
+        "en": "Russian"
+      },
+      {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      {
+        "zh": "西班牙语",
+        "en": "Spanish"
+      }
+    ]
+  },
+  {
+    "id": "life-14",
+    "title": "Culture & Religion · 文化与宗教",
+    "items": [
+      {
+        "zh": "鞠躬",
+        "en": "bow"
+      },
+      {
+        "zh": "毕业典礼",
+        "en": "graduation ceremony"
+      },
+      {
+        "zh": "拥抱",
+        "en": "hug"
+      },
+      {
+        "zh": "灯笼",
+        "en": "lantern"
+      },
+      {
+        "zh": "握手",
+        "en": "shake hands"
+      },
+      {
+        "zh": "祝酒",
+        "en": "toast"
+      },
+      {
+        "zh": "教堂婚礼",
+        "en": "church wedding"
+      },
+      {
+        "zh": "新郎",
+        "en": "bridegroom"
+      },
+      {
+        "zh": "坟墓",
+        "en": "grave/tomb"
+      },
+      {
+        "zh": "平安夜",
+        "en": "Christmas Eve"
+      },
+      {
+        "zh": "纪念碑",
+        "en": "monument"
+      },
+      {
+        "zh": "端午节",
+        "en": "the Dragon Boat"
+      },
+      {
+        "zh": "遗嘱",
+        "en": "will"
+      },
+      {
+        "zh": "家庭聚会",
+        "en": "family get-together"
+      },
+      {
+        "zh": "感恩节",
+        "en": "Thanksgiving"
+      },
+      {
+        "zh": "烟火表演",
+        "en": "fireworks display"
+      },
+      {
+        "zh": "参加葬礼",
+        "en": "attend a funeral"
+      },
+      {
+        "zh": "基督教徒",
+        "en": "Christian"
+      },
+      {
+        "zh": "圣诞节",
+        "en": "Christmas"
+      },
+      {
+        "zh": "复活节",
+        "en": "Easter"
+      }
+    ]
+  },
+  {
+    "id": "life-15",
+    "title": "Literature & Arts · 文学与艺术",
+    "items": [
+      {
+        "zh": "小说",
+        "en": "fiction"
+      },
+      {
+        "zh": "传记",
+        "en": "biography"
+      },
+      {
+        "zh": "非小说类写实文学",
+        "en": "non-fiction"
+      },
+      {
+        "zh": "情节",
+        "en": "plot"
+      },
+      {
+        "zh": "内容",
+        "en": "content"
+      },
+      {
+        "zh": "戏剧",
+        "en": "drama"
+      },
+      {
+        "zh": "主题",
+        "en": "theme"
+      },
+      {
+        "zh": "散文",
+        "en": "essay"
+      },
+      {
+        "zh": "改编",
+        "en": "adapt"
+      },
+      {
+        "zh": "打草稿",
+        "en": "draft"
+      },
+      {
+        "zh": "神话描绘",
+        "en": "myth"
+      },
+      {
+        "zh": "民间传说",
+        "en": "folk tale"
+      },
+      {
+        "zh": "（长篇）小说",
+        "en": "novel"
+      },
+      {
+        "zh": "出版",
+        "en": "publish"
+      },
+      {
+        "zh": "诗歌",
+        "en": "poetry"
+      },
+      {
+        "zh": "反映",
+        "en": "reflect"
+      },
+      {
+        "zh": "人物",
+        "en": "character"
+      },
+      {
+        "zh": "发布",
+        "en": "release"
+      },
+      {
+        "zh": "惊险片",
+        "en": "adventure film"
+      },
+      {
+        "zh": "电影工作人员",
+        "en": "movie crew"
+      },
+      {
+        "zh": "悲剧",
+        "en": "tragedy (movie)"
+      },
+      {
+        "zh": "男配角",
+        "en": "supporting actor"
+      },
+      {
+        "zh": "纪录片",
+        "en": "documentary"
+      },
+      {
+        "zh": "化妆师",
+        "en": "make-up artist"
+      },
+      {
+        "zh": "恐怖片",
+        "en": "horror movie"
+      },
+      {
+        "zh": "摄影师",
+        "en": "cameraman"
+      },
+      {
+        "zh": "科幻片",
+        "en": "science fiction film"
+      },
+      {
+        "zh": "音响师",
+        "en": "sound engineer"
+      },
+      {
+        "zh": "无声电影",
+        "en": "silent film"
+      },
+      {
+        "zh": "拍摄电影",
+        "en": "cast/shoot a movie"
+      },
+      {
+        "zh": "女主角",
+        "en": "leading actress"
+      },
+      {
+        "zh": "扮演角色",
+        "en": "play a role"
+      },
+      {
+        "zh": "背景音乐",
+        "en": "background music"
+      },
+      {
+        "zh": "合唱团",
+        "en": "choir"
+      },
+      {
+        "zh": "古典音乐",
+        "en": "classic music"
+      },
+      {
+        "zh": "作曲",
+        "en": "composition"
+      },
+      {
+        "zh": "轻音乐",
+        "en": "light music"
+      },
+      {
+        "zh": "音符",
+        "en": "note"
+      },
+      {
+        "zh": "管弦乐",
+        "en": "orchestral music"
+      },
+      {
+        "zh": "节奏",
+        "en": "rhythm"
+      },
+      {
+        "zh": "摇滚乐",
+        "en": "rock and roll"
+      },
+      {
+        "zh": "曲调",
+        "en": "tune"
+      },
+      {
+        "zh": "交响乐",
+        "en": "symphony"
+      },
+      {
+        "zh": "嗓音",
+        "en": "voice"
+      },
+      {
+        "zh": "唱片集",
+        "en": "album"
+      },
+      {
+        "zh": "音量",
+        "en": "volume"
+      },
+      {
+        "zh": "乐队",
+        "en": "band"
+      },
+      {
+        "zh": "小号",
+        "en": "horn"
+      },
+      {
+        "zh": "节拍",
+        "en": "beat"
+      },
+      {
+        "zh": "风琴",
+        "en": "organ"
+      },
+      {
+        "zh": "风景画",
+        "en": "landscape painting"
+      },
+      {
+        "zh": "画笔",
+        "en": "brush"
+      },
+      {
+        "zh": "画框",
+        "en": "frame"
+      },
+      {
+        "zh": "工作室",
+        "en": "studio"
+      },
+      {
+        "zh": "水彩画",
+        "en": "watercolour"
+      },
+      {
+        "zh": "公开展出",
+        "en": "on display/exhibit"
+      },
+      {
+        "zh": "蜡笔画",
+        "en": "crayon drawing"
+      }
+    ]
+  },
+  {
+    "id": "life-16",
+    "title": "MassMedia · 大众传媒",
+    "items": [
+      {
+        "zh": "分类广告",
+        "en": "classified advertise-"
+      },
+      {
+        "zh": "索引",
+        "en": "index"
+      },
+      {
+        "zh": "时评",
+        "en": "commentary on"
+      },
+      {
+        "zh": "页边的空白",
+        "en": "margin"
+      },
+      {
+        "zh": "（报刊的）大字标题",
+        "en": "headline"
+      },
+      {
+        "zh": "选集",
+        "en": "selected works"
+      },
+      {
+        "zh": "社论",
+        "en": "editorial"
+      },
+      {
+        "zh": "版本",
+        "en": "version"
+      },
+      {
+        "zh": "娱乐专栏",
+        "en": "entertainment column"
+      },
+      {
+        "zh": "公告",
+        "en": "public notice"
+      },
+      {
+        "zh": "过刊官方消息",
+        "en": "back issue"
+      },
+      {
+        "zh": "插图",
+        "en": "illustration"
+      },
+      {
+        "zh": "停刊",
+        "en": "suspend publication"
+      },
+      {
+        "zh": "订阅",
+        "en": "subscribe"
+      },
+      {
+        "zh": "限量版",
+        "en": "limited edition"
+      },
+      {
+        "zh": "在线聊天",
+        "en": "online chatting"
+      },
+      {
+        "zh": "(打)长途电话",
+        "en": "(make) a long-dis-"
+      },
+      {
+        "zh": "挂断",
+        "en": "hang up"
+      },
+      {
+        "zh": "．快递",
+        "en": "express delivery"
+      },
+      {
+        "zh": "包裹",
+        "en": "parcel/package"
+      },
+      {
+        "zh": "快信",
+        "en": "express mail"
+      },
+      {
+        "zh": "邮资",
+        "en": "postage"
+      },
+      {
+        "zh": "挂号邮件",
+        "en": "registered mail"
+      },
+      {
+        "zh": "邮戳",
+        "en": "postmark"
+      },
+      {
+        "zh": "垃圾邮件",
+        "en": "junk mail"
+      },
+      {
+        "zh": "邮政",
+        "en": "postal service"
+      },
+      {
+        "zh": "本国邮件",
+        "en": "domestic mail"
+      },
+      {
+        "zh": "收件人",
+        "en": "1"
+      },
+      {
+        "zh": "(航空)特快",
+        "en": "(airmail)"
+      },
+      {
+        "zh": "递送；分发",
+        "en": "deliver"
+      },
+      {
+        "zh": "信封",
+        "en": "envelop"
+      },
+      {
+        "zh": "把…装入信封",
+        "en": "enclose"
+      },
+      {
+        "zh": "信箱",
+        "en": "letter box"
+      },
+      {
+        "zh": "转发",
+        "en": "forward"
+      },
+      {
+        "zh": "便携式的电脑",
+        "en": "laptop"
+      },
+      {
+        "zh": "密码",
+        "en": "password"
+      },
+      {
+        "zh": "电池",
+        "en": "battery"
+      },
+      {
+        "zh": "程序数据库人性化设计",
+        "en": "programme"
+      },
+      {
+        "zh": "硬盘",
+        "en": "1"
+      },
+      {
+        "zh": "病毒",
+        "en": "virus"
+      },
+      {
+        "zh": "记忆芯片",
+        "en": "1"
+      },
+      {
+        "zh": "虚拟现实",
+        "en": "virtual reality"
+      },
+      {
+        "zh": "监视器",
+        "en": "monitor"
+      },
+      {
+        "zh": "软件",
+        "en": "software"
+      },
+      {
+        "zh": "搜索引擎",
+        "en": "search engine"
+      },
+      {
+        "zh": "点击",
+        "en": "click"
+      },
+      {
+        "zh": "触摸屏",
+        "en": "touch screen"
+      },
+      {
+        "zh": "删除",
+        "en": "delete"
+      },
+      {
+        "zh": "人工智能",
+        "en": "artificial intelligence"
+      },
+      {
+        "zh": "输入",
+        "en": "input"
+      },
+      {
+        "zh": "云系统",
+        "en": "clouding system"
+      },
+      {
+        "zh": "打印",
+        "en": "print"
+      },
+      {
+        "zh": "链接",
+        "en": "link"
+      },
+      {
+        "zh": "下载文档",
+        "en": "download a file"
+      }
+    ]
+  },
+  {
+    "id": "life-17",
+    "title": "Education & Teaching · 教育与教学",
+    "items": [
+      {
+        "zh": "幼儿园",
+        "en": "kindergarten"
+      },
+      {
+        "zh": "小学",
+        "en": "elementary school/"
+      },
+      {
+        "zh": "研究所",
+        "en": "institute"
+      },
+      {
+        "zh": "寄宿学校",
+        "en": "boarding school"
+      },
+      {
+        "zh": "中学",
+        "en": "secondary school/"
+      },
+      {
+        "zh": "私立学校",
+        "en": "private school"
+      },
+      {
+        "zh": "男校或女校",
+        "en": "single sex school"
+      },
+      {
+        "zh": "职业学校",
+        "en": "vocational school"
+      },
+      {
+        "zh": "篮球场",
+        "en": "basketball court"
+      },
+      {
+        "zh": "校长",
+        "en": "head teacher/prin-"
+      },
+      {
+        "zh": "自助餐厅",
+        "en": "cafeteria"
+      },
+      {
+        "zh": "医务室",
+        "en": "clinic"
+      },
+      {
+        "zh": "监督人",
+        "en": "supervisor"
+      },
+      {
+        "zh": "寝室",
+        "en": "dormitory"
+      },
+      {
+        "zh": "代课教师",
+        "en": "substitute teacher"
+      },
+      {
+        "zh": "语音室",
+        "en": "language lab"
+      },
+      {
+        "zh": "私人教师",
+        "en": "tutor"
+      },
+      {
+        "zh": "足球场",
+        "en": "soccer field"
+      },
+      {
+        "zh": "文具",
+        "en": "stationery"
+      },
+      {
+        "zh": "教练",
+        "en": "coach"
+      },
+      {
+        "zh": "文件盒",
+        "en": "file box"
+      },
+      {
+        "zh": "讲师",
+        "en": "lecturer"
+      },
+      {
+        "zh": "液体胶水",
+        "en": "liquid glue"
+      },
+      {
+        "zh": "小贴纸",
+        "en": "sticker"
+      },
+      {
+        "zh": "书名",
+        "en": "book title"
+      },
+      {
+        "zh": "罚款",
+        "en": "fine"
+      },
+      {
+        "zh": "到期日",
+        "en": "due date"
+      },
+      {
+        "zh": "召回",
+        "en": "recall"
+      },
+      {
+        "zh": "续借",
+        "en": "renew"
+      },
+      {
+        "zh": "应试人",
+        "en": "candidate"
+      },
+      {
+        "zh": "给试卷评等级",
+        "en": "grade the paper"
+      },
+      {
+        "zh": "成绩报告单",
+        "en": "school report"
+      },
+      {
+        "zh": "考试不及格",
+        "en": "fail the exam"
+      },
+      {
+        "zh": "订正错误",
+        "en": "correct mistakes"
+      },
+      {
+        "zh": "准备考试",
+        "en": "prepare for an exam"
+      },
+      {
+        "zh": "给予反馈",
+        "en": "give feedback"
+      },
+      {
+        "zh": "参加考试",
+        "en": "take an exam"
+      },
+      {
+        "zh": "主修科目",
+        "en": "major"
+      },
+      {
+        "zh": "毕业证书",
+        "en": "diploma"
+      },
+      {
+        "zh": "接受入学",
+        "en": "admit"
+      },
+      {
+        "zh": "招收，注册",
+        "en": "enrol"
+      },
+      {
+        "zh": "学分",
+        "en": "credit"
+      },
+      {
+        "zh": "讲授，教导",
+        "en": "instruct"
+      },
+      {
+        "zh": "证书",
+        "en": "certificate"
+      },
+      {
+        "zh": "代数",
+        "en": "algebra"
+      },
+      {
+        "zh": "人文学科",
+        "en": "humanity"
+      },
+      {
+        "zh": "工程学",
+        "en": "engineering"
+      },
+      {
+        "zh": "医学",
+        "en": "medicine"
+      },
+      {
+        "zh": "美术",
+        "en": "fine arts"
+      },
+      {
+        "zh": "哲学",
+        "en": "philosophy"
+      },
+      {
+        "zh": "几何学",
+        "en": "geometry"
+      },
+      {
+        "zh": "政治学科",
+        "en": "politics"
+      },
+      {
+        "zh": "劳技",
+        "en": "handcraft"
+      },
+      {
+        "zh": "心理学",
+        "en": "psychology"
+      },
+      {
+        "zh": "细胞",
+        "en": "cell"
+      },
+      {
+        "zh": "食物链",
+        "en": "food chain"
+      },
+      {
+        "zh": "进化",
+        "en": "evolution"
+      },
+      {
+        "zh": "种类",
+        "en": "variety/species"
+      },
+      {
+        "zh": "(物种的)灭绝",
+        "en": "extinction"
+      },
+      {
+        "zh": "繁殖，产仔",
+        "en": "breed"
+      },
+      {
+        "zh": "电",
+        "en": "electricity"
+      },
+      {
+        "zh": "光速",
+        "en": "speed of light"
+      },
+      {
+        "zh": "充电",
+        "en": "charge"
+      },
+      {
+        "zh": "力",
+        "en": "force"
+      },
+      {
+        "zh": "电路",
+        "en": "circuit"
+      },
+      {
+        "zh": "(压)力，压强",
+        "en": "pressure"
+      },
+      {
+        "zh": "电阻",
+        "en": "resistance"
+      },
+      {
+        "zh": "地心引力",
+        "en": "gravity"
+      },
+      {
+        "zh": "焦点",
+        "en": "focus"
+      },
+      {
+        "zh": "热流",
+        "en": "heat flow"
+      },
+      {
+        "zh": "媒介",
+        "en": "medium"
+      },
+      {
+        "zh": "相对论",
+        "en": "theory of relativity"
+      },
+      {
+        "zh": "射线",
+        "en": "ray"
+      },
+      {
+        "zh": "核反应",
+        "en": "nuclear reaction"
+      },
+      {
+        "zh": "反射(光)",
+        "en": "reflection"
+      },
+      {
+        "zh": "辐射",
+        "en": "radiation"
+      },
+      {
+        "zh": "加",
+        "en": "addition"
+      },
+      {
+        "zh": "百分比",
+        "en": "percentage"
+      },
+      {
+        "zh": "平行线",
+        "en": "parallel"
+      },
+      {
+        "zh": "角度",
+        "en": "angle"
+      },
+      {
+        "zh": "计算",
+        "en": "calculation"
+      },
+      {
+        "zh": "比例",
+        "en": "proportion"
+      },
+      {
+        "zh": "曲线",
+        "en": "curve"
+      },
+      {
+        "zh": "总和",
+        "en": "sum"
+      },
+      {
+        "zh": "奇数",
+        "en": "odd numbers"
+      },
+      {
+        "zh": "除",
+        "en": "division"
+      },
+      {
+        "zh": "距离",
+        "en": "distance"
+      },
+      {
+        "zh": "公斤",
+        "en": "kilogram"
+      },
+      {
+        "zh": "容积",
+        "en": "volume"
+      },
+      {
+        "zh": "厘米",
+        "en": "centimetre"
+      },
+      {
+        "zh": "长度",
+        "en": "length"
+      },
+      {
+        "zh": "公升",
+        "en": "litre"
+      },
+      {
+        "zh": "面积",
+        "en": "area"
+      },
+      {
+        "zh": "平方米",
+        "en": "square metre"
+      },
+      {
+        "zh": "一串钥匙",
+        "en": "a bunch of keys"
+      },
+      {
+        "zh": "一滴血",
+        "en": "a drop of blood"
+      },
+      {
+        "zh": "一卷胶卷",
+        "en": "a roll of film"
+      },
+      {
+        "zh": "—份新鲜水果",
+        "en": "a portion of fresh"
+      },
+      {
+        "zh": "—块木头",
+        "en": "a block of wood"
+      },
+      {
+        "zh": "一堆雪",
+        "en": "a pile of snow"
+      },
+      {
+        "zh": "圆形",
+        "en": "circle"
+      },
+      {
+        "zh": "立方体",
+        "en": "cube"
+      },
+      {
+        "zh": "长方形",
+        "en": "rectangle"
+      },
+      {
+        "zh": "图表",
+        "en": "chart/diagram"
+      },
+      {
+        "zh": "三角形",
+        "en": "triangle"
+      },
+      {
+        "zh": "饼图",
+        "en": "pie chart"
+      },
+      {
+        "zh": "口音",
+        "en": "accent"
+      },
+      {
+        "zh": "演讲",
+        "en": "speech"
+      },
+      {
+        "zh": "谚语",
+        "en": "proverb"
+      },
+      {
+        "zh": "模仿",
+        "en": "imitate"
+      },
+      {
+        "zh": "背诵",
+        "en": "recite"
+      },
+      {
+        "zh": "表达",
+        "en": "expression"
+      }
+    ]
+  },
+  {
+    "id": "life-18",
+    "title": "Politics & Economics · 政治与经济",
+    "items": [
+      {
+        "zh": "民主政体",
+        "en": "democracy"
+      },
+      {
+        "zh": "联邦国家",
+        "en": "federal state"
+      },
+      {
+        "zh": "朝代",
+        "en": "dynasty"
+      },
+      {
+        "zh": "共和国",
+        "en": "republic"
+      },
+      {
+        "zh": "帝国",
+        "en": "empire"
+      },
+      {
+        "zh": "政党",
+        "en": "party"
+      },
+      {
+        "zh": "代表",
+        "en": "representative"
+      },
+      {
+        "zh": "少数",
+        "en": "minority"
+      },
+      {
+        "zh": "竞选活动",
+        "en": "election campaign"
+      },
+      {
+        "zh": "提名",
+        "en": "nominate"
+      },
+      {
+        "zh": "合法手续",
+        "en": "legal procedure"
+      },
+      {
+        "zh": "投票",
+        "en": "vote"
+      },
+      {
+        "zh": "移民",
+        "en": "immigrant"
+      },
+      {
+        "zh": "国籍",
+        "en": "nationality"
+      },
+      {
+        "zh": "居民",
+        "en": "resident"
+      },
+      {
+        "zh": "出生证",
+        "en": "birth certificate"
+      },
+      {
+        "zh": "难民",
+        "en": "refugee"
+      },
+      {
+        "zh": "公民身份证",
+        "en": "identification card"
+      },
+      {
+        "zh": "局，处",
+        "en": "bureau"
+      },
+      {
+        "zh": "国家元首",
+        "en": "head of state"
+      },
+      {
+        "zh": "委员会",
+        "en": "committee"
+      },
+      {
+        "zh": "市长",
+        "en": "mayor"
+      },
+      {
+        "zh": "部门，科",
+        "en": "department"
+      },
+      {
+        "zh": "部长",
+        "en": "minister"
+      },
+      {
+        "zh": "联盟",
+        "en": "league/union"
+      },
+      {
+        "zh": "官阶",
+        "en": "(official) rank"
+      },
+      {
+        "zh": "当局，官方",
+        "en": "authorities"
+      },
+      {
+        "zh": "改革",
+        "en": "reform"
+      },
+      {
+        "zh": "示威游行",
+        "en": "demonstration"
+      },
+      {
+        "zh": "革命",
+        "en": "revolution"
+      },
+      {
+        "zh": "中立的立场",
+        "en": "neutral position"
+      },
+      {
+        "zh": "领土",
+        "en": "territory"
+      },
+      {
+        "zh": "开放政策",
+        "en": "open policy"
+      },
+      {
+        "zh": "恐怖袭击",
+        "en": "terror attack"
+      },
+      {
+        "zh": "商务谈判",
+        "en": "business negotiation"
+      },
+      {
+        "zh": "公司",
+        "en": "firm/company/"
+      },
+      {
+        "zh": "市场经济",
+        "en": "market economy"
+      },
+      {
+        "zh": "金融危机",
+        "en": "financial crisis"
+      },
+      {
+        "zh": "进出口",
+        "en": "import and export"
+      },
+      {
+        "zh": "经济增长",
+        "en": "economic growth"
+      },
+      {
+        "zh": "国债",
+        "en": "national debt"
+      },
+      {
+        "zh": "经济复苏",
+        "en": "economic recovery"
+      },
+      {
+        "zh": "海外投资",
+        "en": "overseas investment"
+      },
+      {
+        "zh": "供求",
+        "en": "supply and demand"
+      },
+      {
+        "zh": "银行贷款",
+        "en": "bank loan"
+      },
+      {
+        "zh": "存钱",
+        "en": "deposit money"
+      },
+      {
+        "zh": "信用卡",
+        "en": "credit card"
+      },
+      {
+        "zh": "取钱",
+        "en": "draw/withdraw"
+      },
+      {
+        "zh": "利率",
+        "en": "interest rate"
+      },
+      {
+        "zh": "纸币",
+        "en": "note"
+      },
+      {
+        "zh": "开户",
+        "en": "open an account"
+      },
+      {
+        "zh": "支票支付",
+        "en": "by check"
+      },
+      {
+        "zh": "转账",
+        "en": "transfer money"
+      },
+      {
+        "zh": "津贴；零用钱",
+        "en": "allowance"
+      },
+      {
+        "zh": "奖金",
+        "en": "bonus"
+      },
+      {
+        "zh": "退休金，养老金",
+        "en": "pension"
+      },
+      {
+        "zh": "预算",
+        "en": "budget"
+      },
+      {
+        "zh": "租金",
+        "en": "rental"
+      },
+      {
+        "zh": "费用",
+        "en": "fee"
+      },
+      {
+        "zh": "工资",
+        "en": "salary/wages/pay"
+      }
+    ]
+  },
+  {
+    "id": "life-19",
+    "title": "Military · 军事",
+    "items": [
+      {
+        "zh": "原子弹",
+        "en": "atomic bomb"
+      },
+      {
+        "zh": "火药",
+        "en": "powder"
+      },
+      {
+        "zh": "化学武器",
+        "en": "chemical weapons"
+      },
+      {
+        "zh": "催泪瓦斯",
+        "en": "tear gas"
+      },
+      {
+        "zh": "炸药",
+        "en": "explosive"
+      },
+      {
+        "zh": "大规模杀伤性武器",
+        "en": "weapons of massive"
+      },
+      {
+        "zh": "防毒面具",
+        "en": "gas mask"
+      },
+      {
+        "zh": "空军",
+        "en": "air force"
+      },
+      {
+        "zh": "海军",
+        "en": "navy"
+      },
+      {
+        "zh": "陆军",
+        "en": "ground force"
+      },
+      {
+        "zh": "部队",
+        "en": "troop"
+      },
+      {
+        "zh": "防空演习",
+        "en": "air defence drill"
+      },
+      {
+        "zh": "进攻",
+        "en": "attack"
+      },
+      {
+        "zh": "战役",
+        "en": "battle/campaign"
+      },
+      {
+        "zh": "击败",
+        "en": "defeat"
+      },
+      {
+        "zh": "冲突/斗争",
+        "en": "conflict/struggle"
+      },
+      {
+        "zh": "保卫，防御",
+        "en": "defend/guard"
+      },
+      {
+        "zh": "战俘",
+        "en": "prisoner of war"
+      },
+      {
+        "zh": "使爆炸",
+        "en": "explode"
+      },
+      {
+        "zh": "胜利",
+        "en": "triumph/victory"
+      },
+      {
+        "zh": "服役",
+        "en": "serve"
+      }
+    ]
+  },
+  {
+    "id": "life-20",
+    "title": "Crimes & Law · 罪行与法律",
+    "items": [
+      {
+        "zh": "强行闯入",
+        "en": "break in"
+      },
+      {
+        "zh": "入店行窃",
+        "en": "shoplifting"
+      },
+      {
+        "zh": "酒驾",
+        "en": "drunk driving"
+      },
+      {
+        "zh": "偷窃",
+        "en": "theft"
+      },
+      {
+        "zh": "超速",
+        "en": "speeding"
+      },
+      {
+        "zh": "欺诈",
+        "en": "trickery"
+      },
+      {
+        "zh": "犯罪团伙",
+        "en": "gang"
+      },
+      {
+        "zh": "抢劫犯",
+        "en": "robber"
+      },
+      {
+        "zh": "谋杀犯",
+        "en": "murderer"
+      },
+      {
+        "zh": "嫌疑犯",
+        "en": "suspect"
+      },
+      {
+        "zh": "囚犯",
+        "en": "prisoner"
+      },
+      {
+        "zh": "通缉犯",
+        "en": "wanted person"
+      },
+      {
+        "zh": "原告",
+        "en": "accuser"
+      },
+      {
+        "zh": "陪审团",
+        "en": "jury"
+      },
+      {
+        "zh": "案件",
+        "en": "case"
+      },
+      {
+        "zh": "有罪的",
+        "en": "guilty"
+      },
+      {
+        "zh": "证据",
+        "en": "evidence/proof"
+      },
+      {
+        "zh": "无罪的",
+        "en": "innocent"
+      },
+      {
+        "zh": "交叉盘问",
+        "en": "cross-examination"
+      },
+      {
+        "zh": "司法；公正",
+        "en": "justice"
+      },
+      {
+        "zh": "辩护",
+        "en": "defend"
+      },
+      {
+        "zh": "指控",
+        "en": "accuse sb (of)/"
+      },
+      {
+        "zh": "赦免",
+        "en": "pardon"
+      },
+      {
+        "zh": "审问",
+        "en": "question"
+      },
+      {
+        "zh": "上诉",
+        "en": "appeal"
+      },
+      {
+        "zh": "判决",
+        "en": "sentence"
+      },
+      {
+        "zh": "逮捕",
+        "en": "arrest"
+      },
+      {
+        "zh": "胜诉",
+        "en": "win a suit"
+      }
+    ]
+  }
+]

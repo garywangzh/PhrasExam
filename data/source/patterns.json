@@ -1,0 +1,1055 @@
+[
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 1,
+    "title": "as引导时间状语从句（随着……)",
+    "body": "As spring warms the earth, all the flowers blossomed.",
+    "id": "PATTERN-AN-01"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 2,
+    "title": "as引导非限定性定语从句（正如）",
+    "body": "As is introduced in the booklet, the drivers here share the habit of politely giving way to the pedestrians.",
+    "id": "PATTERN-AN-02"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 3,
+    "title": "祈使句+and/or+结果句",
+    "body": "结构：祈使句+and+主语+will..\nWork harder and you will enter the university you have always been dreaming of.\nWork harder, or you will miss great opportunities.",
+    "id": "PATTERN-AN-03"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 4,
+    "title": "be against/go against 与背道而驰",
+    "body": "What he does goes against the convention.",
+    "id": "PATTERN-AN-04"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 5,
+    "title": "as long as只要……",
+    "body": "As long as you work hard, success will be on the way.",
+    "id": "PATTERN-AN-05"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 6,
+    "title": "It is generally acknowledged that...大家普遍承认/普遍认为…",
+    "body": "It is generally acknowledged that regular exercise contributes to both physical and mental well-being.",
+    "id": "PATTERN-AN-06"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "A",
+    "number": 7,
+    "title": "have no alternative but to do ….别无选择只能……",
+    "body": "I'm afraid I have no alternative but to ask you to leave.",
+    "id": "PATTERN-AN-07"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "B",
+    "number": 1,
+    "title": "before的考查句型",
+    "body": "①It was/wasn't+时间段 +before+从句（过了多久才…./没过多久就…)\nIt was many years before the secret was finally revealed.\nIt wasn't long before she knew the truth.\n②Itwill/won'tbe+时间段+before+从句（要过多久/不久后就会·)\nIt will be at least a decade before the scientist can make a breakthrough.\nIt won't be long before we meet again.\n③还没来得及..就...\nHe hung up in a hurry before I could remind him to keep the secret.\n④ 主句+before+从句(.就.….；趁.还未...)\nThe children had fallen asleep before the performance ended. Compliment those you love before it is too late.",
+    "id": "PATTERN-AN-08"
+  },
+  {
+    "set": "an",
+    "page": 1,
+    "letter": "B",
+    "number": 2,
+    "title": "by the time …..",
+    "body": "By the time I came home, my aunt had already left for Beijing.\nBy the time this letter reaches you, I will have already left the country.",
+    "id": "PATTERN-AN-09"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "C",
+    "number": 1,
+    "title": "cannot..too...(再...也不为过)",
+    "body": "When you drive, you cannot be too careful.",
+    "id": "PATTERN-AN-10"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "C",
+    "number": 2,
+    "title": "Chances are that …..(很可能...)",
+    "body": "Chances are that he will recover in a week if he receives timely treatment.",
+    "id": "PATTERN-AN-11"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "D",
+    "number": 1,
+    "title": "despite引导让步（介词短语）",
+    "body": "结构：Despite +名词/动名词短语或Despite the fact that..，主句…\nDespite many difficulties, we will do our best to carry out our plan.\nDespite being given a second chance, he still failed to finish the task.\nDespite the fact that there are many difficulties, we will do our best.",
+    "id": "PATTERN-AN-12"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "D",
+    "number": 2,
+    "title": "Do+动词原形（强调祈使）",
+    "body": "Do cover your mouth and nose with tissues when sneezin",
+    "id": "PATTERN-AN-13"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "D",
+    "number": 3,
+    "title": "Itdawned onsbthat..（某人明白某事）",
+    "body": "It gradually dawned on him that he had been fooled.",
+    "id": "PATTERN-AN-14"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "D",
+    "number": 4,
+    "title": "There is no denying that ...（不可否认）",
+    "body": "There's no denying that this is an important event.",
+    "id": "PATTERN-AN-15"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "D",
+    "number": 5,
+    "title": "There is no doubt that ...(毫无疑问）",
+    "body": "There's no doubt that one day a cure will be found.",
+    "id": "PATTERN-AN-16"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "E",
+    "number": 1,
+    "title": "either .….or …..(要么...要么...)",
+    "body": "The beginning of your essay doesn't agree with the ending; either rewrite the ending or delete it.",
+    "id": "PATTERN-AN-17"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "E",
+    "number": 2,
+    "title": "even if/though让步状语从句",
+    "body": "Even if he apologizes to me, I will never forgive him for being rude.",
+    "id": "PATTERN-AN-18"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "F",
+    "number": 1,
+    "title": "for fear that/for fear of（唯恐，以防）",
+    "body": "① for fear of +动名词\nHe went into the room on tiptoe for fear of waking up the sleeping child.\n② for fear that +从句\nHe went into the room on tiptoe for fear that he would wake up the sleeping child.",
+    "id": "PATTERN-AN-19"
+  },
+  {
+    "set": "an",
+    "page": 2,
+    "letter": "F",
+    "number": 2,
+    "title": "sth fall on sb / It falls on sb to do sth / It falls on sb that ...",
+    "body": "I'm afraid that it falls on me to deliver the bad news.",
+    "id": "PATTERN-AN-20"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "G&H",
+    "number": 1,
+    "title": "take sth for granted 或者 take it for granted that …..(把……视为理所应当)",
+    "body": "Sorry, I have taken it for granted you have read this book.\nIt finally dawned on him that he had always taken parents' love for granted",
+    "id": "PATTERN-AN-21"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "G&H",
+    "number": 2,
+    "title": "hardly ….. w hen …..(一.…..就...)",
+    "body": "He had hardly arrived home when his wife started complaining.",
+    "id": "PATTERN-AN-22"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "G&H",
+    "number": 3,
+    "title": "however引导让步",
+    "body": "结构：However+形容词/副词+主语+谓语\nHowever hard we work, we cannot solve so many problems within two weeks.\nHowever much money you have, it can't compare with a healthy body.",
+    "id": "PATTERN-AN-23"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "G&H",
+    "number": 4,
+    "title": "How+adj.+主语+谓语（感叹句）",
+    "body": "How different the soldier is, compared with what he was like back in school!",
+    "id": "PATTERN-AN-24"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "I",
+    "number": 1,
+    "title": "it作形式主语",
+    "body": "It is considerate of you to turn down the radio. (It + adj. + of sb. + to do)\nIt is estimated that more than 50 million people have been infected.\nIt is claimed that humor not only affects patients' moods..\nIt is generally believed/considered/acknowledged that smoking does harm to health.\nIt is obvious that he is unwilling to do as he is asked to.\nIt is no use filling your mind with knowledge. (It is no use doing .. .)\nIt is no wonder that he fell ill last night; he drank so much. (It is no wonder that .. .)\nIt is hard to believe that the millionaire lived an extremely simple life. (It is hard to believe that)\nIt suddenly/gradually dawned on him that she had been lying all this time. (It dawned on sb that ...)\nIt is taken for granted that the son should support the parents. (It is taken for granted that ...)\nIt never occurred to him that John would make such a mistake. (It occurred to sb that . .)\nIt remains to be seen whether they will enjoy the trip. (It remains to be seen whether . ..)\nIt goes without saying that the earth goes around the sun. (It goes without saying that ...)\nIt seems/appears that something unexpected has happened to their family. (It seems that)\nIt happened that the boss was not available when she called. (It happened that ...)\nIt is the first time that he has been to Shanghai. (It is +第几次+ that +完成时)",
+    "id": "PATTERN-AN-25"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "I",
+    "number": 2,
+    "title": "it作形式宾语",
+    "body": "I find it hard to cooperate with those who always stick to their own opinions.\nThe Internet makes it possible for us to travel around the world without leaving home.\nThe school makes it a rule not to bring cellphones to the campus.\nStorage boxes make it easy to keep things organized.\nHe took it for granted that she would love him forever.",
+    "id": "PATTERN-AN-26"
+  },
+  {
+    "set": "an",
+    "page": 3,
+    "letter": "I",
+    "number": 3,
+    "title": "Itwas..that...（强调句）（只需理解）",
+    "body": "It was because of his carelessness that he failed in the exam.\nWhat was it that motivated Xiao Wang to learn electronic engineering? (强调疑问句)\nWhat was it that resulted in his failure in the exam?",
+    "id": "PATTERN-AN-27"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "I",
+    "number": 4,
+    "title": "in case /in case of(以防，万一)",
+    "body": "①in case +从句\nYou'd better take more warm clothes with you in case you get a cold.\n②in case of+名词短语\nIn case of bad weather, the wedding will be held indoors.",
+    "id": "PATTERN-AN-28"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "I",
+    "number": 5,
+    "title": "inorderthat（目的状语从句）",
+    "body": "Teachers should listen to students more attentively in order that they can meet their needs better.",
+    "id": "PATTERN-AN-29"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "I",
+    "number": 6,
+    "title": "in order for sb. to do（为了让某人...)",
+    "body": "In order for his mum to have a good rest, Xiao Wang cleaned up the sink.",
+    "id": "PATTERN-AN-30"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "I",
+    "number": 7,
+    "title": "insteadof（而不是）",
+    "body": "Instead of complaining about the failure, they trained even harder.",
+    "id": "PATTERN-AN-31"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "L",
+    "number": 0,
+    "title": "be likely to do ... / It is likely that ...",
+    "body": "It is likely that she will recover soon.",
+    "id": "PATTERN-AN-32"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "M",
+    "number": 1,
+    "title": "The moment / The instant + 从句(一...就...)",
+    "body": "The moment / The instant he stepped on the foreign land, Li Hua realized she missed the family.",
+    "id": "PATTERN-AN-33"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "M",
+    "number": 2,
+    "title": "the more ….the more ….(越…..越.)",
+    "body": "The calmer you are in the exam, the fewer mistakes you will make.",
+    "id": "PATTERN-AN-34"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "M",
+    "number": 3,
+    "title": "What matters is that ...",
+    "body": "（重要的是）\nWhat matters is that the method actually works.",
+    "id": "PATTERN-AN-35"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "N",
+    "number": 1,
+    "title": "nosooner ….than ….(一..就.)",
+    "body": "I had no sooner met Mary than I showed her that article.",
+    "id": "PATTERN-AN-36"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "N",
+    "number": 2,
+    "title": "nowthat（既然）",
+    "body": "Now that you have made such a serious mistake, it's no use finding excuses.",
+    "id": "PATTERN-AN-37"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "N",
+    "number": 3,
+    "title": "neither ... nor …..",
+    "body": "Peter is neither as young nor as strong as the other members of the team.",
+    "id": "PATTERN-AN-38"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "N",
+    "number": 4,
+    "title": "not …...but …..(不是...而是...)",
+    "body": "What young people lack now is not book knowledge but practical experience.",
+    "id": "PATTERN-AN-39"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "N",
+    "number": 5,
+    "title": "祈使句+or",
+    "body": "Please make a decision as early as possible, or you'll miss the good chance.\nNever get involved in that matter, or you will look for trouble.",
+    "id": "PATTERN-AN-40"
+  },
+  {
+    "set": "an",
+    "page": 4,
+    "letter": "N",
+    "number": 6,
+    "title": "On / Upon doing(一….就…)",
+    "body": "On/Upon handing in the paper, I realized that I missed a question.",
+    "id": "PATTERN-AN-41"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 1,
+    "title": "It (never) occurred to sb. that ..(某人突然（从没）想到...)",
+    "body": "It never occurred to me that this billionaire lived such a simple life.",
+    "id": "PATTERN-OZ-01"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 2,
+    "title": "It is obvious that …(显而易见...)",
+    "body": "It is obvious that the new policy has had a positive effect on local employment.",
+    "id": "PATTERN-OZ-02"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 3,
+    "title": "inorderthat+从句（（连）为了..．（目的状语从句））",
+    "body": "Teachers should listen more patiently to every student in order that they can better meet their\ndiverse learning needs.",
+    "id": "PATTERN-OZ-03"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 4,
+    "title": "not nearly = nowhere near +形容词（远非..",
+    "body": "The results were not nearly as impressive as the researchers hadhoped.",
+    "id": "PATTERN-OZ-04"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 5,
+    "title": "once and for all(一劳永逸地，彻底地）",
+    "body": "The government decided to settle the border dispute once and for all.",
+    "id": "PATTERN-OZ-05"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 6,
+    "title": "asopposed to（与...相反；与..",
+    "body": "..对照）\nThe new policy focuses on prevention, as opposed to simply treating symptoms after they\nappear.",
+    "id": "PATTERN-OZ-06"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 7,
+    "title": "all atonce（突然；同时）",
+    "body": "All at once, the sky darkened and a heavy rain began to fall.",
+    "id": "PATTERN-OZ-07"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "O",
+    "number": 8,
+    "title": "Itisnot thecasethat...（事实并非如此）",
+    "body": "It is not the case that all traditional methods are outdated; many remain highly effective.",
+    "id": "PATTERN-OZ-08"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "P",
+    "number": 11,
+    "title": "It is possible that .../ There is a possibility that ...(可能...)",
+    "body": "There is a possibility that the meeting will be postponed due to the bad weather.",
+    "id": "PATTERN-OZ-09"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "P",
+    "number": 12,
+    "title": "There isno point in doing … (做...无意义)",
+    "body": "There is no point in arguing with him; he never changes his mind.",
+    "id": "PATTERN-OZ-10"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "P",
+    "number": 13,
+    "title": "weather/time permitting = if weather/time permits（天气/时间允许的话）",
+    "body": "Weather permitting, the school sports meeting will be held on Friday afternoon.",
+    "id": "PATTERN-OZ-11"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "P",
+    "number": 14,
+    "title": "be passed down from generation to generation(代代相传)",
+    "body": "This traditional craft has been passed down from generation to generation in the village.",
+    "id": "PATTERN-OZ-12"
+  },
+  {
+    "set": "oz",
+    "page": 1,
+    "letter": "P",
+    "number": 15,
+    "title": "It is proved that ..(事实证明...)",
+    "body": "It is proved that regular exercise greatly benefits both physical and mental health.",
+    "id": "PATTERN-OZ-13"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 16,
+    "title": "prefer to do ….. rather than do = would rather do . than do(宁愿做...而不愿",
+    "body": "做….)\nHe preferred to stay at home and read rather than go to the crowded party.",
+    "id": "PATTERN-OZ-14"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 17,
+    "title": "put oneself in sb.'s place/shoes(设身处地)",
+    "body": "Before criticising her decision, try to put yourself in her shoes.",
+    "id": "PATTERN-OZ-15"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 18,
+    "title": "beprogrammedtodosth.（（人或动物）天生按某种方式行动）",
+    "body": "Some animals are programmed to migrate thousands of miles every year.",
+    "id": "PATTERN-OZ-16"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 19,
+    "title": "bein a/no position to do sth.（能/不能做某事）",
+    "body": "As a new employee, he was in no position to challenge the manager's decision.",
+    "id": "PATTERN-OZ-17"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 20,
+    "title": "have/take priority over(优先于….，比.重要)",
+    "body": "In an emergency, saving lives always takes priority over protecting property.",
+    "id": "PATTERN-OZ-18"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 21,
+    "title": "pay(a high/heavy price)for（为..付出（高昂/沉重的）代价）",
+    "body": "The company paid a heavy price for ignoring customer feedback for years.",
+    "id": "PATTERN-OZ-19"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "P",
+    "number": 22,
+    "title": "persevere in /persist in doing（坚持不懈做...",
+    "body": "Despite countless setbacks, she persevered in pursuing her dream of becoming a doctor.",
+    "id": "PATTERN-OZ-20"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 23,
+    "title": "make it arule to do/that .（形成规律.…；规定…..(it作形式宾语）)",
+    "body": "We make it a rule to take part in school club activities every Wednesday afternoon.",
+    "id": "PATTERN-OZ-21"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 24,
+    "title": "remain +形容词(unknown/unchanged/unsolved）(仍未...(系动词结构))",
+    "body": "The exact cause of the accident remains unknown despite a thorough investigation.",
+    "id": "PATTERN-OZ-22"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 25,
+    "title": "would rather(not)do（宁愿（不）做）",
+    "body": "I would rather walk to school than wait for the crowded bus every morning.",
+    "id": "PATTERN-OZ-23"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 26,
+    "title": "It isrecorded that ...(据记载...)",
+    "body": "It is recorded that theancient city was built more than two thousand years ago.",
+    "id": "PATTERN-OZ-24"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 27,
+    "title": "It is strongly recommended that.(should) do(强烈建议..(虚拟语气）)",
+    "body": "It is strongly recommended that students (should) get enough sleep before exams.",
+    "id": "PATTERN-OZ-25"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 28,
+    "title": "resolve to do = make a resolution to do(决心做）",
+    "body": "She resolved to improve her spoken English by practising every single day.",
+    "id": "PATTERN-OZ-26"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 29,
+    "title": "call...into question（怀疑，质疑）",
+    "body": "The newly released data called the company's safety record into question.",
+    "id": "PATTERN-OZ-27"
+  },
+  {
+    "set": "oz",
+    "page": 2,
+    "letter": "Q & R",
+    "number": 30,
+    "title": "be reduced to doing(沦落到.….)",
+    "body": "After losing his job, he was reduced to selling his belongings to pay the rent.",
+    "id": "PATTERN-OZ-28"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "Q & R",
+    "number": 31,
+    "title": "have every reason to do(完全有理由做...)",
+    "body": "She has every reason to feel proud of what she has achieved this year.",
+    "id": "PATTERN-OZ-29"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "Q & R",
+    "number": 32,
+    "title": "risk doing = run/take the risk of doing(冒着做...的危险)",
+    "body": "He risked losing his job by reporting the company's illegal practices.",
+    "id": "PATTERN-OZ-30"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "Q & R",
+    "number": 33,
+    "title": "qualify as/ qualify sb.for sth.（取得...资格；使某人胜任...)",
+    "body": "Five years of teaching experience qualified her for the position of head teacher.",
+    "id": "PATTERN-OZ-31"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "Q & R",
+    "number": 34,
+    "title": "in return/reward (for ….)（作为（对…..的）回报)",
+    "body": "The volunteers asked for nothing in return for their selfless work.",
+    "id": "PATTERN-OZ-32"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 35,
+    "title": "It seems that ... = It seems as if .. = sth./sb. seem to do (似乎.",
+    "body": "It seems that the negotiations have reached a turning point at last.",
+    "id": "PATTERN-OZ-33"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 36,
+    "title": "suggest(sb.'s)doing（建议（某人）做）",
+    "body": "The doctor suggested his taking a complete rest for at least two weeks.",
+    "id": "PATTERN-OZ-34"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 37,
+    "title": "There is no sense in doing …..(做…...无意义)",
+    "body": "There is no sense in worrying about something you cannot change.",
+    "id": "PATTERN-OZ-35"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 38,
+    "title": "It is a shame that ../ What a shame (that) ….(真遗憾，真可惜)",
+    "body": "It is a shame that such a talented young athlete had toretire so early.",
+    "id": "PATTERN-OZ-36"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 39,
+    "title": "be set in +地点（以...为背景）",
+    "body": "The novel is set in a small fishing village along the southern coast.",
+    "id": "PATTERN-OZ-37"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 40,
+    "title": "simply because+从句（（连）仅仅因为）",
+    "body": "He was rejected simply because he arrived ten minutes late for the interview.",
+    "id": "PATTERN-OZ-38"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 41,
+    "title": "frankly/strictly/properly speaking（坦白地说/严格地说/恰当地说）",
+    "body": "Strictly speaking, this product cannot be classified as fully organic.",
+    "id": "PATTERN-OZ-39"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 42,
+    "title": "subsequentto（在...之后；继.….之后)",
+    "body": "Subsequent to the merger, the company's profits rose significantly.",
+    "id": "PATTERN-OZ-40"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 43,
+    "title": "submit(oneself) to（屈服.；服从…..)",
+    "body": "She refused to submit to the pressure from her colleagues and stood by her decision.",
+    "id": "PATTERN-OZ-41"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 44,
+    "title": "stick to doing(坚持做）",
+    "body": "Despite the criticism, the director stuck to his original artistic vision.",
+    "id": "PATTERN-OZ-42"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 45,
+    "title": "be superior to …(in ….)((在.…..方面)优于…….)",
+    "body": "This new model is far superior to the previous one in terms of fuel efficiency.",
+    "id": "PATTERN-OZ-43"
+  },
+  {
+    "set": "oz",
+    "page": 3,
+    "letter": "S",
+    "number": 46,
+    "title": "ina sense/in every sense（在某种意义上；在各种意义上）",
+    "body": "In a sense, failure can teach us more than success ever could.",
+    "id": "PATTERN-OZ-44"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 47,
+    "title": "There is nothing more +形容词 +than ..(没有什么比...更...的了)",
+    "body": "There is nothing more rewarding than seeing your students succeed.",
+    "id": "PATTERN-OZ-45"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 48,
+    "title": "sth. turned out to be …. = It turned out that …(结果是…， 原来是…..)",
+    "body": "The rumour turned out to be completely false.",
+    "id": "PATTERN-OZ-46"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 49,
+    "title": "thus doing（因而.．（分词结构作结果状语））",
+    "body": "The factory adopted new technology, thus reducing production costs significantly.",
+    "id": "PATTERN-OZ-47"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 50,
+    "title": "onlytodo（结果却...．（不定式作结果状语）)",
+    "body": "He rushed to the airport, only to find that his flight had already departed.",
+    "id": "PATTERN-OZ-48"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 51,
+    "title": "Aisone thing，and Bisanother（A是一回事，B是另一回事）",
+    "body": "Knowing the rules is one thing, and applying them correctly is another.",
+    "id": "PATTERN-OZ-49"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 52,
+    "title": "It takes sb.some time to do sth.（做某事花费某人多少时间）",
+    "body": "It took the rescue team several hours to reach the stranded hikers.",
+    "id": "PATTERN-OZ-50"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 53,
+    "title": "hold true(for …)（同样适用（于.））",
+    "body": "This principle holds true for almost every field of scientific research.",
+    "id": "PATTERN-OZ-51"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 54,
+    "title": "tipthescale(s)/balance（使天平倾斜，使占优势）",
+    "body": "Her decisive vote tipped the balance in favour of the new proposal.",
+    "id": "PATTERN-OZ-52"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 55,
+    "title": "in/out of tune with(与..",
+    "body": "致/不一致）\nHis old-fashioned views seemed completely out of tune with modern society.",
+    "id": "PATTERN-OZ-53"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 56,
+    "title": "tailor ..to sth./sb./todo(使...适应特定需要)",
+    "body": "The course was carefully tailored to meet the needs of working adults.",
+    "id": "PATTERN-OZ-54"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 57,
+    "title": "in terms of(在...方面，就...而言)",
+    "body": "In terms of facilities, the new gym is far better equipped than the old one.",
+    "id": "PATTERN-OZ-55"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 58,
+    "title": "toogood to be true（好得令人难以置信）",
+    "body": "The offer sounded too good to be true, so she decided to investigate further.",
+    "id": "PATTERN-OZ-56"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 59,
+    "title": "trialand error（反复试验；不断摸索）",
+    "body": "The scientistseventually found the correct formula through years of trial and error.",
+    "id": "PATTERN-OZ-57"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 60,
+    "title": "For onething, …; for another, …(一则…..；再则…..)",
+    "body": "For one thing, the plan is too expensive; for another, it lacks public support.",
+    "id": "PATTERN-OZ-58"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 61,
+    "title": "in turn（依次；转而）",
+    "body": "Each member of the team spoke in turn about their progress on the project.",
+    "id": "PATTERN-OZ-59"
+  },
+  {
+    "set": "oz",
+    "page": 4,
+    "letter": "T",
+    "number": 62,
+    "title": "tendtodo（往往；易于）",
+    "body": "People who exercise regularly tend to sleep better at night.",
+    "id": "PATTERN-OZ-60"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 63,
+    "title": "No wonder (that) …. = It is no wonder (that) .…..(难怪，不足为奇)",
+    "body": "No wonder advertising is often considered one of the means of driving the global economy.",
+    "id": "PATTERN-OZ-61"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 64,
+    "title": "be worth doing / be worthy of being done(值得被做)",
+    "body": "This documentary is well worth watching for anyone interested in marine life.",
+    "id": "PATTERN-OZ-62"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 65,
+    "title": "What worries/surprises/impresses sb. is that …(令某人…..的是.….)",
+    "body": "What impresses visitors most is the warmth and hospitality of the local people.",
+    "id": "PATTERN-OZ-63"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 66,
+    "title": "be about to do .. when ..(正要做某事，这时…...)",
+    "body": "I was about to turn off the TV when a news programme aroused my interest.",
+    "id": "PATTERN-OZ-64"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 67,
+    "title": "Word came that ...(消息传来...)",
+    "body": "Word came that he was accused of academic misconduct.",
+    "id": "PATTERN-OZ-65"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 68,
+    "title": "It'suptosb.todo/wh-（...是某人的责任；…..取决于某人)",
+    "body": "It's up to you to decide whether to follow the fashion or dress in your own style.",
+    "id": "PATTERN-OZ-66"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 69,
+    "title": "Gonearethe days when .(...的日子一去不复返了）",
+    "body": "Gone are the days when people had to write letters and wait weeks for a reply.",
+    "id": "PATTERN-OZ-67"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 70,
+    "title": "There used to be ….(过去有...)",
+    "body": "There used to be a small bookshop on this corner before the new mall was built.",
+    "id": "PATTERN-OZ-68"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 71,
+    "title": "The advantages far outweigh the disadvantages.（利远大于弊）",
+    "body": "Despite a few drawbacks, the advantages of remote working far outweigh the disadvantages.",
+    "id": "PATTERN-OZ-69"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 72,
+    "title": "in a word = all in all = to sum up",
+    "body": "（总之）\nIn a word, the project was a great success despite a few minor setbacks.",
+    "id": "PATTERN-OZ-70"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 73,
+    "title": "What if..?（如果...",
+    "body": "怎么样；即使.又有什么关系）\nWhat if the plan fails? We should always have a backup strategy ready.",
+    "id": "PATTERN-OZ-71"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 74,
+    "title": "It'snouse/nogooddoingsth.（做某事没有用处/没有好处）",
+    "body": "It's no use crying over spilt milk; we should focus on finding a solution.",
+    "id": "PATTERN-OZ-72"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 75,
+    "title": "Some people firmly believe that …, while others argue that ..（有些人坚信…., 而",
+    "body": "另一些人则认为...)\nSome people firmly believe that technology improves our lives, while others argue that it\ncreates new problems.",
+    "id": "PATTERN-OZ-73"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 76,
+    "title": "have/be yet to do(尚待...)",
+    "body": "The final results of the experiment have yet to be confirmed by independent researchers.",
+    "id": "PATTERN-OZ-74"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 77,
+    "title": "vary fromperson to person（因人而异）",
+    "body": "The amount of sleep a person needs can vary from person to person.",
+    "id": "PATTERN-OZ-75"
+  },
+  {
+    "set": "oz",
+    "page": 5,
+    "letter": "U–Z",
+    "number": 78,
+    "title": "fallvictimto（成为...的受害者）",
+    "body": "",
+    "id": "PATTERN-OZ-76"
+  }
+]

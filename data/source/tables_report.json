@@ -1,0 +1,358 @@
+[
+  {
+    "page": "06",
+    "rows": 26,
+    "letters": [
+      "A"
+    ],
+    "issues": []
+  },
+  {
+    "page": "07",
+    "rows": 26,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "08",
+    "rows": 25,
+    "letters": [
+      "B"
+    ],
+    "issues": []
+  },
+  {
+    "page": "09",
+    "rows": 26,
+    "letters": [
+      "C"
+    ],
+    "issues": []
+  },
+  {
+    "page": "10",
+    "rows": 31,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "11",
+    "rows": 28,
+    "letters": [
+      "D"
+    ],
+    "issues": []
+  },
+  {
+    "page": "12",
+    "rows": 28,
+    "letters": [
+      "E"
+    ],
+    "issues": [
+      {
+        "page": 12,
+        "y1": 149.5,
+        "en": "",
+        "zh": "",
+        "example": "financial center."
+      }
+    ]
+  },
+  {
+    "page": "13",
+    "rows": 23,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "14",
+    "rows": 25,
+    "letters": [
+      "F",
+      "K"
+    ],
+    "issues": []
+  },
+  {
+    "page": "15",
+    "rows": 27,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "16",
+    "rows": 23,
+    "letters": [],
+    "issues": [
+      {
+        "page": 16,
+        "y1": 149.5,
+        "en": "",
+        "zh": "从句）",
+        "example": "watching short videos."
+      }
+    ]
+  },
+  {
+    "page": "17",
+    "rows": 24,
+    "letters": [
+      "V"
+    ],
+    "issues": [
+      {
+        "page": 17,
+        "y1": 149.5,
+        "en": "",
+        "zh": "",
+        "example": "us with many good books."
+      },
+      {
+        "page": 17,
+        "y1": 1253.0,
+        "en": "",
+        "zh": "在…..的帮助下",
+        "example": "With the help of his uncle, Tom succeeded in writing a touching poem."
+      }
+    ]
+  },
+  {
+    "page": "18",
+    "rows": 23,
+    "letters": [],
+    "issues": [
+      {
+        "page": 18,
+        "y1": 301.5,
+        "en": "1",
+        "zh": "",
+        "example": ""
+      }
+    ]
+  },
+  {
+    "page": "19",
+    "rows": 23,
+    "letters": [
+      "L"
+    ],
+    "issues": []
+  },
+  {
+    "page": "20",
+    "rows": 28,
+    "letters": [],
+    "issues": [
+      {
+        "page": 20,
+        "y1": 149.5,
+        "en": "chance",
+        "zh": "",
+        "example": ""
+      }
+    ]
+  },
+  {
+    "page": "21",
+    "rows": 24,
+    "letters": [
+      "M"
+    ],
+    "issues": []
+  },
+  {
+    "page": "22",
+    "rows": 28,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "23",
+    "rows": 24,
+    "letters": [
+      "N"
+    ],
+    "issues": [
+      {
+        "page": 23,
+        "y1": 149.5,
+        "en": "",
+        "zh": "",
+        "example": "matters / counts."
+      }
+    ]
+  },
+  {
+    "page": "24",
+    "rows": 24,
+    "letters": [],
+    "issues": [
+      {
+        "page": 24,
+        "y1": 149.5,
+        "en": "of",
+        "zh": "",
+        "example": ""
+      }
+    ]
+  },
+  {
+    "page": "06",
+    "rows": 18,
+    "letters": [
+      "N"
+    ],
+    "issues": []
+  },
+  {
+    "page": "07",
+    "rows": 19,
+    "letters": [
+      "P"
+    ],
+    "issues": []
+  },
+  {
+    "page": "08",
+    "rows": 22,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "09",
+    "rows": 22,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "10",
+    "rows": 21,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "11",
+    "rows": 21,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "12",
+    "rows": 22,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "13",
+    "rows": 24,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "14",
+    "rows": 25,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "15",
+    "rows": 21,
+    "letters": [
+      "S"
+    ],
+    "issues": [
+      {
+        "page": 15,
+        "y1": 124.5,
+        "en": "",
+        "zh": "",
+        "example": "completely out of the question."
+      }
+    ]
+  },
+  {
+    "page": "16",
+    "rows": 21,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "17",
+    "rows": 23,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "18",
+    "rows": 21,
+    "letters": [
+      "T"
+    ],
+    "issues": []
+  },
+  {
+    "page": "19",
+    "rows": 22,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "20",
+    "rows": 22,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "21",
+    "rows": 23,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "22",
+    "rows": 20,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "23",
+    "rows": 23,
+    "letters": [],
+    "issues": [
+      {
+        "page": 23,
+        "y1": 124.5,
+        "en": "",
+        "zh": "劝）某人做",
+        "example": "highway temporarily."
+      }
+    ]
+  },
+  {
+    "page": "24",
+    "rows": 23,
+    "letters": [],
+    "issues": [
+      {
+        "page": 24,
+        "y1": 124.5,
+        "en": "",
+        "zh": "任；….取决于某人",
+        "example": ""
+      }
+    ]
+  },
+  {
+    "page": "25",
+    "rows": 22,
+    "letters": [],
+    "issues": []
+  },
+  {
+    "page": "26",
+    "rows": 4,
+    "letters": [],
+    "issues": []
+  }
+]

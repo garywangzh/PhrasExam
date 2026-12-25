@@ -1,0 +1,71 @@
+{
+  "cards": 2603,
+  "byType": {
+    "prep": 1355,
+    "chunk": 911,
+    "fourchar": 128,
+    "translation": 89,
+    "choice": 120
+  },
+  "bySource": {
+    "prep": 1355,
+    "chunks": 911,
+    "fourchar1121": 64,
+    "fourchar1128": 64,
+    "translation": 89,
+    "choice": 120
+  },
+  "core": 125,
+  "coreByType": {
+    "prep": 31,
+    "chunk": 30,
+    "fourchar": 16,
+    "translation": 32,
+    "choice": 16
+  },
+  "diagnostic": 12,
+  "chunkRowsAfterDedup": 911,
+  "chunkDuplicatesMerged": 4,
+  "lookup": 1225,
+  "clusters": 21,
+  "candidateCount": 120,
+  "patterns": 117,
+  "translationNotes": 48,
+  "syllabi": [
+    [
+      "Tense & time adverbials",
+      10
+    ],
+    [
+      "Inversion, emphasis & it",
+      12
+    ],
+    [
+      "Clauses & non-finites",
+      10
+    ],
+    [
+      "High-frequency prepositions · Core",
+      31
+    ],
+    [
+      "Verb & adjective collocations · Core",
+      30
+    ],
+    [
+      "Set phrases for writing · Core",
+      16
+    ],
+    [
+      "Precision choice · 21 contrast sets",
+      120
+    ],
+    [
+      "14-day core · All",
+      125
+    ]
+  ],
+  "lifeGroups": 20,
+  "lifeWords": 915,
+  "missingCoreIds": []
+}
